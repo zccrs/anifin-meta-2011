@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "4feba597c4bb",
+  "title": "女神异闻录4",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/女神异闻录4 (2011)",
+  "season": 1,
+  "episode": 22,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "女神异闻录4 第22话 像天国一样的地方",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2015-09-18",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep69126",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1450000
+      },
+      "episode": 22,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 22,
+        "ep_id": 69126,
+        "cid": 4569417,
+        "bvid": "BV1734y1o7oC",
+        "season_id": 2717,
+        "title": "22",
+        "long_title": "像天国一样的地方",
+        "duration_ms": 1450000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

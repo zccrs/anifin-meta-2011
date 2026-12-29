@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "da4e66dcee27",
+  "title": "游戏王ZEXAL",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-春季番/游戏王ZEXAL (2011)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【游戏王ZEXAL】- 第001集上〖台配〗4k",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1q91dYVEmM",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "动画4K修复",
+        "play": 11279,
+        "duration_ms": 841000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1q91dYVEmM",
+        "title": "【游戏王ZEXAL】- 第001集上〖台配〗4k",
+        "long_title": "",
+        "duration_ms": 841000,
+        "author": "动画4K修复",
+        "play": 11279
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "3813e39a947b",
+  "title": "萝球社！",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-夏季番/萝球社！ (2011)",
+  "season": 1,
+  "episode": 11,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "萝球社！ 第11话 五个人的桥梁",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2015-05-07",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep65752",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1420000
+      },
+      "episode": 11,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 11,
+        "ep_id": 65752,
+        "cid": 3583566,
+        "bvid": "BV1Y3411t74d",
+        "season_id": 2682,
+        "title": "11",
+        "long_title": "五个人的桥梁",
+        "duration_ms": 1420000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

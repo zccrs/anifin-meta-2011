@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "96ae64c30771",
+  "title": "森田同学很沉默",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-夏季番/森田同学很沉默 (2011)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【生肉】森田さんは無口 04",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Xx411c738",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "小清水亜美",
+        "play": 687,
+        "duration_ms": 209000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Xx411c738",
+        "title": "【生肉】森田さんは無口 04",
+        "long_title": "",
+        "duration_ms": 209000,
+        "author": "小清水亜美",
+        "play": 687
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

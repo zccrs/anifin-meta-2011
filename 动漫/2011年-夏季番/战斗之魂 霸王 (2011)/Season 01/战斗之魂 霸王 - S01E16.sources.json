@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "f11c8d2b505d",
+  "title": "战斗之魂 霸王",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-夏季番/战斗之魂 霸王 (2011)",
+  "season": 1,
+  "episode": 16,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【生肉】战斗之魂 霸王 16",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV15x411w7Yc",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "小清水亜美",
+        "play": 2208,
+        "duration_ms": 1449000
+      },
+      "episode": 16,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 16,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV15x411w7Yc",
+        "title": "【生肉】战斗之魂 霸王 16",
+        "long_title": "",
+        "duration_ms": 1449000,
+        "author": "小清水亜美",
+        "play": 2208
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

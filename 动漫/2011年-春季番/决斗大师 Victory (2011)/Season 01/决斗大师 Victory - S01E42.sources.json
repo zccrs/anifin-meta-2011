@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "bb1e85225f92",
+  "title": "决斗大师 Victory",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-春季番/决斗大师 Victory (2011)",
+  "season": 1,
+  "episode": 42,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "决斗大师 Victory 第42话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2018-08-24",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep246145",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 804929
+      },
+      "episode": 42,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 42,
+        "ep_id": 246145,
+        "cid": 51354295,
+        "bvid": "BV15L4y1p7C5",
+        "season_id": 25442,
+        "title": "42",
+        "long_title": "",
+        "duration_ms": 804929
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

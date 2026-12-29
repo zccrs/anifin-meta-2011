@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "524fe992acfc",
+  "title": "绯弹的亚里亚",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-春季番/绯弹的亚里亚 (2011)",
+  "season": 1,
+  "episode": 8,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "绯弹的亚里亚 AA 第8话 泳池陷阱",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2015-11-24",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep79219",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1420000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 79219,
+        "cid": 10520959,
+        "bvid": "BV1Ys411d7wu",
+        "season_id": 2764,
+        "title": "8",
+        "long_title": "泳池陷阱",
+        "duration_ms": 1420000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

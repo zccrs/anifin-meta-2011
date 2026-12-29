@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "work_id": "3a741c4b7cc3",
+  "title": "滑头鬼之孙～千年魔京～",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-夏季番/滑头鬼之孙～千年魔京～ (2011)",
+  "season": 1,
+  "episode": 21,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "滑头鬼之孙 第21话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2019-10-16",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep288110",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1424210
+      },
+      "episode": 21,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 21,
+        "ep_id": 288110,
+        "cid": 115992083,
+        "bvid": "BV1sU4y1u7XY",
+        "season_id": 899,
+        "title": "21",
+        "long_title": "",
+        "duration_ms": 1424210
+      }
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【生肉】滑头鬼之孙~千年魔京～ 21",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV17x411w7fF",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "小清水亜美",
+        "play": 4151,
+        "duration_ms": 1440000
+      },
+      "episode": 21,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 21,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV17x411w7fF",
+        "title": "【生肉】滑头鬼之孙~千年魔京～ 21",
+        "long_title": "",
+        "duration_ms": 1440000,
+        "author": "小清水亜美",
+        "play": 4151
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

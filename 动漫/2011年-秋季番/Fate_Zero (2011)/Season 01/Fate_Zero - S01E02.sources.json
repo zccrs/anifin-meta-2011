@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "12d5cba0bab1",
+  "title": "命运之夜前传 Fate/Zero",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/Fate_Zero (2011)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【Fate】第一次看Fate/Zero S1E2：候选人集齐！这就开始战斗了？",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1mNsS6JEv3",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "一条想躺平的咸鱼啊",
+        "play": 9658,
+        "duration_ms": 2036000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1mNsS6JEv3",
+        "title": "【Fate】第一次看Fate/Zero S1E2：候选人集齐！这就开始战斗了？",
+        "long_title": "",
+        "duration_ms": 2036000,
+        "author": "一条想躺平的咸鱼啊",
+        "play": 9658
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

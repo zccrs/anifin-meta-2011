@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "work_id": "3dc9650faad0",
+  "title": "架向星空之桥",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-春季番/架向星空之桥 (2011)",
+  "season": 1,
+  "episode": 9,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "架向星空之桥 第9话 胡蜂是昼行性的",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2011-06-06",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep16551",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1466000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 16551,
+        "cid": 10522491,
+        "bvid": "BV1yq4y1u7Va",
+        "season_id": 919,
+        "title": "9",
+        "long_title": "胡蜂是昼行性的",
+        "duration_ms": 1466000
+      }
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【生肉】架向星空之桥 09",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1dx411c7mS",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "小清水亜美",
+        "play": 48414,
+        "duration_ms": 1499000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1dx411c7mS",
+        "title": "【生肉】架向星空之桥 09",
+        "long_title": "",
+        "duration_ms": 1499000,
+        "author": "小清水亜美",
+        "play": 48414
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
