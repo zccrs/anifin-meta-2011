@@ -40,13 +40,405 @@
         "long_title": "青鹭狂想曲",
         "duration_ms": 1422420
       }
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[傲嬌字幕組][TNDR][花咲くいろは/花開物語][04][BIG5][1080p]",
+      "magnet": "magnet:?xt=urn:btih:RPP3VCGOOYMAK6RSP7MFDUIYRJH66Y5A&dn=%5BTNDR%5D%5BHanasaku+Iroha%5D%5B04%5D%5BBIG5%5D%5B1080P%5D%5B879a48c8%5D.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 22 May 2011 16:20:14 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/208954_TNDR_04_BIG5_1080p.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "傲嬌字幕組"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【天使字幕組】[AngelSub][花咲くいろは 花開物語][04][1920x1080][BIG5][x264_AAC]",
+      "magnet": "magnet:?xt=urn:btih:LUQZGRZ426NDPMZZY6436AZYWZ5LW52N&dn=%5BAngelSub%5D%5BHanasaku+Iroha%5D%5B04%5D%5B1920x1080%5D%5BBIG5%5D%5Bx264_AAC%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 30 Apr 2011 09:56:27 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/206128_AngelSub_04_1920x1080_BIG5_x264_AAC.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "天使字幕組"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[婦聯姐妹花組合][四月新番][花開伊呂波 / 花咲くいろは][第04話][720p][簡繁日外掛]",
+      "magnet": "magnet:?xt=urn:btih:K2MSARYSAF54CTLXHR54NU7T3TTLOFEF&dn=%5BFLsnow%5D%5BHanasaku_Iroha%5D%5BTVRIP%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fv6.nyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.lbs123456.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 30 Apr 2011 10:33:03 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/206133_04_720p.html",
+      "score": 240,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "婦聯姐妹花組合"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[#CHAT RUMBLE#][花咲くいろは 花開物語][04][繁體][x264_aac][HDTV_720P]",
+      "magnet": "magnet:?xt=urn:btih:SD3EJKF76OATUEAS2LGVJT7QOOCXVA6U&dn=%5B%23CHAT+RUMBLE%23%5D%5BHanasakuiroha%5D%5B04%5D%5BBIG5%5D%5Bx264_aac%5D%5BHDTV_720P%5D%5B8DE90F55%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 28 Apr 2011 20:13:19 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/205922_CHAT_RUMBLE_04_x264_aac_HDTV_720P.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "#CHAT RUMBLE#"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆花開物語/花開伊呂波(花咲くいろは)_Hanasaku Iroha◇第04話 繁簡內掛MKV[720P]",
+      "magnet": "magnet:?xt=urn:btih:BMQ27RSYXR44VV4NGJCLMHHQMJDDH5NW&dn=%5Bliuyun%5D%5BHanasaku+Iroha%5D%5B04%5D%5BCHT_CHS%5D%5BX264_AAC%5D%5BEB26B6AD%5D.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 15 May 2011 21:09:49 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/208145_Hanasaku_Iroha_04_MKV_720P.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "流雲字幕組"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【恶魔岛字幕组】★4月新番【Hanasaku Iroha_花开伊吕波】【第04话】[GB_BIG5][720P][MKV]",
+      "magnet": "magnet:?xt=urn:btih:YKY6K6C3QT2NGHRUYUANSKVQ3WJWTDVE&dn=%5BEMD%5D%5BHanasaku+Iroha%5D%5B04%5D%5BGB_BIG5%5D%5BX264_AAC%5D%5B720P%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt.emland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 26 Apr 2011 13:31:26 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/205670_4_Hanasaku_Iroha_04_GB_BIG5_720P_MKV.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "恶魔岛字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[#CHAT RUMBLE#][花咲くいろは 花開物語][04][繁體][x264_aac][PSP_480P]",
+      "magnet": "magnet:?xt=urn:btih:UKIPLJSFK7LLHURXFRHLBLWKDD45P2VI&dn=%5B%23CHAT+RUMBLE%23%5D%5BHanasakuiroha%5D%5B04%5D%5BBIG5%5D%5Bx264_aac%5D%5BPSP_480P%5D%5B85A43139%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 28 Apr 2011 08:32:33 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/205879_CHAT_RUMBLE_04_x264_aac_PSP_480P.html",
+      "score": 100,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "#CHAT RUMBLE#"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【极速字幕工作室】★4月新番★【花开伊吕波Hanasaku_Iroha】【04】[简_繁MKV][1280x720]",
+      "magnet": "magnet:?xt=urn:btih:S4PDKJRJWH6SRSD433TFSYL5NWVYQTX5&dn=%5BSpeed%5D%5BHanasaku_Iroha%5D%5B04%5D%5BGB_BIG5%5D%5B1280x720%5D.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2F%5B2a01%3A298%3A3%3A1%3A%3A2%5D%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 25 Apr 2011 05:52:49 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/205456_4_Hanasaku_Iroha_04_MKV_1280x720.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "极速字幕工作室"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆花開物語/花開伊呂波(花咲くいろは)_Hanasaku Iroha◇第04話 繁體RMVB",
+      "magnet": "magnet:?xt=urn:btih:CJWO22Y2HYZZYPKY5FQ4QYQMGT3EU5MA&dn=%5Bliuyun%5D%5BHanasaku+Iroha%5D%5B04%5D%5BBIG5%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.newdmhy.new%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A6060%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 25 Apr 2011 01:28:43 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/205437_Hanasaku_Iroha_04_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "流雲字幕組"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆花開物語/花開伊呂波(花咲くいろは)_Hanasaku Iroha◇第04話v2 繁體RMVB[招翻譯]",
+      "magnet": "magnet:?xt=urn:btih:6LMDUZAO4W372BTC65IQDOD5K2LXYGEQ&dn=%5Bliuyun%5D%5BHanasaku+Iroha%5D%5B04%5D%5BBIG5%5D%5BRV10%5Dv2.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.newdmhy.new%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A6060%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 04 May 2011 05:56:16 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/206703_Hanasaku_Iroha_04_v2_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "流雲字幕組"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[御宅千夏][鲜花绽放的色泽\\花开伊吕波][Hanasaku_iroha][04][848x480][X264_AAC][GB]",
+      "magnet": "magnet:?xt=urn:btih:GN44JY3P4FCFPZTHEO5I75L6SL6XL7RR&dn=%5BAirota%5D%5BHanasaku_iroha%5D%5B04%5D%5B848X480%5D%5BX264_AAC%5D%5BGB%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.titapark.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 27 Apr 2011 11:58:10 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/205781_Hanasaku_iroha_04_848x480_X264_AAC_GB.html",
+      "score": 50,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "御宅千夏"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[轻之国度][花开物语/花咲くいろは][第04话][GB][848x480][RV10_AAC]",
+      "magnet": "magnet:?xt=urn:btih:2ERBBKQVYAMC56P653A3OKLHQ3SFI6YH&dn=%5BLKSUB%5D%5Bhanasaku_iroha%5D%5B04%5D%5BGB%5D%5BRV10_AAC%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 25 Apr 2011 11:29:50 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/205483_04_GB_848x480_RV10_AAC.html",
+      "score": 50,
+      "quality": {
+        "group": "轻之国度"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【极影字幕社】★4月新番 Hana-Saku Iroha_花开伊吕波 / 花开物语 第04话 GB RMVB 848x480",
+      "magnet": "magnet:?xt=urn:btih:5S5W4KF56L2D3NTG2ICU53LQ5RG5CBDK&dn=%5BKTXP%5D%5BHana-Saku_Iroha%5D%5B04%5D%5BGB_CN%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce%3B&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce%3B&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.prq.to%3A80%2Fannounce&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php%3B&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce%3B&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Fbttrack.9you.com%3A8080%2Fannounce&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fbt.edwardk.info%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 25 Apr 2011 03:07:08 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/205447_4_Hana-Saku_Iroha_04_GB_RMVB_848x480.html",
+      "score": 50,
+      "quality": {
+        "group": "极影字幕社"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[4月新番][花开伊吕波][Hanasaku Iroha][04][x264][MKV][无字幕]",
+      "magnet": "magnet:?xt=urn:btih:DMSGBVWKCUYRLH23NU3MZTT23FR2HDWC&dn=%5BRAW%5D%5BHanasaku+Iroha%5D%5B04%5D%5BD-TVS%5D%5B1440x1080%5D%5Bx264_AAC%5D.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 30 Apr 2011 08:27:19 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/206118_4_Hanasaku_Iroha_04_x264_MKV.html",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "4月新番"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[51HiME] 花开色叶/花开伊吕波 花咲くいろは Hanasaku Iroha [04][GB][RV10]",
+      "magnet": "magnet:?xt=urn:btih:KBPGQL32MMT6DMYC4ET5DEWALEQTTOJB&dn=%5B51HiME%5D%5BHanasaku_Iroha%5D%5B04%5D%5BGB%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fbt.sumisora.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%2Fannounce.php&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A81%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.frozen-layer.net%3A6969%2Fannounce&tr=http%3A%2F%2Fmkfs.ru%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 25 Apr 2011 03:04:25 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/205446_51HiME_Hanasaku_Iroha_04_GB_RV10.html",
+      "score": 0,
+      "quality": {
+        "group": "51HiME"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[51HiME] 花开色叶/花开伊吕波 花咲くいろは Hanasaku Iroha [04][GB][x264_AAC][848X480]",
+      "magnet": "magnet:?xt=urn:btih:5U2OI43MTYOP5PYYCLFVV7BF7ZIARMJ6&dn=%5B51HiME%5D%5BHanasaku_Iroha%5D%5B04%5D%5BGB%5D%5Bx264_AAC%5D%5B480p%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fbt.sumisora.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%2Fannounce.php&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A81%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.frozen-layer.net%3A6969%2Fannounce&tr=http%3A%2F%2Fmkfs.ru%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 25 Apr 2011 14:02:56 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/205494_51HiME_Hanasaku_Iroha_04_GB_x264_AAC_848X480.html",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "51HiME"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[碧阳字幕组][花开物语][04][中日对照|花开伊吕波](招募各类人员)",
+      "magnet": "magnet:?xt=urn:btih:YO4QKGLFWH77M7IN4HEKGLYHLED2DDDT&dn=%5B__%5D%5B______%5D%5B04%5D%5B____%5D%5BGB%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 26 Apr 2011 13:58:16 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/205672_04.html",
+      "score": 0,
+      "quality": {
+        "group": "碧阳字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【AoiNeko字幕组】【4月新番】【Hana-Saku Iroha 花开伊吕波/ 花开物语】[04][BIG5][1024x576][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:LHSYQ2JTO46F4LMR7USG5B3AWHIG4P3W&dn=%5BAoiNeko%5D%5BHana-Saku+Iroha%5D%5B04%5D%5BBIG5%5D%5B1024X576%5D%5BRMVB%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.emland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com&tr=http%3A%2F%2Ftracker.animasub.ru&tr=http%3A%2F%2Fmkfs.ru%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.kg%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Fbittrk.appspot.com%2Fannounce&tr=http%3A%2F%2Fred.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fthetracker.org%2Fannounce&tr=http%3A%2F%2Fsombarato.org%3A6969%2Fannounce&tr=http%3A%2F%2Fopentracker.fr333dom.com%3A6666%2Fannounce&tr=http%3A%2F%2Ftracker.ex.ua%2Fannounce&tr=http%3A%2F%2Ftracker.ktkj.com%3A8080%2Fannounce&tr=https%3A%2F%2Fbittrk.appspot.com%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftk2.greedland.net%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 29 Apr 2011 18:04:31 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/206031_AoiNeko_4_Hana-Saku_Iroha_04_BIG5_1024x576_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "AoiNeko字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【天使字幕組】[AngelSub][花咲くいろは 花開物語][04][848x480][BIG5][RV10][RMVB](道歉文 不想看的自離)",
+      "magnet": "magnet:?xt=urn:btih:M6F7LSPXSMO37P4LPW4Z7YN2URSWG5N4&dn=%5BAngelSub%5D%5BHanasaku+Iroha%5D%5B04%5D%5B848x480%5D%5BBIG5%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fshare.newdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.moeing.org%3A7070%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fwww.dm123.cn%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.94kan.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftracker.kmplay.net%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.ahcomic.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.animeun.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.forumcn.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fitv.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbt4.5qzone.net%3A9090%2F&tr=http%3A%2F%2Fbt3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dm258.cn%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.dm258.cn%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 28 Apr 2011 23:13:04 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/205945_AngelSub_04_848x480_BIG5_RV10_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "天使字幕組"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【恶魔岛字幕组】★4月新番【Hanasaku Iroha_花开伊吕波】【第04话】[HDTV][GB][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:R3N34UAU5BZXN5HVTGBJEIWGNMA6DE2Y&dn=%5BEMD%5D%5BHanasaku+Iroha%5D%5B04%5D%5BGB%5D%5BRV10_AAC%5D%5BHDTV%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt.emland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 25 Apr 2011 03:08:38 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/205448_4_Hanasaku_Iroha_04_HDTV_GB_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "恶魔岛字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【悠哈璃羽字幕社】[Hanasaku_Iroha\\花开伊吕波][04][GB][x264][848x480][MP4]",
+      "magnet": "magnet:?xt=urn:btih:IRDTEUSJQXGWZX7YUMO5MJZMZTDVYWKC&dn=%5BUHA-WING%5D%5BHanasaku_Iroha%5D%5B04%5D%5B848x480%5D%5BAVC_AAC%5D+.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.moeing.org%3A7070%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Fshare.xdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.kaicn.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 26 Apr 2011 01:34:30 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/205609_Hanasaku_Iroha_04_GB_x264_848x480_MP4.html",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "悠哈璃羽字幕社"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【星尘字幕组】【花开伊吕波|花开物语_Hanasaku Iroha】【04】【青鹭狂想曲】【GB】【RMVB_AAC】",
+      "magnet": "magnet:?xt=urn:btih:E4SI5DKTJ7FJVNOUHQ7IRFTKZUNUCI6I&dn=%5BSD%5D%5BHanasaku+Iroha%5D%5B04%5D%5BGB%5D%5B848X480%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.kg%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Fbittrk.appspot.com%2Fannounce&tr=http%3A%2F%2Fred.tracker.prq.to%3A80%2Fannounce&tr=http%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=http%3A%2F%2Fsombarato.org%3A6969%2Fannounce&tr=http%3A%2F%2Fopentracker.fr333dom.com%3A6666%2Fannounce&tr=http%3A%2F%2Ftracker.ex.ua%3A80%2Fannounce&tr=http%3A%2F%2Fpirates-united-tracker.doesntexist.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=https%3A%2F%2Fbittrk.appspot.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 26 Apr 2011 07:48:37 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/205636_Hanasaku_Iroha_04_GB_RMVB_AAC.html",
+      "score": 0,
+      "quality": {
+        "group": "星尘字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] 花咲くいろは 第04話 「第四話 青鷺ラプソディー」 (MX 1280x720 x264).mp4",
+      "magnet": "magnet:?xt=urn:btih:bb041d6146181c9d126d262a2c492cc6513aeef5&dn=%5BRaws-4U%5D%20%E8%8A%B1%E5%92%B2%E3%81%8F%E3%81%84%E3%82%8D%E3%81%AF%20%E7%AC%AC04%E8%A9%B1%20%E3%80%8C%E7%AC%AC%E5%9B%9B%E8%A9%B1%20%E9%9D%92%E9%B7%BA%E3%83%A9%E3%83%97%E3%82%BD%E3%83%87%E3%82%A3%E3%83%BC%E3%80%8D%20%28MX%201280x720%20x264%29.mp4",
+      "infohash": "bb041d6146181c9d126d262a2c492cc6513aeef5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 25 Apr 2011 09:58:00 -0000",
+      "page_url": "https://nyaa.si/download/209137.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 4
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili"
+      "bilibili",
+      "dmhy",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

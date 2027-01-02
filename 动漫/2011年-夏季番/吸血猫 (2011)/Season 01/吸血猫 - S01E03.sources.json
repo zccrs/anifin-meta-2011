@@ -1,0 +1,343 @@
+{
+  "schema": 1,
+  "work_id": "b2194f6fd59d",
+  "title": "吸血猫",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-夏季番/吸血猫 (2011)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【游风字幕組】2011年7月番[吸血猫 Nyanpire][03][720P][简日双语字幕][MP4]",
+      "magnet": "magnet:?xt=urn:btih:6NCFGTZHL4XBM5M7WLW37MY5JVTYLVNM&dn=%5BYOUKAZE%5D%5BNyanpire+The+Animation%5D%5B03%5D%5B______%5D%5B720p%5D%5BMP4%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 03 Jun 2012 01:13:11 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/257683_2011_7_Nyanpire_03_720P_MP4.html",
+      "score": 240,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "游风字幕組"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[FLsnow][雪飘工作室7月新番][吸血猫][Nyanpire][03][720p 繁体外挂]",
+      "magnet": "magnet:?xt=urn:btih:7AL7CWAKFTPSDTSD5PJGVZU2S4FJRT5Z&dn=%5BFLsnow%5D%5BNyanpire%5D%5BHDTVRIP%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fv6.nyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 21 Jul 2011 21:26:50 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216079_FLsnow_7_Nyanpire_03_720p.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "FLsnow"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[曙光社][Nyanpire 吸血猫][03][简中外挂][720P][MKV]",
+      "magnet": "magnet:?xt=urn:btih:KQXXU3UUPCSFILBJHQGR75ALGPXA4OBL&dn=%5BSGS%5D%5BNyanpire%5D%5B1280x720%5D%5Bx264_AAC%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 21 Jul 2011 21:34:15 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216081_Nyanpire_03_720P_MKV.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "曙光社"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "★御宅千夏&DHR動研★ [吸血貓][Nyanpire][03][720P][繁體]（千夏招募繁化人員）",
+      "magnet": "magnet:?xt=urn:btih:RAZHU7JRCBCGIDTJQCWJKRBCJVYUQG4T&dn=%5BAirota%26DHR%5D%5BNyanpire%5D%5B03%5D%5B1280x720%5D%5Bx264_AAC%5D%5BBIG5%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 22 Jul 2011 05:43:57 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216136_DHR_Nyanpire_03_720P.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【AcgmTHK字幕社】★七月新番【吸血貓】第03話 繁體 720P_Mp4",
+      "magnet": "magnet:?xt=urn:btih:PM23KNWSH4PPTZO4462Q52SV53M56IU4&dn=%5BAcgmTHK%5D%5BNyanpire%5D%5B03%5D%5BBIG5%5D%5B720P%5D%5Bx264_AAC%5D%5BA1B014B5%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt1.btally.net%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 21 Jul 2011 22:08:19 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216093_AcgmTHK_03_720P_Mp4.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "AcgmTHK字幕社"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【异域字幕組】★[吸血猫][nyanpire][03][简体][720P][MKV]",
+      "magnet": "magnet:?xt=urn:btih:KAVC7TOMIIC5NJST3VJNAMAOKJ4FBLBZ&dn=%5B_____%5D%5B___%5D%5Bnyanpire%5D%5B03%5D%5B1280x720%5D%5B__%5D.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fshare.yydm.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.sumisora.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Fedu.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.ahcomic.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.ai-sky.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.kaicn.com%3A2710%2Fannounce&tr=http%3A%2F%2Fa.tk.btcomic.net%3A9000%2Fannounce&tr=http%3A%2F%2Fb.tk.btcomic.net%3A9000%2Fannounce&tr=http%3A%2F%2Ftk.btcomic.net%2Fannounce&tr=http%3A%2F%2Fbt.titapark.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 21 Jul 2011 08:17:27 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216023_nyanpire_03_720P_MKV.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "异域字幕組"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[轻之国度][吸血猫/Nyanpire][第03话][GB][480P][MP4]",
+      "magnet": "magnet:?xt=urn:btih:MKLURMWH46EWZLRBZYAYRPNFNXBQDCSH&dn=%5BLKSUB%5DNyanpire%5D%5B03%5D%5BGB%5D%5B480P%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.sumisora.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.newdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.openbittorrrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 21 Jul 2011 16:03:24 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216052_Nyanpire_03_GB_480P_MP4.html",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "轻之国度"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[曙光社][Nyanpire 吸血猫][03][简中][848x480][MP4]",
+      "magnet": "magnet:?xt=urn:btih:L2YIUOH3PAZ2ISSBL7WKUWSAIPGDFXVQ&dn=%5BSGS%5D%5BNyanpire%5D%5B03%5D%5B848x480%5D%5Bsc%5D%5BBEC5FE28%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 21 Jul 2011 01:44:05 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216010_Nyanpire_03_848x480_MP4.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "曙光社"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【异域字幕組】★[吸血猫][nyanpire][03][简体][1024x576][rmvb]",
+      "magnet": "magnet:?xt=urn:btih:EO4SFAF7LPFLCAIBGQFRCFPTUUKZKVLW&dn=%5B_____%5D%5B___%5D%5Bnyanpire%5D%5B03%5D%5B1024x576%5D%5B__%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 21 Jul 2011 08:28:11 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216025_nyanpire_03_1024x576_rmvb.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "异域字幕組"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【異域字幕組】★ [吸血貓][nyanpire][03][繁體][704x396][rmvb]",
+      "magnet": "magnet:?xt=urn:btih:FPN6RPK55TSLIEQHK6VJNYFYZNCQW5CI&dn=%5B_____%5D%5B___%5D%5Bnyanpire%5D%5B03%5D%5B704x396%5D%5B__%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 21 Jul 2011 00:57:38 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216005_nyanpire_03_704x396_rmvb.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "異域字幕組"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【異域字幕組】★[吸血貓][nyanpire][03][繁體][1024x576][rmvb]",
+      "magnet": "magnet:?xt=urn:btih:PA7HMA7ZLZTOUSCTZ3VJBV4VRCQ273BW&dn=%5B_____%5D%5B___%5D%5Bnyanpire%5D%5B03%5D%5B1024x576%5D%5B__%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 21 Jul 2011 08:24:08 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216024_nyanpire_03_1024x576_rmvb.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "異域字幕組"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻樱字幕组】【7月新番】吸血猫 nyanpire[03][RV10][848X480]",
+      "magnet": "magnet:?xt=urn:btih:COZKVSSBTC5OCPKO5LQDX25G5WNEI2MQ&dn=%5BHYSUB%5Dnyanpaia%5B04%5D%5BGB_RV10%5D%5B848X480%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 28 Jul 2011 11:31:43 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216988_7_nyanpire_03_RV10_848X480.html",
+      "score": 50,
+      "quality": {
+        "group": "幻樱字幕组"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻樱字幕组】【7月新番】吸血猫 nyanpire[03][RV10][848X480]",
+      "magnet": "magnet:?xt=urn:btih:7DU2GNQYCHWMX2DD4AUQ7EDMZWUC7FRQ&dn=%5BHYSUB%5Dnyanpaia%5B03%5D%5BGB_RV10%5D%5B848X480%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 21 Jul 2011 09:40:46 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216028_7_nyanpire_03_RV10_848X480.html",
+      "score": 50,
+      "quality": {
+        "group": "幻樱字幕组"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[OTL字幕組][吸血貓_吸血喵_nyanpire][03][480P][BIG5][MP4]",
+      "magnet": "magnet:?xt=urn:btih:JMVK4CSIPRCD2NQ2ZE56OU6BL2K63D5G&dn=%5BOTLSUB%5D%5BNyanpire%5D%5B03%5D%5B480P%5D%5BBIG5%5D%5BMP4%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Ftracker.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannouncea&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.xdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 21 Jul 2011 23:28:53 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216111_OTL_nyanpire_03_480P_BIG5_MP4.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "OTL字幕組"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【Dymy字幕組】【Nyanpire The Animation_吸血貓】【第03話】【BIG5】【1024X576】【RMVB】",
+      "magnet": "magnet:?xt=urn:btih:BGM42NY7CJAUNPS6V2B35YRU2NHDXO34&dn=%5BDymy%5D%5BNyanpire+The+Animation%5D%5B03%5D%5BBIG5%5D%5B1024X576%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce.php&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbttrack.9you.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 21 Jul 2011 07:25:57 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216020_Dymy_Nyanpire_The_Animation_03_BIG5_1024X576_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "Dymy字幕組"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【Dymy字幕組】【Nyanpire The Animation_吸血貓】【第03話】【BIG5】【1280X720】【MP4】",
+      "magnet": "magnet:?xt=urn:btih:UBWUKMHDYJXFFJER7MYQ2IKV2PIEBMU6&dn=%5BDymy%5D%5BNyanpire+The+Animation%5D%5B03%5D%5BBIG5%5D%5B1280X720%5D%2821CA0ED6%29.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce.php&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbttrack.9you.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 22 Jul 2011 07:30:13 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216147_Dymy_Nyanpire_The_Animation_03_BIG5_1280X720_MP4.html",
+      "score": 0,
+      "quality": {
+        "group": "Dymy字幕組"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【WOLF字幕組】★7月新番【吸血貓_Nyanpire】【第03話】[BIG5][848X480][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:UZHX6KFJOZUZ3JAKNC6U2RYBUPGJKJSB&dn=%5BWOLF%5D%5BNyanpire%5D%5B03%5D%5BBIG5%5D%5BRV10%5D%5B848X480%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftk2.greedland.net%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.prq.to%3A80%2Fannounce&tr=http%3A%2F%2Fbt.romman.net%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.romman.net%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 21 Jul 2011 07:43:47 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216021_WOLF_7_Nyanpire_03_BIG5_848X480_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "WOLF字幕組"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【三年五班字幕组】吸血猫_nyanpire 第03话[1280X720][GB]",
+      "magnet": "magnet:?xt=urn:btih:UDZWBSKFSIPKDCL6RS2GXEBD62ZL4D6G&dn=%5B3n5b%5D%5Bnyanpaia%5D%5B03%5D%5BGB%5D%5B1280x720%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 21 Jul 2011 00:46:12 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216004_nyanpire_03_1280X720_GB.html",
+      "score": 0,
+      "quality": {
+        "group": "三年五班字幕组"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【黑白映画字幕社】★7月新番[吸血猫 Nyanpire The Animation ][第03话][GB][848x480][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:LBH7AH66746WKVZFIRMM7JHZIBC4AZBP&dn=%5BHBYH%5D%5BNyanpire+The+Animation+%5D%5B03%5D%5BGB%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 21 Jul 2011 23:40:57 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216113_7_Nyanpire_The_Animation_03_GB_848x480_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "黑白映画字幕社"
+      },
+      "episode": 3
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

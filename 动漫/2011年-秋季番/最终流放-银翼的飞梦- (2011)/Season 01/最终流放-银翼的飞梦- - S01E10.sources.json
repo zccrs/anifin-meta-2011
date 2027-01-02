@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "809d8caa9b4e",
+  "title": "最终流放-银翼的飞梦-",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/最终流放-银翼的飞梦- (2011)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] ラストエグザイル-銀翼のファム- 第10話 「Illegal move」 (TBS 1280x720 x264).mp4",
+      "magnet": "magnet:?xt=urn:btih:a6099d7cdb7af7b4bef73945701f8c5ac9a1512d&dn=%5BRaws-4U%5D%20%E3%83%A9%E3%82%B9%E3%83%88%E3%82%A8%E3%82%B0%E3%82%B6%E3%82%A4%E3%83%AB-%E9%8A%80%E7%BF%BC%E3%81%AE%E3%83%95%E3%82%A1%E3%83%A0-%20%E7%AC%AC10%E8%A9%B1%20%E3%80%8CIllegal%20move%E3%80%8D%20%28TBS%201280x720%20x264%29.mp4",
+      "infohash": "a6099d7cdb7af7b4bef73945701f8c5ac9a1512d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 24 Dec 2011 05:20:00 -0000",
+      "page_url": "https://nyaa.si/download/270792.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] ラストエグザイル-銀翼のファム- 第10話(総集編) 「First adjournment」 (TBS 1280x720 x264).mp4",
+      "magnet": "magnet:?xt=urn:btih:869e8fdb5741e9b47bbd134afaeb39a472d7cdb6&dn=%5BRaws-4U%5D%20%E3%83%A9%E3%82%B9%E3%83%88%E3%82%A8%E3%82%B0%E3%82%B6%E3%82%A4%E3%83%AB-%E9%8A%80%E7%BF%BC%E3%81%AE%E3%83%95%E3%82%A1%E3%83%A0-%20%E7%AC%AC10%E8%A9%B1%28%E7%B7%8F%E9%9B%86%E7%B7%A8%29%20%E3%80%8CFirst%20adjournment%E3%80%8D%20%28TBS%201280x720%20x264%29.mp4",
+      "infohash": "869e8fdb5741e9b47bbd134afaeb39a472d7cdb6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 17 Dec 2011 08:01:00 -0000",
+      "page_url": "https://nyaa.si/download/269190.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 10
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

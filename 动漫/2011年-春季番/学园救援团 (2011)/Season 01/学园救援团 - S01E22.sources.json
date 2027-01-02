@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "work_id": "d3b9f143ce98",
+  "title": "学园救援团",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-春季番/学园救援团 (2011)",
+  "season": 1,
+  "episode": 22,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【异域字幕组】★ [学园救援团][SKET Dance][22][720P][简体][MKV]",
+      "magnet": "magnet:?xt=urn:btih:XEVS7VPNHJEDOU42WK25KLMW55HIQHRX&dn=%5B_____%5D%5B_____%5D%5BSKET+Dance%5D%5B22%5D%5B1280x720%5D%5B__%5D.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fshare.yydm.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.sumisora.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Fedu.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.ahcomic.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.ai-sky.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.kaicn.com%3A2710%2Fannounce&tr=http%3A%2F%2Fa.tk.btcomic.net%3A9000%2Fannounce&tr=http%3A%2F%2Fb.tk.btcomic.net%3A9000%2Fannounce&tr=http%3A%2F%2Ftk.btcomic.net%2Fannounce&tr=http%3A%2F%2Fbt.titapark.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 02 Sep 2011 07:32:23 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/222007_SKET_Dance_22_720P_MKV.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "异域字幕组"
+      },
+      "episode": 22
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【异域字幕组】★ [学园救援团][SKET Dance][22][1024x576][简体][rmvb]",
+      "magnet": "magnet:?xt=urn:btih:XO4DUIZP3HKX6QXE4CJVNO6AIOAPRR5B&dn=%5B_____%5D%5B_____%5D%5BSKET+Dance%5D%5B22%5D%5B1024x576%5D%5B__%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 02 Sep 2011 08:15:55 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/222009_SKET_Dance_22_1024x576_rmvb.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "异域字幕组"
+      },
+      "episode": 22
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【猪猪字幕组】★4月新番 学园救援团 Sket Dance 第22话【RMVB/简体】[848x480]",
+      "magnet": "magnet:?xt=urn:btih:FFFMOMDFYJOCYKIX4G5VMJWARBRP7YTC&dn=%5Bjumpcn%5D%5BSket+Dance%5D%5B22%5D%5BGB%5D%5B848x480%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.thepiratebay.org%2Fannounce&tr=http%3A%2F%2Fbittorrent.dyndns.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.ydy.com%3A95%2Fannounce&tr=http%3A%2F%2Ftracker2.bt-chat.com%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftnp.net.pl%3A3535%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.2djgame.net%3A9000%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.manmi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.jumpcn.com%3A8181%2Fannounce&tr=http%3A%2F%2Fwww.dm123.cn%3A2710%2Fannounce&tr=http%3A%2F%2Fwww.dm123.cn%3A2770%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftk.share.xunlei.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.romman.net%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.romman.net%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.romman.net%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A6060%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 01 Sep 2011 21:00:20 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/221962_4_Sket_Dance_22_RMVB_848x480.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "猪猪字幕组"
+      },
+      "episode": 22
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【異域字幕組】★ [學園救援團][SKET Dance][22][848x480][繁體][rmvb]",
+      "magnet": "magnet:?xt=urn:btih:CK4LWZWCDQ7VVHQGEBGOKECCGCCEVETA&dn=%5B_____%5D%5B_____%5D%5BSKET+Dance%5D%5B22%5D%5B848x480%5D%5B__%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 02 Sep 2011 07:37:49 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/222008_SKET_Dance_22_848x480_rmvb.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "異域字幕組"
+      },
+      "episode": 22
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【豬豬字幕組】★4月新番 學園救援團 Sket Dance 第22話【RMVB/繁體】[848x480]",
+      "magnet": "magnet:?xt=urn:btih:HD5PIIHXSGK6P5NPVCHW3SHBP4XG2U2Q&dn=%5Bjumpcn%5D%5BSket+Dance%5D%5B22%5D%5BBig5%5D%5B848x480%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.thepiratebay.org%2Fannounce&tr=http%3A%2F%2Fbittorrent.dyndns.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.ydy.com%3A95%2Fannounce&tr=http%3A%2F%2Ftracker2.bt-chat.com%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftnp.net.pl%3A3535%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.2djgame.net%3A9000%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.manmi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.jumpcn.com%3A8181%2Fannounce&tr=http%3A%2F%2Fwww.dm123.cn%3A2710%2Fannounce&tr=http%3A%2F%2Fwww.dm123.cn%3A2770%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftk.share.xunlei.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.romman.net%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.romman.net%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.romman.net%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A6060%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 01 Sep 2011 21:13:17 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/221963_4_Sket_Dance_22_RMVB_848x480.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "豬豬字幕組"
+      },
+      "episode": 22
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "动漫之家[DmzJ字幕组][4月新番][SKET_DANCE_学园救援团][22][HDTV][rmvb+mkv]",
+      "magnet": "magnet:?xt=urn:btih:ENQNGJXARKUECG5VS5EXG67KGW3MJ5QR&dn=%5BDmzJ%5D%5BSKET_DANCE%5D%5B22%5D%5BHDTV%5D%5Brmvb%2Bmkv%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fshare.xdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 02 Sep 2011 19:33:39 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/222089_DmzJ_4_SKET_DANCE_22_HDTV_rmvb_mkv.html",
+      "score": 0,
+      "quality": {},
+      "episode": 22
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

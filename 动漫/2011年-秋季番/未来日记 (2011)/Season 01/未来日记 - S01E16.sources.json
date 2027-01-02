@@ -1,0 +1,419 @@
+{
+  "schema": 1,
+  "work_id": "9b1a6a21e292",
+  "title": "未来日记",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/未来日记 (2011)",
+  "season": 1,
+  "episode": 16,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[雪酷字幕组&曙光社][Mirai_Nikki 未来日记][16][720P][繁简外挂][MKV]",
+      "magnet": "magnet:?xt=urn:btih:QLWRJGT466ZQM5W5UWTQPDCJTHGS2MA6&dn=%5BSC-OL%26SGS%5D%5BMirai_Nikki%5D%5B1280X720%5D%5BMKV%5D&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 03 Feb 2012 03:01:57 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/241235_Mirai_Nikki_16_720P_MKV.html",
+      "score": 240,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "雪酷字幕组&曙光社"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【TSDM字幕組】[未来日记][Mirai Nikki][16][720p][简繁内挂][MKV]",
+      "magnet": "magnet:?xt=urn:btih:PQQNVRZHD6ZBJQFPVOEVH4USPVACJOIS&dn=%5BTSDM%5D%5BMirai_Nikki%5D%5B16%5D%5BGB%26BIG5%5D%5BMKV%5D%5B720P%5D&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2F61.78.56.133%3A6969%2Fannounce&tr=http%3A%2F%2F66.90.73.173%3A2080%2Fannounce&tr=http%3A%2F%2F66.90.101.220%3A2080%2Fannounce&tr=http%3A%2F%2Fbt.7081.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.btbbt.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.cn5566.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.cnxp.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.cnxp.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.eastgame.net%3A81%2Fannounce&tr=http%3A%2F%2Fbt.eastgame.net%3A82%2Fannounce&tr=http%3A%2F%2Fbt.eastgame.net%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.eastgame.net%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.greedland.net%3A7171%2Fannoun&tr=http%3A%2F%2Fbt.gamesir.com%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.gamesir.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.gamesir.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.greedland.net%3A7000%2Fannounce&tr=http%3A%2F%2Fbt.lcun.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.newmov.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.uglab.org%3A6800%2Fannounce&tr=http%3A%2F%2Fbt.yhcmovie.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.yikuai.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.zingking.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt1.btbbt.com%3A7000%2Fannounce&tr=http%3A%2F%2Fbt2.btbbt.com%3A8000%2Fannounce&tr=http%3A%2F%2Fbt3.btbbt.com%3A8000%2Fannounce&tr=http%3A%2F%2Fbt2.uglab.org%3A6800%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtbtbt.vicp.net%3A8000%2Fannounce&tr=http%3A%2F%2Fdrm.btbbt.com%3A7070%2Fannounce&tr=http%3A%2F%2Fgshk.happy-host.com%2Ftest%2Fannounce.php&tr=http%3A%2F%2Fmiriamyeung.com.tw%3A6969%2Fannounce&tr=http%3A%2F%2Fskyland.sytes.net%3A6969%2Fannounce&tr=http%3A%2F%2Fthomas.myftp.biz%3A6969%2Fannounce&tr=http%3A%2F%2Ftk.fm386.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftoylet.homeip.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker1.desitorrents.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker2.desitorrents.com%3A6969%2Fannounce&tr=http%3A%2F%2Fxor.twbbs.org%3A7070%2Fannounce&tr=http%3A%2F%2Fwww.17yy.com%3A8020%2Fannounce&tr=http%3A%2F%2Fwww.92bt.com%3A5678%2Fannounce&tr=http%3A%2F%2Fwww.certcity.net%3A6969%2Fannounce&tr=http%3A%2F%2Fwww.jmsky.com%3A6969%2Fannounce&tr=http%3A%2F%2Fwww.manfen.net%3A7802%2Fannounce&tr=http%3A%2F%2Fwww.potuk.org%3A2710%2Fannounce&tr=http%3A%2F%2Fwww.shooter.cn%3A61029%2Fannounce&tr=http%3A%2F%2Fwww.vvsoft.net%3A6969%2Fannounce&tr=http%3A%2F%2Fwww.website.net%2Fannounce&tr=http%3A%2F%2Fwww.yikuai.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 30 Jan 2012 15:26:56 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/240819_TSDM_Mirai_Nikki_16_720p_MKV.html",
+      "score": 240,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "TSDM字幕組"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[四魂製作組][Mirai Nikki 未來日記][16][BIG5_GB繁簡][720P][MKV]",
+      "magnet": "magnet:?xt=urn:btih:UZBBAIDAZU4ADV7UXKEQCCLT63FQT7RI&dn=%5B4hun%5D%5BMirai_Nikki%5D%5B16%5D%5B720P%5D%5BBIG5_GB%5D%5BX264_AAC%5D%28E7E7C30E%29.mkv&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A81%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.frozen-layer.net%3A6969%2Fannounce&tr=http%3A%2F%2Fmkfs.ru%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 03 Feb 2012 09:00:22 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/241257_Mirai_Nikki_16_BIG5_GB_720P_MKV.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "四魂製作組"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[四魂製作組][Mirai Nikki 未來日記][16][BIG5繁體][720P][MP4]",
+      "magnet": "magnet:?xt=urn:btih:F33ILMHFJ63HGILTC22K6LLEJZ5F4XDJ&dn=%5B4hun%5D%5BMirai_Nikki%5D%5B16%5D%5B720P%5D%5BBIG5%5D%5BX264_AAC%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A81%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.frozen-layer.net%3A6969%2Fannounce&tr=http%3A%2F%2Fmkfs.ru%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 30 Jan 2012 06:25:12 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/240769_Mirai_Nikki_16_BIG5_720P_MP4.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "四魂製作組"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【雪酷字幕組&SGS曙光社】★十月新番【未來日記】第16話 BIG5繁體 720P MP4 高清推廣",
+      "magnet": "magnet:?xt=urn:btih:STXPFQHHERT255EG3QYDFASJWNK4VWBM&dn=%5BSC-OL%26SGS%5D%5BMirai+Nikki%5D%5B16%5D%5BBIG5%5D%5BX264_AAC%5D%5B720P%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 30 Jan 2012 06:03:37 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/240768_SGS_16_BIG5_720P_MP4.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "雪酷字幕組&SGS曙光社"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【动漫国字幕组】★10月新番[未来日记][16][848X480][简体][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:Q5HR424DOB6EFS73NJQGNO465D4OUSTZ&dn=%5BDMG%5D%5BMirai+nikki%5D%5B16%5D%5B848x480%5D%5BGB%5D.rmvb&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce%3B&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce%3B&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.prq.to%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Farea51.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fpow7.com%2Fannounce&tr=http%3A%2F%2Feztv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Feztv.tracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 30 Jan 2012 14:42:05 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/240815_10_16_848X480_RMVB.html",
+      "score": 120,
+      "quality": {
+        "subtitles": "中文",
+        "group": "动漫国字幕组"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【TSDM字幕組】[未来日记][Mirai Nikki][16][480P][BIG5繁體][PC&PSP兼容MP4]",
+      "magnet": "magnet:?xt=urn:btih:RXKUHXVIA73LG36E2DOKSPJNUTJEQC7R&dn=%5BTSDM%5D%5BMirai_Nikki%5D%5B16%5D%5BBIG5%5D%5BMP4%5D%5B480P%5D%5BPSP%26PC%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannonuce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 30 Jan 2012 08:02:02 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/240773_TSDM_Mirai_Nikki_16_480P_BIG5_PC_PSP_MP4.html",
+      "score": 100,
+      "quality": {
+        "resolution": "480p",
+        "subtitles": "中文",
+        "group": "TSDM字幕組"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【TSDM字幕组】[未来日记][Mirai Nikki][16][480P][GB简体][PC&PSP兼容MP4]",
+      "magnet": "magnet:?xt=urn:btih:T5YDC7PAVDAFCG4DC2ZHMSZTY37WSHJS&dn=%5BTSDM%5D%5BMirai_Nikki%5D%5B16%5D%5BGB%5D%5BMP4%5D%5B480P%5D%5BPSP%26PC%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannonuce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 30 Jan 2012 08:41:45 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/240776_TSDM_Mirai_Nikki_16_480P_GB_PC_PSP_MP4.html",
+      "score": 100,
+      "quality": {
+        "resolution": "480p",
+        "subtitles": "中文",
+        "group": "TSDM字幕组"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【動漫國字幕組】★10月新番[未來日記][16][PSP_480P][繁體][MP4]",
+      "magnet": "magnet:?xt=urn:btih:HDVGDNNOHPHU2OW4HWQWH6WTJUJI4Q4X&dn=%5BDMG%5D%5BMirai+nikki%5D%5B16%5D%5BAVC_AAC%5D%5BPSP_480P%5D%5BBIG5%5D%282DB78B42%29.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbyteshower.appspot.com%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A8080%2Fannounce.php&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.eutorrents.com%2Fannounce.php&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounceexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Fcalu-atrack.appspot.com%2Fannounce&tr=http%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 04 Feb 2012 21:54:00 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/241453_10_16_PSP_480P_MP4.html",
+      "score": 100,
+      "quality": {
+        "resolution": "480p",
+        "subtitles": "中文",
+        "group": "動漫國字幕組"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【雪酷字幕組&SGS曙光社】★十月新番【未來日記】第16話 BIG5繁體 480P MP4",
+      "magnet": "magnet:?xt=urn:btih:JJUIN4IYYEYU6XDM4BENKXRT5SJAJUWP&dn=%5BSC-OL%26SGS%5D%5BMirai+Nikki%5D%5B16%5D%5BBIG5%5D%5BX264_AAC%5D%5B480P%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 30 Jan 2012 06:33:22 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/240770_SGS_16_BIG5_480P_MP4.html",
+      "score": 100,
+      "quality": {
+        "resolution": "480p",
+        "subtitles": "中文",
+        "group": "雪酷字幕組&SGS曙光社"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[四魂製作組][Mirai Nikki 未來日記][16][BIG5繁體][1024X576][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:AIE2EVWHX7RQYVOJ2EMB4AUIMPZVBUKZ&dn=%5B4hun%5D%5BMirai_Nikki%5D%5B16%5D%5B576P%5D%5BBIG5%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A81%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.frozen-layer.net%3A6969%2Fannounce&tr=http%3A%2F%2Fmkfs.ru%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 30 Jan 2012 05:39:36 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/240767_Mirai_Nikki_16_BIG5_1024X576_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "四魂製作組"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[四魂製作組][Mirai Nikki 未來日記][16][BIG5繁體][848X480][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:TLGBZPXQT6GB2CT3LKKY3QR3COACS2CC&dn=%5B4hun%5D%5BMirai_Nikki%5D%5B16%5D%5B480P%5D%5BBIG5%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A81%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.frozen-layer.net%3A6969%2Fannounce&tr=http%3A%2F%2Fmkfs.ru%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 30 Jan 2012 05:24:05 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/240766_Mirai_Nikki_16_BIG5_848X480_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "四魂製作組"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "★御宅千夏&DHR動研&Sakura Cafe★ [未來日記][Mirai_nikki][16][848 × 480][繁體](附上OP2的歌詞解析)",
+      "magnet": "magnet:?xt=urn:btih:EMMVD4XK2OVDJCX6BRZNMDKXG6PXHPHB&dn=%5BAirota_DHR_Sakura+Cafe%5D%5BMirai_Nikki%5D&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 31 Jan 2012 17:50:35 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/240938_DHR_Sakura_Cafe_Mirai_nikki_16_848_480_OP2.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【動漫國字幕組】★10月新番[未來日記][16][848X480][繁體][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:3S5ERFLQIVNYLXBWZRNBUGTQIGFIIWFO&dn=%5BDMG%5D%5BMirai+nikki%5D%5B16%5D%5B848x480%5D%5BBIG5%5D.rmvb&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce%3B&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce%3B&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.prq.to%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Farea51.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fpow7.com%2Fannounce&tr=http%3A%2F%2Feztv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Feztv.tracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 30 Jan 2012 14:41:05 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/240814_10_16_848X480_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "動漫國字幕組"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【异域字幕组】★ [未来日记][Mirai Nikki][16][1024x576][简体][MP4]",
+      "magnet": "magnet:?xt=urn:btih:24TE63LSAO4C67WQMTP56KBO4DWAQR3Z&dn=%5B_____%5D%5B____%5D%5BMirai+Nikki%5D%5B16%5D%5B1024x576%5D%5B__%5D%5BMP4%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 30 Jan 2012 12:13:38 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/240799_Mirai_Nikki_16_1024x576_MP4.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "异域字幕组"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【异域字幕组】★ [未来日记][Mirai Nikki][16][1280x720][简体][MKV]",
+      "magnet": "magnet:?xt=urn:btih:DB6FRLUBQK62WLSSQWOBNMLYNTPIV5OS&dn=%5B_____%5D%5B____%5D%5BMirai+Nikki%5D%5B16%5D%5B1280x720%5D%5B__%5D.mkv&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fshare.yydm.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.sumisora.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Fedu.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.ahcomic.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.ai-sky.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.kaicn.com%3A2710%2Fannounce&tr=http%3A%2F%2Fa.tk.btcomic.net%3A9000%2Fannounce&tr=http%3A%2F%2Fb.tk.btcomic.net%3A9000%2Fannounce&tr=http%3A%2F%2Ftk.btcomic.net%2Fannounce&tr=http%3A%2F%2Fbt.titapark.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 30 Jan 2012 11:53:31 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/240792_Mirai_Nikki_16_1280x720_MKV.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "异域字幕组"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【異域字幕組】★ [未來日記][Mirai Nikki][16][1024x576][繁體][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:TMNRX47DAIEMMDEW3U4ZA76ZIEXAPK2C&dn=%5B_____%5D%5B____%5D%5BMirai+Nikki%5D%5B16%5D%5B1024x576%5D%5B__%5D.rmvb&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 30 Jan 2012 12:01:43 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/240795_Mirai_Nikki_16_1024x576_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "異域字幕組"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【BBA字幕组】【未来日记】[16][GB][1024x576][MP4]附115&招募中",
+      "magnet": "magnet:?xt=urn:btih:UB4ZOSAP3ON4A3PGUNFTTK6GCD3GIF4X&dn=%5BBBAsubs%5D%5BMirai+Nikki%5D%5B16%5D%5BGB%5D%5B1024x576%5D%5BMP4%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 25 Feb 2012 11:43:32 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/244151_BBA_16_GB_1024x576_MP4_115.html",
+      "score": 0,
+      "quality": {
+        "group": "BBA字幕组"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【Dymy字幕組】【Mirai_Nikki_未來日記】【16】【BIG5】【1024X576】【RMVB】",
+      "magnet": "magnet:?xt=urn:btih:DS3U7VQQCPZ7K62YMKZYWLMEUYMDCCOO&dn=%5BDymy%5D%5BMirai_Nikki%5D%5B16%5D%5BBIG5%5D%5B1024X576%5D.rmvb&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbttrack.9you.com%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftracker-1.podmailing.com%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A81%2Fannounce&tr=http%3A%2F%2Ftracker.moeing.org%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 31 Jan 2012 00:58:54 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/240869_Dymy_Mirai_Nikki_16_BIG5_1024X576_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "Dymy字幕組"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【Dymy字幕組】【Mirai_Nikki_未來日記】【16】【BIG5】【1280X720】【MKV】",
+      "magnet": "magnet:?xt=urn:btih:E2N474HPZSN3SC6XD4RSG2JFVILCUIEI&dn=%5BDymy%5D%5BMirai_Nikki%5D%5B16%5D%5BBIG5%5D%5B720P%5D&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%3A80%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Farea51.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Feztv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Feztv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce&tr=http%3A%2F%2Fbttrack.9you.com%3A8080%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Fpow7.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 01 Feb 2012 18:36:29 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/241063_Dymy_Mirai_Nikki_16_BIG5_1280X720_MKV.html",
+      "score": 0,
+      "quality": {
+        "group": "Dymy字幕組"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【悠哈璃羽字幕社】[Mirai Nikki\\未来日记][16][GB][x264][1280X720][mp4]",
+      "magnet": "magnet:?xt=urn:btih:2ANU6OKMVPKEV75FKD7V7OX76XD226QH&dn=%5BUHA-WING%5D%5BMirai+Nikki%5D%5B16%5D%5B1280x720%5D%5BAVC_+AAC%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.moeing.org%3A7070%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Fshare.xdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.kaicn.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.csze.com%2Fannounce&tr=http%3A%2F%2Ftracker.csze.com%2Fannounce.php&tr=http%3A%2F%2Ftracker.csze.com%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 31 Jan 2012 00:33:12 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/240867_Mirai_Nikki_16_GB_x264_1280X720_mp4.html",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "悠哈璃羽字幕社"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【悠哈璃羽字幕社】[Mirai Nikki\\未来日记][16][GB][x264][848X480][mp4]",
+      "magnet": "magnet:?xt=urn:btih:544IXGTXNU3L7A7OFHG7R75G2MRXXHZT&dn=%5BUHA-WING%5D%5BMirai+Nikki%5D%5B16%5D%5B848x480%5D%5BAVC_+AAC%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.moeing.org%3A7070%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Fshare.xdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.kaicn.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.csze.com%2Fannounce&tr=http%3A%2F%2Ftracker.csze.com%2Fannounce.php&tr=http%3A%2F%2Ftracker.csze.com%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 31 Jan 2012 00:35:50 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/240868_Mirai_Nikki_16_GB_x264_848X480_mp4.html",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "悠哈璃羽字幕社"
+      },
+      "episode": 16
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] 未来日記 第16話 「修理」 (MX 1280x720 x264).mp4",
+      "magnet": "magnet:?xt=urn:btih:78288bd55e0989880e3a952ef6eb3f781384c9f7&dn=%5BRaws-4U%5D%20%E6%9C%AA%E6%9D%A5%E6%97%A5%E8%A8%98%20%E7%AC%AC16%E8%A9%B1%20%E3%80%8C%E4%BF%AE%E7%90%86%E3%80%8D%20%28MX%201280x720%20x264%29.mp4",
+      "infohash": "78288bd55e0989880e3a952ef6eb3f781384c9f7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 02 Feb 2012 02:41:00 -0000",
+      "page_url": "https://nyaa.si/download/282889.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 16
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

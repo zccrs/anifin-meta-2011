@@ -1,0 +1,291 @@
+{
+  "schema": 1,
+  "work_id": "b2194f6fd59d",
+  "title": "吸血猫",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-夏季番/吸血猫 (2011)",
+  "season": 1,
+  "episode": 9,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[FLsnow][雪飘工作室7月新番][吸血猫][Nyanpire][09][720p 繁体外挂]",
+      "magnet": "magnet:?xt=urn:btih:35HCVLFOAE6OHFR3CJVBR6QKAQ423NES&dn=%5BFLsnow%5D%5BNyanpire%5D%5BHDTVRIP%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fv6.nyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 04 Sep 2011 16:24:58 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/222361_FLsnow_7_Nyanpire_09_720p.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "FLsnow"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[曙光社][Nyanpire 吸血猫][09][简中外挂][720P][MKV]",
+      "magnet": "magnet:?xt=urn:btih:2XZUU3M2H4LE73QITMHOIN65ROKV4RCQ&dn=%5BSGS%5D%5BNyanpire%5D%5B1280x720%5D%5Bx264_AAC%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 02 Sep 2011 00:23:49 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/221983_Nyanpire_09_720P_MKV.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "曙光社"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "★御宅千夏&DHR動研★ [吸血貓][Nyanpire][09][720P][繁體]（去ED版內詳）",
+      "magnet": "magnet:?xt=urn:btih:LNJQZ3QDUSGHAON4SXOGQ2FNHDLEJUR6&dn=%5BAirota%26DHR%5D%5BNyanpire%5D%5B09%5D%5B1280x720%5D%5Bx264_AAC%5D%5BBIG5%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 03 Sep 2011 22:38:30 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/222256_DHR_Nyanpire_09_720P_ED.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【AcgmTHK字幕社】★七月新番【吸血貓】第09話 繁體 HDTV_720P",
+      "magnet": "magnet:?xt=urn:btih:G2LTLULWM6SNIZ36F5SFNRT5QBY7YX52&dn=%5BAcgmTHK%5D%5BNyanpire%5D%5B09%5D%5BBIG5%5D%5B720P%5D%5Bx264_AAC%5D%5B3487BA53%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt1.btally.net%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 11 Sep 2011 16:26:52 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/223196_AcgmTHK_09_HDTV_720P.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "AcgmTHK字幕社"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【异域字幕組】★ [吸血猫][nyanpire][09][简体][720P][MKV]",
+      "magnet": "magnet:?xt=urn:btih:7PHMQHSTTDAZYKXRKOULW3US5FXYYLRU&dn=%5B_____%5D%5B___%5D%5Bnyanpire%5D%5B09%5D%5B1280x720%5D%5B__%5D.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fshare.yydm.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.sumisora.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Fedu.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.ahcomic.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.ai-sky.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.kaicn.com%3A2710%2Fannounce&tr=http%3A%2F%2Fa.tk.btcomic.net%3A9000%2Fannounce&tr=http%3A%2F%2Fb.tk.btcomic.net%3A9000%2Fannounce&tr=http%3A%2F%2Ftk.btcomic.net%2Fannounce&tr=http%3A%2F%2Fbt.titapark.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 01 Sep 2011 20:16:12 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/221956_nyanpire_09_720P_MKV.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "异域字幕組"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[曙光社][Nyanpire 吸血猫][09][简中][848x480][MP4]",
+      "magnet": "magnet:?xt=urn:btih:MCZZV6SWCTUEKY5PTM4QSC56C6CCBZDH&dn=%5BSGS%5D%5BNyanpire%5D%5B09%5D%5B848x480%5D%5Bsc%5D%5BD9F2B0A1%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 02 Sep 2011 00:21:11 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/221982_Nyanpire_09_848x480_MP4.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "曙光社"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【异域字幕組】★ [吸血猫][nyanpire][09][1024x576][简体][rmvb]",
+      "magnet": "magnet:?xt=urn:btih:HLTYNZU5U4YSK4P7P36DIK6N7EEZ5WQK&dn=%5B_____%5D%5B___%5D%5Bnyanpire%5D%5B09%5D%5B1024x576%5D%5B__%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 01 Sep 2011 20:00:56 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/221953_nyanpire_09_1024x576_rmvb.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "异域字幕組"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【异域字幕組】★ [吸血猫][nyanpire][09][1024x576][繁体][rmvb]",
+      "magnet": "magnet:?xt=urn:btih:JYRJOJU4YL3DVJ6DWHACSK6BNG4X5ANH&dn=%5B_____%5D%5B___%5D%5Bnyanpire%5D%5B09%5D%5B1024x576%5D%5B__%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 01 Sep 2011 19:56:56 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/221950_nyanpire_09_1024x576_rmvb.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "异域字幕組"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻樱字幕组】【7月新番】吸血猫 nyanpire[09][MKV][1280X720]",
+      "magnet": "magnet:?xt=urn:btih:TOWA4YNDBYFNJPOPFQKMWHYKDFEEUTYE&dn=%5BHYSUB%5Dnyanpaia%5B09%5D%5B1280X720%5D.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 03 Sep 2011 01:47:50 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/222120_7_nyanpire_09_MKV_1280X720.html",
+      "score": 50,
+      "quality": {
+        "group": "幻樱字幕组"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻樱字幕组】【7月新番】吸血猫 nyanpire[09][RV10][848X480]",
+      "magnet": "magnet:?xt=urn:btih:6RVQROON3342IXQ6B5WTNB5V3IB3VQPC&dn=%5BHYSUB%5Dnyanpaia%5B09%5D%5BGB_RV10%5D%5B848X480%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 02 Sep 2011 10:26:35 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/222035_7_nyanpire_09_RV10_848X480.html",
+      "score": 50,
+      "quality": {
+        "group": "幻樱字幕组"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[OTL字幕組][吸血貓_吸血喵_nyanpire][09][480P][BIG5][MP4]",
+      "magnet": "magnet:?xt=urn:btih:7WZXXF7BV4ZE5LU3DVOMXQYGZV35O24D&dn=%5BOTLSUB%5D%5BNyanpire%5D%5B09%5D%5B480P%5D%5BBIG5%5D%5BMP4%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Ftracker.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannouncea&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.xdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 02 Sep 2011 08:24:00 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/222011_OTL_nyanpire_09_480P_BIG5_MP4.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "OTL字幕組"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【Dymy字幕組】【Nyanpire The Animation_吸血貓】【第09話】【BIG5】【1024X576】【RMVB】",
+      "magnet": "magnet:?xt=urn:btih:R7SRITY5CL3I74G7XUCJLNP7THER7HLZ&dn=%5BDymy%5D%5BNyanpire+The+Animation%5D%5B09%5D%5BBIG5%5D%5B1024X576%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce.php&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbttrack.9you.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 01 Sep 2011 19:02:43 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/221939_Dymy_Nyanpire_The_Animation_09_BIG5_1024X576_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "Dymy字幕組"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【Dymy字幕組】【Nyanpire The Animation_吸血貓】【第09話】【BIG5】【1280X720】【MP4】",
+      "magnet": "magnet:?xt=urn:btih:CI7PPT6V6LOLFLPFOGOAUXTLIKI2VBEE&dn=%5BDymy%5D%5BNyanpire+The+Animation%5D%5B09%5D%5BBIG5%5D%5B1280X720%5D%2880BFC5A3%29.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce.php&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbttrack.9you.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 01 Sep 2011 22:11:27 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/221968_Dymy_Nyanpire_The_Animation_09_BIG5_1280X720_MP4.html",
+      "score": 0,
+      "quality": {
+        "group": "Dymy字幕組"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【WOLF字幕組】★7月新番【吸血貓_Nyanpire】【第09話】[BIG5][848X480][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:BLY7BVMX2SJMLUFB3W5GXNEAPLCRT5KO&dn=%5BWOLF%5D%5BNyanpire%5D%5B09%5D%5BBIG5%5D%5BRV10%5D%5B848X480%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftk2.greedland.net%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.prq.to%3A80%2Fannounce&tr=http%3A%2F%2Fbt.romman.net%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.romman.net%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 01 Sep 2011 21:43:14 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/221965_WOLF_7_Nyanpire_09_BIG5_848X480_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "WOLF字幕組"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【三年五班字幕组】吸血猫_nyanpire 第09话[1280X720][GB]",
+      "magnet": "magnet:?xt=urn:btih:E5GV65VN35YYIRLZALI4G6QHPV37OZCL&dn=%5B3n5b%5D%5Bnyanpaia%5D%5B09%5D%5BGB%5D%5B1280x720%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 01 Sep 2011 22:54:49 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/221976_nyanpire_09_1280X720_GB.html",
+      "score": 0,
+      "quality": {
+        "group": "三年五班字幕组"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【黑白映画字幕社】★7月新番[吸血猫 Nyanpire The Animation ][第09话][GB][848x480][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:RYEJ4FDDITIZZQPROCFAO45FZUCJURHY&dn=%5BHBYH%5D%5BNyanpire+The+Animation%5D%5B09%5D%5BGB%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 03 Sep 2011 23:19:42 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/222264_7_Nyanpire_The_Animation_09_GB_848x480_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "黑白映画字幕社"
+      },
+      "episode": 9
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,681 @@
+{
+  "schema": 1,
+  "work_id": "02db54622f3e",
+  "title": "我的朋友很少",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/我的朋友很少 (2011)",
+  "season": 1,
+  "episode": 6,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【動漫國字幕組&雪酷字幕組】★01月新番[我的朋友很少NEXT][06][AVC_AAC][720p_Hi10P][簡繁外掛]",
+      "magnet": "magnet:?xt=urn:btih:YQURC2S4VF5QT7RJ35VRWTQGYHSP6T5Z&dn=%5BDMG%26SC-OL%5D%5BBoku+wa+Tomodachi+ga+Sukunai+Next%5D%5B06%5D%5BAVC_AAC%5D%5B720p_Hi10P%5D&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 28 Feb 2013 22:27:54 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/292493_01_NEXT_06_AVC_AAC_720p_Hi10P.html",
+      "score": 380,
+      "quality": {
+        "resolution": "720p",
+        "bit_depth": 10,
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "動漫國字幕組&雪酷字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[华盟字幕社&澄空学园][10月新番][我的朋友很少][06][720p_MKV][简繁外挂]",
+      "magnet": "magnet:?xt=urn:btih:2NRRGNPBIK7BC62EQCVGWEKYZ2PLL2KE&dn=%5BCASO%26SumiSora%5D%5BBoku_wa_Tomodachi_ga_Sukunai%5D%5B06%5D%5B720p%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 18 Nov 2011 21:17:13 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/232325_10_06_720p_MKV.html",
+      "score": 240,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "华盟字幕社&澄空学园"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[华盟字幕社&澄空学园][1月新番] 我的朋友很少 NEXT 第06话 MKV 720p 简繁外挂",
+      "magnet": "magnet:?xt=urn:btih:RFHQM3FQ4ROGP2JP5OFQPAQXUK5CKRMK&dn=%5BCASO%26SumiSora%5D%5BBoku_wa_Tomodachi_ga_Sukunai_NEXT%5D%5B06%5D%5BMKV%5D&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 23 Feb 2013 15:12:38 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/291735_1_NEXT_06_MKV_720p.html",
+      "score": 240,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "华盟字幕社&澄空学园"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【雪酷字幕組】★十月新番【我的朋友很少】第06話 简繁外挂字幕 X264_AAC 720P MKV",
+      "magnet": "magnet:?xt=urn:btih:QHPYEYDE3D325ZFL6FQ232TH6MDQ2QSE&dn=%5BSC-OL%5D%5BBoku+wa+tomodachi+ga+suku+nai%5D%5B06%5D%5BMKV%5D%5BX264_AAC%5D%5B1280X720%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 12 Nov 2011 06:45:12 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/231411_06_X264_AAC_720P_MKV.html",
+      "score": 240,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "雪酷字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[华盟字幕社&澄空学园][1月新番] 我的朋友很少 NEXT 第06话 简体 MP4 720p",
+      "magnet": "magnet:?xt=urn:btih:MRQJL4WE22GKYYDJ4X3UNQZH5VKJEHU6&dn=%5BCASO%26SumiSora%5D%5BBoku_wa_Tomodachi_ga_Sukunai_NEXT%5D%5B06%5D%5BGB%5D%5B720p%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 16 Feb 2013 23:52:00 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/290794_1_NEXT_06_MP4_720p.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "华盟字幕社&澄空学园"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[澄空学园&华盟字幕社][我的朋友很少][06][简体MP4 720p]",
+      "magnet": "magnet:?xt=urn:btih:D4ALDZKG55CZ6UCUOIUIV47Y6IKHCCWM&dn=%5BCASO%26SumiSora%5D%5BBoku_wa_Tomodachi_ga_Sukunai%5D%5B06%5D%5BGB%5D%5B720p%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 11 Nov 2011 07:02:10 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/231256_06_MP4_720p.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "澄空学园&华盟字幕社"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[華盟字幕社&澄空學園][1月新番]我的朋友很少 NEXT 第06話 繁體 MP4 720p",
+      "magnet": "magnet:?xt=urn:btih:BZVYCWNEDW7YDGS73HPFUUV62FO6SQ34&dn=%5BCASO%26SumiSora%5D%5BBoku_wa_Tomodachi_ga_Sukunai_NEXT%5D%5B06%5D%5BBIG5%5D%5B720p%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 17 Feb 2013 08:24:31 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/290836_1_NEXT_06_MP4_720p.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "華盟字幕社&澄空學園"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【DHR動研字幕組】[我的朋友很少NEXT_Boku wa Tomodachi ga Sukunai NEXT][06][繁體][720P][MP4]",
+      "magnet": "magnet:?xt=urn:btih:LIMFNTCSOHPHCQM7HC2LS4UGNFHIP4AT&dn=%5BDHR%5D%5BBoku+wa+Tomodachi+ga+Sukunai+NEXT%5D%5B06%5D%5BBIG5%5D%5B720P%5D%5BAVC_AAC%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ffr33dom.h33t.com%3A3310%2Fannounce&tr=http%3A%2F%2Fwww.h33t.com%3A3310%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 17 Feb 2013 17:51:45 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/290938_DHR_NEXT_Boku_wa_Tomodachi_ga_Sukunai_NEXT_06_720P_MP4.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "DHR動研字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【動漫國字幕組&雪酷字幕組】★01月新番[我的朋友很少NEXT][06][[720P][繁體][MP4]",
+      "magnet": "magnet:?xt=urn:btih:SPP2BOCUFGM4577LGUZBTJA5JAGSKSFJ&dn=%5BDMG%26SC-OL%5D%5BBoku+wa+Tomodachi+ga+Sukunai+Next%5D%5B06%5D%5B1280x720%5D%5BBIG5%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbyteshower.appspot.com%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A8080%2Fannounce.php&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.eutorrents.com%2Fannounce.php&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounceexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Fcalu-atrack.appspot.com%2Fannounce&tr=http%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannonuce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 15 Feb 2013 08:32:23 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/290556_01_NEXT_06_720P_MP4.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "動漫國字幕組&雪酷字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【夏砂字幕組】★十月新番 我的朋友很少 Boku wa Tomodachi ga Sukunai 第06話 BIG5/繁体 720P MP4 X264_AAC[高清推廣]",
+      "magnet": "magnet:?xt=urn:btih:NF53PBKSQT4ZBOAYZBCAYPKPCLUAAEGV&dn=%5BXS-SUB%5D%5BBoku+wa+Tomodachi+ga+Sukunai%5D%5B06%5D%5BBIG5%5D%5B1280_720%5D%5BMP4%5D%5BX264_AAC%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 28 Nov 2011 15:39:48 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/233646_Boku_wa_Tomodachi_ga_Sukunai_06_BIG5_720P_MP4_X264_AAC.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "夏砂字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[轻之国度][我的朋友很少][第06话][GB][720P][MKV][外挂字幕]",
+      "magnet": "magnet:?xt=urn:btih:AWRXKYRF23GL4YGZG3YQYRE3TXAPJQWX&dn=%5BLKSUB%5D%5Bboku_wa_tomodachi_ga_suku_nai%5D%5B06%5D%5B1280x720%5D%5Bx264_aac%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.sumisora.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.newdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.openbittorrrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 17 Nov 2011 12:55:41 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/232174_06_GB_720P_MKV.html",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "轻之国度"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[轻之国度][我的朋友很少][第06话][GB][720P][MP4]",
+      "magnet": "magnet:?xt=urn:btih:PAMLJXM4PJNBFSJR4S3PTHMYUEVKVZMJ&dn=%5BLKSUB%5D%5Bboku_wa_tomodachi_ga_suku_nai%5D%5B06%5D%5BGB%5D%5B720p%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.sumisora.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.newdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.openbittorrrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 12 Nov 2011 09:42:12 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/231437_06_GB_720P_MP4.html",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "轻之国度"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[轻之国度字幕组][一月新番][我的朋友很少NEXT/Boku_Wa_Tomodachi_Ga_Sukunai_NEXT][第06话][GB][720P][MP4]",
+      "magnet": "magnet:?xt=urn:btih:CX3ZSP3IR6CCYLVBHQA2L37FKHA4RPD7&dn=%5BLKSUB%5D%5BBoku_Wa_Tomodachi_Ga_Sukunai_NEXT%5D%5B06%5D%5BGB%5D%5B720P%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 15 Feb 2013 18:38:37 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/290602_NEXT_Boku_Wa_Tomodachi_Ga_Sukunai_NEXT_06_GB_720P_MP4.html",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "轻之国度字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【诸神字幕组】[我的朋友很少NEXT][06][720P][中日文字幕][MKV]",
+      "magnet": "magnet:?xt=urn:btih:X75ZVVK6A5VYKYRSRU6TKVCMTZCPSTTD&dn=%5BKamigami%5D+Boku+wa+Tomodachi+ga+Sukunai+Next+-+06+%5B1280x720+x264+AAC+Sub%28CH%2CJP%29%5D.mkv&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 21 Feb 2013 15:42:33 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/291464_NEXT_06_720P_MKV.html",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "诸神字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【诸神字幕组】[我的朋友很少NEXT][06][720P][中日文字幕][MP4]",
+      "magnet": "magnet:?xt=urn:btih:AQARFP2YPUZOWM3S54CXFRPGUKDM7RLD&dn=%5BKamigami%5D+Boku+wa+Tomodachi+ga+Sukunai+Next+-+06+%5B1280x720+x264+AAC+Sub%28CH%2CJP%29%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 21 Feb 2013 15:43:26 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/291465_NEXT_06_720P_MP4.html",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "诸神字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【动漫先锋字幕组】◆一月新番【我的朋友很少NEXT Boku wa Tomodachi ga Sukunai NEXT】第06话[BIG5][720P][x264]",
+      "magnet": "magnet:?xt=urn:btih:6QH6VB4ZZL5FEJVHMBVDUUGSOZG2DNHI&dn=%5BDMXF%5D%5BBoku+wa+Tomodachi+ga+Sukunai+NEXT%5D%5B06%5D%5BBIG5%5D%5B1280x720%5D%5Bx264%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 18 Feb 2013 05:53:45 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/291038_NEXT_Boku_wa_Tomodachi_ga_Sukunai_NEXT_06_BIG5_720P_x264.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "group": "动漫先锋字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【动漫国字幕组&雪酷字幕组】★01月新番[我的朋友很少NEXT][06][480P][简体][MP4]",
+      "magnet": "magnet:?xt=urn:btih:YLP4XTRUNYR2NSS7J37HODRFT6G42TNO&dn=%5BDMG%26SC-OL%5D%5BBoku+wa+Tomodachi+ga+Sukunai+Next%5D%5B06%5D%5B8480x480%5D%5BGB%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbyteshower.appspot.com%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A8080%2Fannounce.php&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.eutorrents.com%2Fannounce.php&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounceexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Fcalu-atrack.appspot.com%2Fannounce&tr=http%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannonuce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 15 Feb 2013 09:34:37 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/290561_01_NEXT_06_480P_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "480p",
+        "subtitles": "中文",
+        "group": "动漫国字幕组&雪酷字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【動漫FANS字幕組】[我的朋友很少NEXT][06][GB_BIG5][720P_MKV]",
+      "magnet": "magnet:?xt=urn:btih:UN4AGWWI7FT66ILYGXEH7ZBRBWSWT7RO&dn=%5Bdmfans%5D%5BBoku_wa_Tomodachi_ga_Sukunai_NEXT%5D%5B06%5D%5B720P%5D%5BGB_BIG5%5D.mkv&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce%3B&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Farea51.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fpow7.com%2Fannounce&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fscrape&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 15 Feb 2013 19:57:20 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/290621_FANS_NEXT_06_GB_BIG5_720P_MKV.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "動漫FANS字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻之字幕组】我的朋友很少 Next_Boku wa Tomodachi ga Sukunai Next - 06[GB][720P][PSV&PC][MP4]",
+      "magnet": "magnet:?xt=urn:btih:YXVFFTTX2NXZHIXH22YPP65DLRVMP2V7&dn=%5BMabors+Sub%5DBoku+wa+Tomodachi+ga+Sukunai+Next+-+06%5BGB%5D%5B720P%5D%5BPSV%26PC%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F121.14.98.151%3A9090%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 15 Feb 2013 19:01:27 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/290605_Next_Boku_wa_Tomodachi_ga_Sukunai_Next_-_06_GB_720P_PSV_PC_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "幻之字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【动漫国字幕组】★10月新番[我的朋友很少][06][848x480][简体][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:NN2GHUB277PKITYKKKCSSOPGEHEYCHP6&dn=%5BDMG%5D%5BBoku+wa+Tomodachi+ga+Sukunai%5D%5B06%5D%5B848x480%5D%5BGB%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce%3B&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce%3B&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.prq.to%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Farea51.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fpow7.com%2Fannounce&tr=http%3A%2F%2Feztv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Feztv.tracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 11 Nov 2011 10:40:27 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/231284_10_06_848x480_RMVB.html",
+      "score": 120,
+      "quality": {
+        "subtitles": "中文",
+        "group": "动漫国字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【DHR動研字幕組】[我的朋友很少NEXT_Boku wa Tomodachi ga Sukunai NEXT][06][繁體][480P][MP4]",
+      "magnet": "magnet:?xt=urn:btih:LAGMWXKWGVOX6U5JLEDGOQNQNUMXZF5Q&dn=%5BDHR%5D%5BBoku+wa+Tomodachi+ga+Sukunai+NEXT%5D%5B06%5D%5BBIG5%5D%5B480P%5D%5BAVC_AAC%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ffr33dom.h33t.com%3A3310%2Fannounce&tr=http%3A%2F%2Fwww.h33t.com%3A3310%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 17 Feb 2013 17:52:35 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/290939_DHR_NEXT_Boku_wa_Tomodachi_ga_Sukunai_NEXT_06_480P_MP4.html",
+      "score": 100,
+      "quality": {
+        "resolution": "480p",
+        "subtitles": "中文",
+        "group": "DHR動研字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【動漫國字幕組】★10月新番[我的朋友很少][06][PSP_480P][繁體][MP4]",
+      "magnet": "magnet:?xt=urn:btih:L7I3EKFOWESDEPDF34FCTMSIIHSNFIY3&dn=%5BDMG%5D%5BBoku+wa+Tomodachi+ga+Sukunai%5D%5B06%5D%5BBIG5%5D%5BX264_AAC%5D%5BPSP_480P%5D%284155A04F%29.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Fratio.nyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.ahcomic.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbyteshower.appspot.com%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A8080%2Fannounce.php&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.eutorrents.com%2Fannounce.php&tr=http%3A%2F%2F195.54.164.82%2Fannounce&tr=http%3A%2F%2Farmaggedon.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ex.ua%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Fdances.with.wolves.tracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 19 Nov 2011 22:41:54 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/232476_10_06_PSP_480P_MP4.html",
+      "score": 100,
+      "quality": {
+        "resolution": "480p",
+        "subtitles": "中文",
+        "group": "動漫國字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[萌月字幕组][Boku wa Tomodachi ga Sukunai Next][我的朋友很少 Next][06][简繁][1280x720 AAC]",
+      "magnet": "magnet:?xt=urn:btih:YXW2VBZPR4WYICJ7I5XTOSF4CDGSPMJQ&dn=%5B_____%5D%5BBoku+wa+Tomodachi+ga+Sukunai+Next%5D%5B______+Next%5D%5B06%5D%5B__%5D%5B1280x720+AAC%5D&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 16 Feb 2013 00:00:14 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/290649_Boku_wa_Tomodachi_ga_Sukunai_Next_Next_06_1280x720_AAC.html",
+      "score": 90,
+      "quality": {
+        "subtitles": "中文",
+        "group": "萌月字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[轻之国度][我的朋友很少][第06话][GB][480P][MP4]",
+      "magnet": "magnet:?xt=urn:btih:XBLBQXWYUIGB3DV6DS65CBPYZ45HB7JC&dn=%5BLKSUB%5D%5Bboku_wa_tomodachi_ga_suku_nai%5D%5B06%5D%5BGB%5D%5B480p%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.sumisora.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.newdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.openbittorrrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 12 Nov 2011 09:41:57 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/231436_06_GB_480P_MP4.html",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "轻之国度"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "★千夏&Saber字幕组★【我的朋友很少】[第06话][1280x720][MP4][简体]",
+      "magnet": "magnet:?xt=urn:btih:RYI4VQX7JI6K4NYOKU53LTNHMOTRTNBJ&dn=%5BAirota%26Saber%5D%5BBoku_wa_Tomodachi_ga_Sukunai%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 24 Nov 2011 22:48:28 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/233141_Saber_06_1280x720_MP4.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【動漫國字幕組】★10月新番[我的朋友很少][06][848x480][繁體][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:DOF72E37TVP7ZC4MGBPEWQDIYUKO7PUT&dn=%5BDMG%5D%5BBoku+wa+Tomodachi+ga+Sukunai%5D%5B06%5D%5B848x480%5D%5BBIG5%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce%3B&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce%3B&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.prq.to%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Farea51.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fpow7.com%2Fannounce&tr=http%3A%2F%2Feztv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Feztv.tracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 11 Nov 2011 10:39:57 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/231283_10_06_848x480_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "動漫國字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【夏砂字幕組】★一月新番【我的朋友很少Next】第06話 BIG5/繁體 848×480 RMVB",
+      "magnet": "magnet:?xt=urn:btih:Q5FPNUBXG4NYIWGC4N4CSDYF4QYSDO7D&dn=%5BXiasha%5D%5BBoku+wa+Tomodachi+ga+Sukunai+Next%5D%5B06%5D%5BBIG5%5D%5B848x480%5D%5BRMVB%5D&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 15 Feb 2013 17:48:21 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/290597_Next_06_BIG5_848_480_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "夏砂字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【夏砂字幕組】★十月后宫漫 我的朋友很少 Boku wa Tomodachi ga Sukunai 第06話 BIG5/繁体 848×480 RMVB",
+      "magnet": "magnet:?xt=urn:btih:JELSGY4IOC5DNGRMVW2D2VOR57MD5AZT&dn=%5BXS-SUB%5D%5BBoku+wa+Tomodachi+ga+Sukunai%5D%5B06%5D%5BBIG5%5D%5B848_480%5D%5BRMVB%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 12 Nov 2011 19:56:37 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/231525_Boku_wa_Tomodachi_ga_Sukunai_06_BIG5_848_480_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "夏砂字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【雪酷字幕組】★十月新番【我的朋友很少】第06話 BIG5繁體 848X480 RMVB",
+      "magnet": "magnet:?xt=urn:btih:GIGDGCRNP6YCNQFMBEPCEBMFOYVE5JO5&dn=%5BSC-OL%5D%5BBoku+wa+tomodachi+ga+suku+nai%5D%5B06%5D%5BBIG5%5D%5BRV10%5D%5B848X480%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 11 Nov 2011 07:47:25 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/231260_06_BIG5_848X480_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "雪酷字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【雪酷字幕組】★十月新番【我的朋友很少】第06话 GB简体 848X480 RMVB",
+      "magnet": "magnet:?xt=urn:btih:3BW67F63RR42CNXXRVKBXFZFC75MIFSY&dn=%5BSC-OL%5D%5BBoku+wa+tomodachi+ga+suku+nai%5D%5B06%5D%5BGB%5D%5BRV10%5D%5B848X480%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 11 Nov 2011 07:33:16 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/231259_06_GB_848X480_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "雪酷字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【轻之国度】[風華チルヲ×しらび] 我的朋友很少(′・ω・｀) 第6话",
+      "magnet": "magnet:?xt=urn:btih:7EX5TESWV6SHFBSPVAI4GR6FTP5OHTC3&dn=%5B____%5D%5B______Shobon%5D%5B_06_%5D.zip&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 12 Apr 2012 02:12:04 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/250449_6.html",
+      "score": 50,
+      "quality": {
+        "group": "轻之国度"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[華盟字幕社&澄空學園][10月新番][我的朋友很少][06][BIG5][480p_MP4]",
+      "magnet": "magnet:?xt=urn:btih:KNNRY5JMWEMPVWRNBA5FFQUMHCWQI5YQ&dn=%5BCASO%26SumiSora%5D%5BBoku_wa_Tomodachi_ga_Sukunai%5D%5B06%5D%5BBIG5%5D%5B480p%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 11 Nov 2011 09:56:48 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/231275_10_06_BIG5_480p_MP4.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "華盟字幕社&澄空學園"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻之字幕组】我的朋友很少 Next_Boku wa Tomodachi ga Sukunai Next - 06[BIG5][480P][PSP&PC][MP4]",
+      "magnet": "magnet:?xt=urn:btih:XBES66BUFZ33AODQ7UZZYHIEHQMNV5W6&dn=%5BMabors+Sub%5DBoku+wa+Tomodachi+ga+Sukunai+Next+-+06%5BBIG5%5D%5B480P%5D%5BPSP%26PC%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F121.14.98.151%3A9090%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 15 Feb 2013 15:24:26 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/290581_Next_Boku_wa_Tomodachi_ga_Sukunai_Next_-_06_BIG5_480P_PSP_PC_MP4.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "幻之字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【动漫FANS字幕组】[我的朋友很少][06][1280×720][x264_AAC][GB_BIG5][MKV]",
+      "magnet": "magnet:?xt=urn:btih:JJI3CYY4CCGISJ2NPGREENZBHAVFUHP4&dn=%5Bdmfans%5D%5BBoku+wa+Tomodachi+ga+Sukunai%5D%5B06%5D%5B1280_720%5D%5BGB_BIG5%5D.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannouncehttp%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Farea51.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fpow7.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 11 Nov 2011 21:29:41 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/231367_FANS_06_1280_720_x264_AAC_GB_BIG5_MKV.html",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "动漫FANS字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【天使字幕組&微笑字幕組】[AngelSub&SmaAcg][僕は友達が少ない　我的朋友很少][06][1280x720][BIG5][X264][MKV]",
+      "magnet": "magnet:?xt=urn:btih:DDHOXXH32LT6SZ6M4WCKOS2WRS6276UY&dn=%5BAngelSub%26SmaAcg%5D%5BBoku+wa+Tomodachi+ga+Sukunai%5D%5B06%5D%5B1280x720%5D%5BBIG5%5D%5BX264%5D.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Fbt.sc-ol.com&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 20 Nov 2011 20:38:31 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/232688_AngelSub_SmaAcg_06_1280x720_BIG5_X264_MKV.html",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "天使字幕組&微笑字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【天使字幕組&微笑字幕組】[AngelSub&SmaAcg][僕は友達が少ない　我的朋友很少][06][848x480][BIG5][RV10][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:7PC6V44QQS3DRDJWEMEBZ7RFB24PD6ZC&dn=%5BAngelSub%26SmaAcg%5D%5BBoku+wa+Tomodachi+ga+Sukunai%5D%5B06%5D%5B848x480%5D%5BBIG5%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Fshare.newdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.moeing.org%3A7070%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fwww.dm123.cn%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.94kan.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftracker.kmplay.net%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.ahcomic.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.animeun.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.forumcn.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fitv.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbt4.5qzone.net%3A9090%2F&tr=http%3A%2F%2Fbt3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dm258.cn%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.dm258.cn%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 12 Nov 2011 11:55:49 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/231452_AngelSub_SmaAcg_06_848x480_BIG5_RV10_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "天使字幕組&微笑字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【鈴風字幕組】【我的朋友很少NEXT/僕は友達が少ない/Boku_wa_Tomodachi_ga_Sukunai_NEXT】[06][1280x720][BIG5][MKV][徵時軸、美工]",
+      "magnet": "magnet:?xt=urn:btih:XPS32ZQZIHV7C5EWJ764TP3UP4YY7FV6&dn=%5BSuzu-Kaze%5D%5BBoku_wa_Tomodachi_ga_Sukunai_NEXT%5D%5B06%5D%5B1280x720%5D%5BBIG5%5D%5BMKV%5D&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fratio.nyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 18 Feb 2013 12:32:33 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/291066_NEXT_Boku_wa_Tomodachi_ga_Sukunai_NEXT_06_1280x720_BIG5_MKV.html",
+      "score": 0,
+      "quality": {
+        "group": "鈴風字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【鈴風字幕組】【我的朋友很少NEXT/僕は友達が少ない/Boku_wa_Tomodachi_ga_Sukunai_NEXT】[06][1280x720][BIG5][MP4][徵翻譯、特效]",
+      "magnet": "magnet:?xt=urn:btih:EA4UAY3C424Z6PHCV7ALCVY7UQYGGOIL&dn=%5BSuzu-Kaze%5D%5BBoku_wa_Tomodachi_ga_Sukunai_NEXT%5D%5B06%5D%5B1280x720%5D%5BBIG5%5D%5BMP4%5D&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fratio.nyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 18 Feb 2013 12:29:57 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/291065_NEXT_Boku_wa_Tomodachi_ga_Sukunai_NEXT_06_1280x720_BIG5_MP4.html",
+      "score": 0,
+      "quality": {
+        "group": "鈴風字幕組"
+      },
+      "episode": 6
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

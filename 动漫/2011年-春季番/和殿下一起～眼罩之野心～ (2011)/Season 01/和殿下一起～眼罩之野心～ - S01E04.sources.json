@@ -40,13 +40,30 @@
         "long_title": "",
         "duration_ms": 91000
       }
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[光荣&漫娱&宇璘][和殿下一起 眼罩之野心][04][BIG5][RV10]",
+      "magnet": "magnet:?xt=urn:btih:6IKU3MVZS22REAUHITLOTDBRRHLVRMIZ&dn=%5BKoeisub%26Mysub%26YulinStudio%5D%5BTono_to_Issho_Ganntai_No_Yabou%5D%5B04%5D%5BBIG5%5D%5B1024x576%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt1.btally.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A81%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A6969%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 28 Apr 2011 19:42:54 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/205915_04_BIG5_RV10.html",
+      "score": 0,
+      "quality": {
+        "group": "光荣&漫娱&宇璘"
+      },
+      "episode": 4
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili"
+      "bilibili",
+      "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

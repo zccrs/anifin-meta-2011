@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "f4077251880f",
+  "title": "IS〈无限斯特拉托斯〉",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-冬季番/IS〈无限斯特拉托斯〉 (2011)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[アニメ] IS インフィニット・ストラトス 第02話 (TBS MPEG2-TS 1440x1080).ts",
+      "magnet": "magnet:?xt=urn:btih:3b1e146fa84c6d23f4bb6e9a2119d20c9335fa31&dn=%5B%E3%82%A2%E3%83%8B%E3%83%A1%5D%20IS%20%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A3%E3%83%8B%E3%83%83%E3%83%88%E3%83%BB%E3%82%B9%E3%83%88%E3%83%A9%E3%83%88%E3%82%B9%20%E7%AC%AC02%E8%A9%B1%20%28TBS%20MPEG2-TS%201440x1080%29.ts",
+      "infohash": "3b1e146fa84c6d23f4bb6e9a2119d20c9335fa31",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 17 Jan 2011 10:22:00 -0000",
+      "page_url": "https://nyaa.si/download/186884.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "アニメ"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Nimei-Raws] IS＜インフィニット・ストラトス＞2 第02話 「恋スル☆舌下錠（ハート・ペインキラー）」 (TBS 1280x720 x264 AAC Chap).mp4",
+      "magnet": "magnet:?xt=urn:btih:83b7e542309d48d7d44ce1922910360b375b1271&dn=%5BNimei-Raws%5D%20IS%EF%BC%9C%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A3%E3%83%8B%E3%83%83%E3%83%88%E3%83%BB%E3%82%B9%E3%83%88%E3%83%A9%E3%83%88%E3%82%B9%EF%BC%9E2%20%E7%AC%AC02%E8%A9%B1%20%E3%80%8C%E6%81%8B%E3%82%B9%E3%83%AB%E2%98%86%E8%88%8C%E4%B8%8B%E9%8C%A0%EF%BC%88%E3%83%8F%E3%83%BC%E3%83%88%E3%83%BB%E3%83%9A%E3%82%A4%E3%83%B3%E3%82%AD%E3%83%A9%E3%83%BC%EF%BC%89%E3%80%8D%20%28TBS%201280x720%20x264%20AA",
+      "infohash": "83b7e542309d48d7d44ce1922910360b375b1271",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 10 Oct 2013 13:25:00 -0000",
+      "page_url": "https://nyaa.si/download/481651.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Nimei-Raws"
+      },
+      "episode": 2
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

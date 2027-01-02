@@ -40,13 +40,48 @@
         "long_title": "",
         "duration_ms": 1409070
       }
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[白恋中][闪电十一人GO 银河][第23话 魂兽出现！][GB][720P][MP4]",
+      "magnet": "magnet:?xt=urn:btih:7UDL5OQGSVNODU6GAD7AHSZDZSFDS4PV&dn=%5BShirokoi%5D%5BInazuma+Eleven+GO+Galaxy%5D%5B23%5D%5BGB%5D%5B720P%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 25 Oct 2013 00:22:59 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/323617_GO_23_GB_720P_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "白恋中"
+      },
+      "episode": 23
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "♥♥大好きです♥♥ イナズマイレブンGO ギャラクシー 第23話 「獣(ソウル)出現！」~ Inazuma Eleven GO Galaxy ~ Episode 23 [WR 640x360 x264 AAC].mp4",
+      "magnet": "magnet:?xt=urn:btih:f1b9627b09367a7e664d339f7e152e53a050bfc7&dn=%E2%99%A5%E2%99%A5%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%81%A7%E3%81%99%E2%99%A5%E2%99%A5%20%E3%82%A4%E3%83%8A%E3%82%BA%E3%83%9E%E3%82%A4%E3%83%AC%E3%83%96%E3%83%B3GO%20%E3%82%AE%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%BC%20%E7%AC%AC23%E8%A9%B1%20%E3%80%8C%E7%8D%A3%28%E3%82%BD%E3%82%A6%E3%83%AB%29%E5%87%BA%E7%8F%BE%EF%BC%81%E3%80%8D~%20Inazuma%20Eleven%20GO%20Galaxy%20~%20Episode",
+      "infohash": "f1b9627b09367a7e664d339f7e152e53a050bfc7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 23 Oct 2013 12:47:00 -0000",
+      "page_url": "https://nyaa.si/download/485902.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC"
+      },
+      "episode": 23
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili"
+      "bilibili",
+      "dmhy",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

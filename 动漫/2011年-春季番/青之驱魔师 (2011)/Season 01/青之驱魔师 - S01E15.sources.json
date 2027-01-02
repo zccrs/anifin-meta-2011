@@ -40,13 +40,67 @@
         "long_title": "温柔的事",
         "duration_ms": 1462228
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[CCS-Raws] 青の祓魔師 第15話 (TBS MPEG2-TS 1440x1080)",
+      "magnet": "magnet:?xt=urn:btih:ccacdc2aab0354bcca2358cdf63c6187817465fd&dn=%5BCCS-Raws%5D%20%E9%9D%92%E3%81%AE%E7%A5%93%E9%AD%94%E5%B8%AB%20%E7%AC%AC15%E8%A9%B1%20%28TBS%20MPEG2-TS%201440x1080%29",
+      "infohash": "ccacdc2aab0354bcca2358cdf63c6187817465fd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 28 Jul 2011 10:29:00 -0000",
+      "page_url": "https://nyaa.si/download/231963.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "CCS-Raws"
+      },
+      "episode": 15
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[雪飘工作室][青之驱魔师 / 青の祓魔師][第15话][简体MP4][PSP播放可]",
+      "magnet": "magnet:?xt=urn:btih:QQBFEK4R6G26GV72V46HMBXG3SQOZQLF&dn=%5BFLsnow%5D%5BAo_no_Exorcist%5D%5B15%5D%5B720x480%5D%5BPSP%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fv6.nyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.lbs123456.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 28 Jul 2011 11:37:59 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216993_15_MP4_PSP.html",
+      "score": 120,
+      "quality": {
+        "subtitles": "中文",
+        "group": "雪飘工作室"
+      },
+      "episode": 15
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【青の祓魔师青之驱魔师】【15】「_温柔之事」【TSDM字幕组&ZERO字幕组】【480P】【BIG5繁体】【PC&PSP兼容MP4】",
+      "magnet": "magnet:?xt=urn:btih:HX3OJSDR4LQDKOCV74S5WZKSVIDNNLFE&dn=__%3F__%3F__%3F_%3F__15___%3F_____TSDM__%3F%26ZERO__%3F__480P__BIG5____PC%26PSP__MP4_.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.thepiratebay.org%2Fannounce&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.csze.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 25 Jul 2011 22:44:32 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216710_15_TSDM_ZERO_480P_BIG5_PC_PSP_MP4.html",
+      "score": 100,
+      "quality": {
+        "resolution": "480p",
+        "subtitles": "中文",
+        "group": "青の祓魔师青之驱魔师"
+      },
+      "episode": 15
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili"
+      "bilibili",
+      "dmhy",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

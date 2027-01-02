@@ -1,0 +1,486 @@
+{
+  "schema": 1,
+  "work_id": "7415bc8c521c",
+  "title": "世界第一初恋",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-春季番/世界第一初恋 (2011)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【DHR動研字幕組】[世界第一初戀2_sekai Ichi Hatsukoi II][01][繁簡日外掛][720P][MKV]",
+      "magnet": "magnet:?xt=urn:btih:FYY3PLIDT4MMD3K477XZTAZTNREKGRD6&dn=%5BDHR%5D%5BSekai+Ichi+Hatsukoi+II+%5D%5B01%5D%5B_____%5D%5B720P%5D%5BMKV%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 12 Oct 2011 17:38:57 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/227095_DHR_2_sekai_Ichi_Hatsukoi_II_01_720P_MKV.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "DHR動研字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【RH字幕组】世界第一初恋2[Sekai Ichi HatsukoiII][01][BIG5][720P][MP4]",
+      "magnet": "magnet:?xt=urn:btih:UYXOT2UDVBHMU5WESK5KGTNP7QNST3P2&dn=%5BRH%5DSekai+Ichi+HatsukoiII%5B01%5D%5BBIG5%5D%5B720P%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fratio.nyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fbt.edwardk.info%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Fbt.titapark.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A6060%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.moeing.org%3A7070%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 08 Oct 2011 17:11:50 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226469_RH_2_Sekai_Ichi_HatsukoiII_01_BIG5_720P_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "RH字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【WOLF★DM狼&3年5班】11年4月番【世界一初戀_Hatsukoi】【第01话First inpressions are the most lasting】  [BIG5][720P][MKV]",
+      "magnet": "magnet:?xt=urn:btih:PJ4TJB2JYZ3YWAMUUNDADWAVUBLXYXTY&dn=%5BWOLF_DM%263n5b%5D%5BSekai_ichi_Hatsukoi%5D%5B01%5D%5BBIG5%5D%5B720P%5D%5BMKV%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftk2.greedland.net%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 09 Apr 2011 09:11:16 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/203386_WOLF_DM_3_5_11_4_Hatsukoi_01_First_inpressions_are_the_most_lasting_BIG5_720P_MKV.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "WOLF★DM狼&3年5班"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【miga!字幕组】[世界第一初恋2][01][1280*720][GB][720P MKV]",
+      "magnet": "magnet:?xt=urn:btih:JN3EXAQUMIEEXEEKNTKYG6L2VPSF6TKO&dn=______2+720p&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 13 Oct 2011 20:28:01 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/227219_miga%21_2_01_1280_720_GB_720P_MKV.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "miga!字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【星罗字幕社】[世界第一初恋][Sekai_chi_ Hatsukoi][01][720P[GB]",
+      "magnet": "magnet:?xt=urn:btih:U4SRH76EQ7S6IZMEJRXVRYO75RGDRXHP&dn=_______%5B______%5D%5BSekai_chi_+Hatsukoi%5D%5B01%5D%5B720P%5BGB%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt.zerodm.cn%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 27 Apr 2011 10:54:24 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/205775_Sekai_chi_Hatsukoi_01_720P_GB.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "星罗字幕社"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "轉【WOLF★DM狼x3年5班】★10月新番【世界第一初戀2_Hatsukoi】【第01話_A good beginning makes a good ending】[BIG5][720P][MKV]",
+      "magnet": "magnet:?xt=urn:btih:TWUU4H46S2CMPEEWC6L3LET72USELPC5&dn=%5BWOLF_DMx3n5b%5D%5BSekai_ichi_Hatsukoi2%5D%5B01%5D%5BBIG5%5D%5B720P%5D%5BMKV%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 16 Oct 2011 04:43:49 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/227573_WOLF_DM_x3_5_10_2_Hatsukoi_01_A_good_beginning_makes_a_good_ending_BIG5_720P_MKV.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【动漫FANS字幕组】[Sekai Ichi Hatsukoi II_世界第一初恋2][01][480P][简体][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:ISSTPJA3N24ANXZOBFFBAPEZT6OSWW4Y&dn=%5Bdmfans%5D%5BSekai+Ichi+Hatsukoi+II%5D%5B01%5D%5B480P%5D%5BGB%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce%3B&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Farea51.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fpow7.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 08 Oct 2011 06:48:42 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226380_FANS_Sekai_Ichi_Hatsukoi_II_2_01_480P_RMVB.html",
+      "score": 100,
+      "quality": {
+        "resolution": "480p",
+        "subtitles": "中文",
+        "group": "动漫FANS字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【動漫FANS字幕組】[Sekai Ichi Hatsukoi II_世界第一初戀2][01][480P][繁體][MP4]",
+      "magnet": "magnet:?xt=urn:btih:JRBFPKE3Q2MGNTJM5Z5H4F3AJ6GZ7WJZ&dn=%5Bdmfans%5D%5BSekai+Ichi+Hatsukoi+II%5D%5B01%5D%5B480P%5D%5BBIG5%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce%3B&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Farea51.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fpow7.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 08 Oct 2011 07:06:41 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226381_FANS_Sekai_Ichi_Hatsukoi_II_2_01_480P_MP4.html",
+      "score": 100,
+      "quality": {
+        "resolution": "480p",
+        "subtitles": "中文",
+        "group": "動漫FANS字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【DA同音字幕】【世界一初恋】【01】【848x480】【RMVB】【繁體】",
+      "magnet": "magnet:?xt=urn:btih:7ERMRU3J3MSIDJW7IA6SDJKSG6EYOVY2&dn=_DA_____________01__848x480__RMVB__BIG5_&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce.php&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbttrack.9you.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 09 Apr 2011 10:37:24 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/203394_DA_01_848x480_RMVB_BIG5.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "DA同音字幕"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【動漫國字幕組】★04月新番[世界第一初戀][01][848x480][繁體][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:RVSNTI6MXJR7HUJZEHOX7IBN5E5ZH3FP&dn=%5BDMG%5D%5BSekaiichi+Hatsukoi%5D%5B01%5D%5B848x480%5D%5BBIG5%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce.php&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbttrack.9you.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftk2.greedland.net%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 12 Apr 2011 11:54:04 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/203791_04_01_848x480_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "動漫國字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【動漫國字幕組】★10月新番[世界第一初戀2][01][1280X720][繁體][MKV]",
+      "magnet": "magnet:?xt=urn:btih:DFHP2MH32TROX6VLJEG3YZRV7MRU55DR&dn=%5BDMG%5D%5BSekai+Ichi+Hatsukoi+II%5D%5B01%5D%5B1280x720%5D%5BBIG5%5D.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.sukimad.com%3A3901%2Fannounce&tr=http%3A%2F%2Fwww.sukimad.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 12 Oct 2011 13:22:30 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/227070_10_2_01_1280X720_MKV.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "動漫國字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【動漫國字幕組】★10月新番[世界第一初戀2][01][848x480][繁體][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:YV5SHE5J3N2OJH4ZDF3X7SMVA7FSDCPB&dn=%5BDMG%5D%5BSekaiichi+Hatsukoi2%5D%5B01%5D%5B848x480%5D%5BBIG5%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.sukimad.com%3A3901%2Fannounce&tr=http%3A%2F%2Fwww.sukimad.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 10 Oct 2011 05:13:43 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226781_10_2_01_848x480_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "動漫國字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻樱字幕组】【世界第一初恋_Sekai-ichi Hatsukoi】【01】【GB】【848x480】【RMVB】",
+      "magnet": "magnet:?xt=urn:btih:CKQOZX27DKLQEY2EH44TES5TNAVKLBTU&dn=%5BHYSUB%5DSekai-ichi_Hatsukoi_01_First_impressions_are_the_most_lasting%5BGB%5D%5B848x480%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.istole.it%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 09 Apr 2011 10:41:36 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/203396_Sekai-ichi_Hatsukoi_01_GB_848x480_RMVB.html",
+      "score": 50,
+      "quality": {
+        "group": "幻樱字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻樱字幕组】【十月新番】【世界第一初恋2_Sekai-ichi_Hatsukoi_2】【01】【GB】【848x480】【RMVB】",
+      "magnet": "magnet:?xt=urn:btih:KVTBFLZIDQP4P34D7GCLICACV23MIQWX&dn=%5BHYSUB%5DSekai-ichi_Hatsukoi_2%5B01%5D%5BGB_RV10%5D%5B848X480%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 08 Oct 2011 06:21:50 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226378_2_Sekai-ichi_Hatsukoi_2_01_GB_848x480_RMVB.html",
+      "score": 50,
+      "quality": {
+        "group": "幻樱字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【DHR動研字幕組】[世界第一初戀2_sekai Ichi Hatsukoi II][01][BIG5][480P][MP4]",
+      "magnet": "magnet:?xt=urn:btih:AXX3PN3636VV2NWF7LMT2GAGOZYPRPAB&dn=%5BDHR%5D%5BSekai+Ichi+Hatsukoi+II+%5D%5B01%5D%5BBIG5%5D%5B480P%5D%5Bx264_aac%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 08 Oct 2011 20:37:33 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226494_DHR_01_BIG5_480P_MP4.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "DHR動研字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【DHR動研字幕組】[世界第一初戀2_sekai Ichi Hatsukoi II][01][GB][480P][MP4][內詳]",
+      "magnet": "magnet:?xt=urn:btih:GRUMPYVROZE6YN5TIH3RO35P27QP6C2H&dn=%5BDHR%5D%5BSekai+Ichi+Hatsukoi+II+%5D%5B01%5D%5BGB%5D%5B480P%5D%5Bx264_aac%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 08 Oct 2011 22:04:31 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226503_DHR_2_sekai_Ichi_Hatsukoi_II_01_GB_480P_MP4.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "DHR動研字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【miga!字幕组】[世界第一初恋2][01][848*480][GB][480P rmvb]",
+      "magnet": "magnet:?xt=urn:btih:KCF3I4RU4CZEKKRIQPBOSBHXF564JWOH&dn=______2+480p&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 12 Oct 2011 21:45:36 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/227122_miga%21_2_01_848_480_GB_480P_rmvb.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "miga!字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[51HiME&月舞字幕组] 世界第一初恋 Sekai-ichi Hatsukoi [01][x264_AAC][848X480]",
+      "magnet": "magnet:?xt=urn:btih:PMPV23OU433ED5NYYMXWNQLFLUOEFAH6&dn=%5B51HiME%26MoonMai%5D%5BSekai-ichi_Hatsukoi%5D%5B01%5D%5BGB%5D%5Bx264_AAC%5D%5B480p%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fbt.sumisora.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%2Fannounce.php&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A81%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.frozen-layer.net%3A6969%2Fannounce&tr=http%3A%2F%2Fmkfs.ru%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 13 Apr 2011 23:10:34 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/203983_51HiME_Sekai-ichi_Hatsukoi_01_x264_AAC_848X480.html",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "51HiME&月舞字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【3年5班&WOLF★DM狼】11年4月番【世界一初恋_Hatsukoi】【第01话 First inpressions are the most lasting】[GB][848X480][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:PXA7USM6YBQM524TUNOJHUZRPQAOVS5M&dn=%5BWOLF_DM%5D%5BSekai_ichi_Hatsukoi%5D%5B01%5D%5BGB%5D%5BR10%5D%5B848X480%5D%5BRMVB%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftk2.greedland.net%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce.php&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Fbttrack.9you.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 09 Apr 2011 07:53:24 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/203380_WOLF_DM_3_5_11_4_Hatsukoi_01_First_inpressions_are_the_most_lasting_GB_848X480_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "3年5班&WOLF★DM狼"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【3年5班xWOLF★DM狼】★10月新番【世界第一初恋2_Hatsukoi】【第01话 A good beginning makes a good ending】[GB][1024X576][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:OQTQ54FRGTE3VYLAMDK3OUQSDH35U2S6&dn=%5B3n5bxWOLF_DM%5D%5BSekai_ichi_Hatsukoi2%5D%5B01%5D%5BGB%5D%5BR10%5D%5B1024X576%5D%5BRMVB%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftk2.greedland.net%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 08 Oct 2011 07:30:09 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226385_3_5_xWOLF_DM_10_2_Hatsukoi_01_A_good_beginning_makes_a_good_ending_GB_1024X576_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "3年5班xWOLF★DM狼"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【Dymy字幕組&First Love汉化组】【Sekai-ichi Hatsukoi_世界第一初恋】【01】【BIG5】【1024X576】【RMVB】",
+      "magnet": "magnet:?xt=urn:btih:IXVRGPUTD4LVQYZ54BJDRODBDNBGKXOY&dn=%5BDymy%26First+Love%5D%5BSekai-ichi+Hatsukoi%5D%5B01%5D%5BBIG5%5D%5B1024X576%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Fbttrack.9you.com%3A8080%2Fannounce&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 09 Apr 2011 11:28:14 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/203401_Dymy_First_Love_Sekai-ichi_Hatsukoi_01_BIG5_1024X576_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "Dymy字幕組&First Love汉化组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【WOLF★DM狼&3年5班】11年4月番【世界一初戀_Hatsukoi】【第01话 First inpressions are the most lasting】[BIG5][1024X576][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:FPTGJF3JN7TCISINGPDFC5MSB22PYJKQ&dn=%5BWOLF_DM%263n5b%5D%5BSekai_ichi_Hatsukoi%5D%5B01%5D%5BBIG5%5D%5BR10%5D%5B1024X576%5D%5BRMVB%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftk2.greedland.net%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 09 Apr 2011 07:55:45 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/203382_WOLF_DM_3_5_11_4_Hatsukoi_01_BIG5_1024X576_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "WOLF★DM狼&3年5班"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【异域字幕組】★[世界第一初恋][Sekai-ichi Hatsukoi][01][1024x576][GB][rmvb][招募后期 压制]",
+      "magnet": "magnet:?xt=urn:btih:HAOPVRTN7MRH42QPIHVIKZR3ZGPD5G3Q&dn=%5B_____%5D%5B______%5D%5BSekai-ichi+Hatsukoi%5D%5B01%5D%5B1024x576%5D%5BGB%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 09 Apr 2011 19:52:12 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/203437_Sekai-ichi_Hatsukoi_01_1024x576_GB_rmvb.html",
+      "score": 0,
+      "quality": {
+        "group": "异域字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【旋風字幕組】【★4月新番】世界第一初戀 Sekai-ichi Hatsukoi 第01話【RMVB】簡體 848x480",
+      "magnet": "magnet:?xt=urn:btih:J2AYEVVM5QEH2B5EAGKU7GJ4NNU4U5YE&dn=%5BDM258%5D%5BSekai-ichi+Hatsukoi%5D%5B01%5D%5BGB%5D%5BRV10+848x480+AAC%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.dm258.cn%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.1000fr.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 16 Apr 2011 22:21:36 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/204322_4_Sekai-ichi_Hatsukoi_01_RMVB_848x480.html",
+      "score": 0,
+      "quality": {
+        "group": "旋風字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【星尘字幕组】[世界一初恋/世界第一初恋][世界第二基番(误)][Sekai Ichi Hatsukoi][01][840x480][GB][RV10_AAC]",
+      "magnet": "magnet:?xt=urn:btih:JTGFVM6VJFNFWCZ6QTTUTVIUR4YBMNJ4&dn=%5BSD%5D%5BSekai+Ichi+Hatsukoi%5D%5B01%5D%5B840x480%5D%5BGB%5D%5BRV10_AAC%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopentracker.fr333dom.com%3A6666%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 11 Apr 2011 22:16:49 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/203745_Sekai_Ichi_Hatsukoi_01_840x480_GB_RV10_AAC.html",
+      "score": 0,
+      "quality": {
+        "group": "星尘字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【異域字幕組】★[世界第一初戀][Sekai-ichi Hatsukoi][01][848x480][BIG5][rmvb][招募后期 压制]",
+      "magnet": "magnet:?xt=urn:btih:2KH4SBAVU6BO5PLPVIV6TPYAHHQA7GH4&dn=%5B_____%5D%5B______%5D%5BSekai-ichi+Hatsukoi%5D%5B01%5D%5B848x480%5D%5BBIG5%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 09 Apr 2011 19:45:51 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/203435_Sekai-ichi_Hatsukoi_01_848x480_BIG5_rmvb.html",
+      "score": 0,
+      "quality": {
+        "group": "異域字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【黑白映画字幕社】★04月新番[世界第一初恋 Sekai-ichi Hatsukoi][01][848x480][GB][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:DRBWUAG7Y2VHE5FSBOC737KLQTS4NXUY&dn=%5BHBYH%5D%5BSekai-ichi+Hatsukoi%5D%5B01%5D%5BGB%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 16 Apr 2011 15:43:09 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/204270_04_Sekai-ichi_Hatsukoi_01_848x480_GB_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "黑白映画字幕社"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "动漫之家[DmzJ字幕组][4月新番][Sekai_Ichi_Hatsukoi_世界一初恋][01][HDTV][rmvb+mkv]",
+      "magnet": "magnet:?xt=urn:btih:CY7AQCRELIKIBGICP4EGIXAZCPEAGPVX&dn=%5BDmzJ%5D%5BSekai_Ichi_Hatsukoi%5D%5B01%5D%5BHDTV%5D%5Brmvb%2Bmkv%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fshare.xdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 09 Apr 2011 17:38:20 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/203425_DmzJ_4_Sekai_Ichi_Hatsukoi_01_HDTV_rmvb_mkv.html",
+      "score": 0,
+      "quality": {},
+      "episode": 1
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

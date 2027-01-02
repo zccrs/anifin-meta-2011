@@ -40,13 +40,48 @@
         "long_title": "04",
         "duration_ms": 1409497
       }
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[白恋中&自由字幕组][闪电十一人GO 2 时空之石][第04话 最后的足球][GB][720P][MP4]",
+      "magnet": "magnet:?xt=urn:btih:JAG6CTVCKHSPD3XMRQXHTZ4BMTFQS4UB&dn=%5BWTLSUB%26Free-Sub%5D%5BInazuma+Eleven+GO+2+Chrono+Stone%5D%5B04%5D%5BGB%5D%5B720P%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Farea51.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fpow7.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 11 May 2012 07:31:26 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/254660_GO_2_04_GB_720P_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "白恋中&自由字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[白恋中][闪电十一人GO 银河][第04话 队伍组成之谜][GB][720P][MP4]",
+      "magnet": "magnet:?xt=urn:btih:ML2WV4JF2HPXDAHSNABLELH6HJXSRSER&dn=%5BShirokoi%5D%5BInazuma+Eleven+GO+Galaxy%5D%5B04%5D%5BGB%5D%5B720P%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 30 May 2013 07:28:27 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/304223_GO_04_GB_720P_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "白恋中"
+      },
+      "episode": 4
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili"
+      "bilibili",
+      "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

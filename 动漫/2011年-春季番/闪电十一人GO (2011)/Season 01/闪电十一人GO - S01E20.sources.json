@@ -40,13 +40,31 @@
         "long_title": "",
         "duration_ms": 1409240
       }
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[白恋中][闪电十一人GO 银河][第20话 來到沙之行星！][GB][720P][MP4]",
+      "magnet": "magnet:?xt=urn:btih:6PX7SAS3WEBLA65HKZLRXDBPMUWWGB6E&dn=%5BShirokoi%5D%5BInazuma+Eleven+GO+Galaxy%5D%5B20%5D%5BGB%5D%5B720P%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 26 Sep 2013 02:11:28 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/319859_GO_20_GB_720P_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "白恋中"
+      },
+      "episode": 20
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili"
+      "bilibili",
+      "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

@@ -40,13 +40,49 @@
         "long_title": "",
         "duration_ms": 1413000
       }
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[曙光社][快盗天使ツインエンジェル〜キュンキュン☆ときめきパラダイス!!〜 快盗天使Twin Angel][06][720P][简中外挂][MKV]",
+      "magnet": "magnet:?xt=urn:btih:J37664RTMQ4L4HWXNCSUQVUSFXHRTSN2&dn=%5BSGS%5D%5BKaitou_Tenshi_Twin_Angel%5D%5B06%5D%5B1280x720%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 14 Aug 2011 20:43:45 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/219541_%21%21_Twin_Angel_06_720P_MKV.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "曙光社"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[曙光社][快盗天使ツインエンジェル〜キュンキュン☆ときめきパラダイス!!〜 快盗天使Twin Angel][06][GB][480P][MP4]",
+      "magnet": "magnet:?xt=urn:btih:Z3SQVNIYMFF37ZDTXILRL6RSOKA2AVHA&dn=%5BSGS%5D%5BKaitou_Tenshi_Twin_Angel%5D%5B06%5D%5BGB%5D%5B848x480%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 10 Aug 2011 02:14:05 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/218931_%21%21_Twin_Angel_06_GB_480P_MP4.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "曙光社"
+      },
+      "episode": 6
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili"
+      "bilibili",
+      "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

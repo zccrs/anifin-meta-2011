@@ -40,13 +40,67 @@
         "long_title": "愉快的野营",
         "duration_ms": 1450000
       }
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[雪飘工作室][青之驱魔师 / 青の祓魔師][第14话][简体MP4][PSP播放可]",
+      "magnet": "magnet:?xt=urn:btih:NGWC4SO7SZ7S3S4DUY3AZYDOGJPRWVZJ&dn=%5BFLsnow%5D%5BAo_no_Exorcist%5D%5B14%5D%5B720x480%5D%5BPSP%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fv6.nyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 20 Jul 2011 10:25:36 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/215916_14_MP4_PSP.html",
+      "score": 120,
+      "quality": {
+        "subtitles": "中文",
+        "group": "雪飘工作室"
+      },
+      "episode": 14
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【青の祓魔师青之驱魔师】【14】【TSDM字幕组&ZERO字幕组】【480P】【简体】【PC&PSP兼容MP4】",
+      "magnet": "magnet:?xt=urn:btih:UCC2B7CKJNKHX3BB2FUWPWBS2S5UFWQL&dn=_____________14__TSDM___%26ZERO_____480P______PC%26PSP__MP4_+.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 20 Jul 2011 18:40:46 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/215957_14_TSDM_ZERO_480P_PC_PSP_MP4.html",
+      "score": 100,
+      "quality": {
+        "resolution": "480p",
+        "subtitles": "中文",
+        "group": "青の祓魔师青之驱魔师"
+      },
+      "episode": 14
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【青の祓魔师青之驱魔师】【14】【TSDM字幕组&ZERO字幕组】【480P】【繁体】【PC&PSP兼容MP4】",
+      "magnet": "magnet:?xt=urn:btih:KAHVIYZCJW2TQCPPKH25EFPOP4DH7DZ5&dn=_____________14__TSDM___%26ZERO_____480P______PC%26PSP__MP4_+.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 20 Jul 2011 18:40:36 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/215956_14_TSDM_ZERO_480P_PC_PSP_MP4.html",
+      "score": 100,
+      "quality": {
+        "resolution": "480p",
+        "subtitles": "中文",
+        "group": "青の祓魔师青之驱魔师"
+      },
+      "episode": 14
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili"
+      "bilibili",
+      "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

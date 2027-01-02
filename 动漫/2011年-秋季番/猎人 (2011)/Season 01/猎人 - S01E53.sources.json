@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "work_id": "226f0a2cd2a8",
+  "title": "猎人",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/猎人 (2011)",
+  "season": 1,
+  "episode": 53,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆全職獵人_Hunter×Hunter◇第53話 BIG5 720P MP4",
+      "magnet": "magnet:?xt=urn:btih:JYW72WTBJNHOYIZIEY3VKDEHMHFZ2HV2&dn=%5BLiuyun%5D%5BHunter_Hunter%5D%5B53%5D%5BBIG5%5D%5BX264_AAC%5D%5B720p%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A81%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.frozen-layer.net%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 04 Nov 2012 22:15:12 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/277235_Hunter_Hunter_53_BIG5_720P_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "流雲字幕組"
+      },
+      "episode": 53
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[枫雪动漫][HUNTER×HUNTER][第53话][MKV+RMVB]",
+      "magnet": "magnet:?xt=urn:btih:FLWRBVHCDNQFBYCWYBPQ5573QNOHYWPT&dn=%5Bmaplesnow%5D%5BHUNTER+X+HUNTER%5D%5B53%5D%5BRMVB%2BMKV%5D&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.duowan.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft1.huoxingba.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.5qzone.net%3A8080%2Fannounce&tr=http%3A%2F%2Fwww.huoxingba.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker2.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fbt.jumpcn.com%3A8181%2Fannounce&tr=http%3A%2F%2Ftracker.jumpcn.com%3A8181%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fwww.dm123.cn%3A2710%2Fannounce&tr=http%3A%2F%2Fwww.dm123.cn%3A2770%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Fa.tk.btcomic.net%3A9000%2Fannounce&tr=http%3A%2F%2Fb.tk.btcomic.net%3A9000%2Fannounce&tr=http%3A%2F%2Ftk.btcomic.net%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 01 Mar 2013 00:26:48 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/292506_HUNTER_HUNTER_53_MKV_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "枫雪动漫"
+      },
+      "episode": 53
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻櫻字幕組】【十月新番】【全职猎人 HUNTER×HUNTER 2011】【53】【GB_MKV】【1280x720】",
+      "magnet": "magnet:?xt=urn:btih:BKZPDMZUVRQ2OX64XMOG2CO3J7PPU5N2&dn=%5BHYSUB%5DHUNTER_HUNTER+2011%5B53%5D%5BGB_MKV%5D%5B1280X720%5D.mkv&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 29 Oct 2012 04:51:28 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/276256_HUNTER_HUNTER_2011_53_GB_MKV_1280x720.html",
+      "score": 0,
+      "quality": {
+        "group": "幻櫻字幕組"
+      },
+      "episode": 53
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻櫻字幕組】【十月新番】【全职猎人 HUNTER×HUNTER 2011】【53】【GB_RV10】【848x480】",
+      "magnet": "magnet:?xt=urn:btih:Q4N3YH7NJCO4CRQURM7JKORMLDLWRMHS&dn=%5BHYSUB%5DHUNTER_HUNTER+2011%5B53%5D%5BGB_RV10%5D%5B848X480%5D.rmvb&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 29 Oct 2012 03:56:48 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/276252_HUNTER_HUNTER_2011_53_GB_RV10_848x480.html",
+      "score": 0,
+      "quality": {
+        "group": "幻櫻字幕組"
+      },
+      "episode": 53
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

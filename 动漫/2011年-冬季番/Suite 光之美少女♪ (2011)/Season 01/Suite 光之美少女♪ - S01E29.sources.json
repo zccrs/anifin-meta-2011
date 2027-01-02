@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "work_id": "502022bec155",
+  "title": "Suite 光之美少女♪",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-冬季番/Suite 光之美少女♪ (2011)",
+  "season": 1,
+  "episode": 29,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[CureFANS][Suite 光之美少女♪][29][繁简內挂][1280X720][MKV]",
+      "magnet": "magnet:?xt=urn:btih:6NM6AG4P5IX6LGUUKB353J4MTF5O6LDV&dn=%5BCureFANS%5D%5BSuite+Precure%5D%5B29%5D%5BGB%5D%5BBIG5%5D%5B1280X720%5D%5BMKV%5D.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 03 Nov 2011 23:02:00 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/230273_CureFANS_Suite_29_1280X720_MKV.html",
+      "score": 90,
+      "quality": {
+        "subtitles": "中文",
+        "group": "CureFANS"
+      },
+      "episode": 29
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "502022bec155",
+  "title": "Suite 光之美少女♪",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-冬季番/Suite 光之美少女♪ (2011)",
+  "season": 1,
+  "episode": 26,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[CureFANS][Suite 光之美少女♪][26][Big5][1024X576][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:AGIZSPX2SIMSADNOLVZ24M5WFFWJ4XIB&dn=%5BCureFANS%5D%5BSuite+Precure%5D%5B26%5D%5BBig5%5D%5B1024X576%5D%5BRMVB%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.burnbit.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 22 Sep 2011 13:41:24 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/224504_CureFANS_Suite_26_Big5_1024X576_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "CureFANS"
+      },
+      "episode": 26
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[CureFANS][Suite 光之美少女♪][26][GB][1024X576][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:KUV4XLGZP6QZDHRJSZ4MPT2YSZSF77RX&dn=%5BCureFANS%5D%5BSuite+Precure%5D%5B26%5D%5BGB%5D%5B1024X576%5D%5BRMVB%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.burnbit.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 22 Sep 2011 13:46:58 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/224505_CureFANS_Suite_26_Big5_1024X576_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "CureFANS"
+      },
+      "episode": 26
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

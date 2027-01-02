@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "502022bec155",
+  "title": "Suite 光之美少女♪",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-冬季番/Suite 光之美少女♪ (2011)",
+  "season": 1,
+  "episode": 17,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[スイートプリキュア♪/Suite 光之美少女♪][17][BIG5][480p_PSP]",
+      "magnet": "magnet:?xt=urn:btih:NHAHHGSSOJUN3VHDXBOMT74LQOM6MT5F&dn=%5BSuitePrecure%5D%5B17%5D%5BBIG5%5D%5Bpsp_480p%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 10 Jun 2011 20:22:06 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/211227_Suite_17_BIG5_480p_PSP.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "スイートプリキュア♪/Suite 光之美少女♪"
+      },
+      "episode": 17
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[スイートプリキュア♪/Suite 光之美少女♪][17][GB][MP4][848X480]",
+      "magnet": "magnet:?xt=urn:btih:YWDQDOPE4Q7IPQBBRWCP6CS3E7ZRAESB&dn=%5BSuite+Precure%5D%5B17%5D%5BGB%5D%5BMP4%5D%5B848X480%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 08 Jun 2011 06:45:47 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/211006_Suite_17_GB_MP4_848X480.html",
+      "score": 0,
+      "quality": {
+        "group": "スイートプリキュア♪/Suite 光之美少女♪"
+      },
+      "episode": 17
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

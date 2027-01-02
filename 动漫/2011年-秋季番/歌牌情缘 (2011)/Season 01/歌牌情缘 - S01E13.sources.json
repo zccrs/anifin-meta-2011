@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "work_id": "12ceccbdadc7",
+  "title": "歌牌情缘",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/歌牌情缘 (2011)",
+  "season": 1,
+  "episode": 13,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【諸神字幕組】[花牌情緣2/歌牌情緣2][13][1080P][簡繁日文字幕][MKV]",
+      "magnet": "magnet:?xt=urn:btih:JSQYW5RWV4CBHLKODEZVJXKYOEZFSD3M&dn=%5BKamigami%5D+Chihayafuru+S2+-+13+%5B1920x1080+x264+AAC+Sub%28GB%2CBIG5%2CJP%29%5D.mkv&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 11 Apr 2013 21:12:55 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/298118_2_2_13_1080P_MKV.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "諸神字幕組"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【諸神字幕組】[花牌情緣2/歌牌情緣2][13][720P][簡繁日文字幕][MKV]",
+      "magnet": "magnet:?xt=urn:btih:PMETYUWYJRQPAE447JG7ISCLVQ3H5QPX&dn=%5BKamigami%5D+Chihayafuru+S2+-+13+%5B1280x720+x264+AAC+Sub%28GB%2CBIG5%2CJP%29%5D.mkv&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 11 Apr 2013 21:12:45 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/298117_2_2_13_720P_MKV.html",
+      "score": 240,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "諸神字幕組"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【諸神字幕組】[花牌情緣2/歌牌情緣2][13][720P][繁日文字幕][MP4]",
+      "magnet": "magnet:?xt=urn:btih:OGHHTHWGWNMRACC2B3NKE6676UNVUDJV&dn=%5BKamigami%5D+Chihayafuru+S2+-+13+%5B1280x720+x264+AAC+Sub%28CH%2CJP%29%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 11 Apr 2013 21:10:45 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/298116_2_2_13_720P_MP4.html",
+      "score": 240,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "諸神字幕組"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆歌牌情緣 2 (ちはやふる 2)_Chihayafuru 2◇第13話 BIG5 720P MP4",
+      "magnet": "magnet:?xt=urn:btih:NLR27AHW73QZRMZZHHPITRQX2W5LSXET&dn=%5BLiuyun%5D%5BChihayafuru2%5D%5B13%5D%5BBIG5%5D%5BX264_AAC%5D%5B720P%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 06 Apr 2013 06:47:16 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/297480_2_2_Chihayafuru_2_13_BIG5_720P_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "流雲字幕組"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆歌牌情緣/花牌情緣(ちはやふる)_Chihayafuru◇第13話 BIG5 720P MP4",
+      "magnet": "magnet:?xt=urn:btih:JXHX4URUSY4F3B4NMCHDHD663IM626YE&dn=%5BLiuyun%5D%5BChihayafuru%5D%5B13%5D%5BBIG5%5D%5BX264_AAC%5D%5B720P%5D&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A81%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.frozen-layer.net%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 04 Jan 2012 10:47:34 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/237748_Chihayafuru_13_BIG5_720P_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "流雲字幕組"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆歌牌情緣/花牌情緣(ちはやふる)_Chihayafuru◇第13話 繁體RMVB",
+      "magnet": "magnet:?xt=urn:btih:MOUYDBOT64PWPY4GY5MR5KYUWTFO5EAI&dn=%5BLiuyun%5D%5BChihayafuru%5D%5B13%5D%5BBIG5%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A81%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.frozen-layer.net%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 04 Jan 2012 09:42:42 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/237746_Chihayafuru_13_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "流雲字幕組"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[曙光社][Chihayafuru_ちはやふる_花牌情缘][13][SC][480p][MP4]",
+      "magnet": "magnet:?xt=urn:btih:EGEKJ3U4OZWZNXNNVVQR5PJM44UZQBHR&dn=%5BSGS%5D%5BChihayafuru%5D%5B13%5D%5B480P%5D&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 06 Jan 2012 18:15:17 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/237921_Chihayafuru_13_SC_480p_MP4.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "曙光社"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆歌牌情緣 2 (ちはやふる 2)_Chihayafuru 2◇第13話 BIG5 480P MP4",
+      "magnet": "magnet:?xt=urn:btih:JHT46RFEJCCEMRNN6KAJDATXUFE2LTJZ&dn=%5BLiuyun%5D%5BChihayafuru2%5D%5B13%5D%5BBIG5%5D%5BX264_AAC%5D%5B480P%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 06 Apr 2013 07:06:59 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/297481_2_2_Chihayafuru_2_13_BIG5_480P_MP4.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "流雲字幕組"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] ちはやふる 第13話 「第十三首 きみがため」 (NTV 1280x720 x264).mp4",
+      "magnet": "magnet:?xt=urn:btih:9f33dce1a7bc2a4895f387d92d79eb238cf10bda&dn=%5BRaws-4U%5D%20%E3%81%A1%E3%81%AF%E3%82%84%E3%81%B5%E3%82%8B%20%E7%AC%AC13%E8%A9%B1%20%E3%80%8C%E7%AC%AC%E5%8D%81%E4%B8%89%E9%A6%96%20%E3%81%8D%E3%81%BF%E3%81%8C%E3%81%9F%E3%82%81%E3%80%8D%20%28NTV%201280x720%20x264%29.mp4",
+      "infohash": "9f33dce1a7bc2a4895f387d92d79eb238cf10bda",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 05 Jan 2012 07:21:00 -0000",
+      "page_url": "https://nyaa.si/download/274108.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 13
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

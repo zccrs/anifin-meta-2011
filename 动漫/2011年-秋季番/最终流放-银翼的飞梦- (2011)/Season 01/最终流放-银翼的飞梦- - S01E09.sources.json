@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "work_id": "809d8caa9b4e",
+  "title": "最终流放-银翼的飞梦-",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/最终流放-银翼的飞梦- (2011)",
+  "season": 1,
+  "episode": 9,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] ラストエグザイル-銀翼のファム- 第09話 「Connected passed pawn」 (TBS 1280x720 x264).mp4",
+      "magnet": "magnet:?xt=urn:btih:09bda914b077c3560fc5225da1fd48bd94a7942a&dn=%5BRaws-4U%5D%20%E3%83%A9%E3%82%B9%E3%83%88%E3%82%A8%E3%82%B0%E3%82%B6%E3%82%A4%E3%83%AB-%E9%8A%80%E7%BF%BC%E3%81%AE%E3%83%95%E3%82%A1%E3%83%A0-%20%E7%AC%AC09%E8%A9%B1%20%E3%80%8CConnected%20passed%20pawn%E3%80%8D%20%28TBS%201280x720%20x264%29.mp4",
+      "infohash": "09bda914b077c3560fc5225da1fd48bd94a7942a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 10 Dec 2011 10:51:00 -0000",
+      "page_url": "https://nyaa.si/download/266960.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 9
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

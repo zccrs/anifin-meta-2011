@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "work_id": "502022bec155",
+  "title": "Suite 光之美少女♪",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-冬季番/Suite 光之美少女♪ (2011)",
+  "season": 1,
+  "episode": 37,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[CureFANS][Suite 光之美少女♪][37][BIG5][1024X576][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:OOZUB4N2VILSMQQIF476UCNCJT4W2H5C&dn=%5BCureFANS%5D%5BSuite+Precure%5D%5B37%5D%5BBIG5%5D%5B1024X576%5D%5BRMVB%5D.rmvb&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 14 Jan 2012 01:45:43 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/238706_CureFANS_Suite_37_BIG5_1024X576_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "CureFANS"
+      },
+      "episode": 37
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[CureFANS][Suite 光之美少女♪][37][GB][1024X576][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:3VRIA5WJ5KGPB6DMHE3E3GVRNWL5MVKV&dn=%5BCureFANS%5D%5BSuite+Precure%5D%5B37%5D%5BGB%5D%5B1024X576%5D%5BRMVB%5D.rmvb&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 14 Jan 2012 01:48:33 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/238707_CureFANS_Suite_37_GB_1024X576_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "CureFANS"
+      },
+      "episode": 37
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "スイートプリキュア♪ 第37話 「ワクワク！ハロウィンでみんな変身ニャ！」 (EX 1280x720 H264 AAC VFR)",
+      "magnet": "magnet:?xt=urn:btih:ff695c9e5dd8f3f194aaa236a77384766bb8ab74&dn=%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%88%E3%83%97%E3%83%AA%E3%82%AD%E3%83%A5%E3%82%A2%E2%99%AA%20%E7%AC%AC37%E8%A9%B1%20%E3%80%8C%E3%83%AF%E3%82%AF%E3%83%AF%E3%82%AF%EF%BC%81%E3%83%8F%E3%83%AD%E3%82%A6%E3%82%A3%E3%83%B3%E3%81%A7%E3%81%BF%E3%82%93%E3%81%AA%E5%A4%89%E8%BA%AB%E3%83%8B%E3%83%A3%EF%BC%81%E3%80%8D%20%28EX%201280x720%20H264%20AAC%20VFR%29",
+      "infohash": "ff695c9e5dd8f3f194aaa236a77384766bb8ab74",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 30 Oct 2011 23:30:00 -0000",
+      "page_url": "https://nyaa.si/download/256729.torrent",
+      "score": 0,
+      "quality": {},
+      "episode": 37
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

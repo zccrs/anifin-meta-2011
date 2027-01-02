@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "work_id": "c88deb4c2bc0",
+  "title": "魔法小恶魔！",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/魔法小恶魔！ (2011)",
+  "season": 1,
+  "episode": 42,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[FLsnow][魔法小惡魔 / ちび☆デビ!][第42話][720p 繁體MP4]",
+      "magnet": "magnet:?xt=urn:btih:VJ3ECJXAIDGFSZHV5QS33R7NDQKPCETT&dn=%5BFLsnow%5D%5BChibi_Devi%21%5D%5B42%5D%5B720p%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 25 Jan 2013 00:23:27 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/287652_FLsnow_%21_42_720p_MP4.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "FLsnow"
+      },
+      "episode": 42
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

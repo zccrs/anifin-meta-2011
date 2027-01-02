@@ -1,0 +1,696 @@
+{
+  "schema": 1,
+  "work_id": "e9cbef8ab4ed",
+  "title": "少年同盟",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/少年同盟 (2011)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[雪飘工作室&A.I.RnesSub][君と僕。][少年同盟][第01话][a1080p][10bit]",
+      "magnet": "magnet:?xt=urn:btih:W7M6FMWZKYQPW32WL5I2UHXY4VDFWDQ3&dn=%5BFLsnow%26A.I.R.nesSub%5D%5Bkimiboku%5D%5B01%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fratio.nyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F10.rarbg.com%3A80%2Fannounce&tr=http%3A%2F%2Fpow7.com%2Fannounce&tr=http%3A%2F%2Fv6.nyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fpow7.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 08 Oct 2011 15:20:34 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226452_A_I_RnesSub_01_a1080p_10bits.html",
+      "score": 710,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "group": "雪飘工作室&A.I.RnesSub"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[漫貓字幕組][cool-man][ 少年同盟2][01][1280X720][720P]10bit[JP_CN].MKV(內附網盤)(誠邀組長)(字幕，漫畫，日影組，周刊人员招募)",
+      "magnet": "magnet:?xt=urn:btih:G6AXRN4PVO77RLG4HYTNJTAJYLKFXM4F&dn=%5BComicat%5D%5BKimi_to_Boku_2%5D%5B01%5D%5BX264_10BPP_AAC%5D%5B1280x720%5D%5BCHS%5D.mkv&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 11 Apr 2012 08:54:11 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/250350_cool-man_2_01_1280X720_720P_10bit_JP_CN_MKV.html",
+      "score": 310,
+      "quality": {
+        "resolution": "720p",
+        "bit_depth": 10,
+        "group": "漫貓字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【2次元字幕组】[Kimi to Boku 2][少年同盟2][01][简繁封装][720P].mkv",
+      "magnet": "magnet:?xt=urn:btih:4GO76ZTL7NRZ4P4RN6N2X74LLGVRTQ5V&dn=_2______%5BKimi+to+Boku+2%5D%5B____2%5D%5B01%5D%5B____%5D%5B720P%5D.mkv&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.torrentbay.to%3A6969%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Fcntracker.9299.org%3A3333%2Fannounce&tr=http%3A%2F%2Ftr.pt1118.com%3A8088%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 03 Apr 2012 21:59:29 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/249402_2_Kimi_to_Boku_2_2_01_720P_mkv.html",
+      "score": 240,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "2次元字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[曙光社][Kimi_to_Boku 少年同盟][01][][720p][简体外挂][MKV]",
+      "magnet": "magnet:?xt=urn:btih:EKLVMMKISF6V2OLM2R52FZIW3UDR6B7A&dn=%5BSGS%5D%5BKimi_to_Boku%5D%5B720P%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 06 Oct 2011 23:17:01 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226276_Kimi_to_Boku_01_720p_MKV.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "曙光社"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[雪夢字幕組][少年同盟][Kimi to Boku][01][720P][繁體]",
+      "magnet": "magnet:?xt=urn:btih:G7N7ZDA5ZYZPPZEOOITGCIAYGKQD7IDD&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.dmhy.net%2Fannonuce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 22 Mar 2015 23:16:19 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/387635_Kimi_to_Boku_01_720P.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "雪夢字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[雪梦字幕组][少年同盟][Kimi to Boku][01][720P][简体]",
+      "magnet": "magnet:?xt=urn:btih:HW24NFYGXDNLR54JVMBGPZX2ZUMFA6BD&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.dmhy.net%2Fannonuce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 22 Mar 2015 23:15:44 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/387634_Kimi_to_Boku_01_720P.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "雪梦字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[雪飘工作室&A.I.RnesSub][君と僕。][少年同盟][第01话][720p][iDevices ver. 4S]",
+      "magnet": "magnet:?xt=urn:btih:W3XKY7AP2DXHPDKOD3JNWHK34Q7POUTH&dn=%5BFLsnow%26A.I.R.nesSub%5D%5Bkimiboku%5D%5BTVRIP%5D%5B720p%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 06 Oct 2011 23:51:12 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226278_A_I_RnesSub_01_720p_iDevices_ver_4S.html",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "雪飘工作室&A.I.RnesSub"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[10.12][天香字幕社][Kimi_to_Boku 少年同盟][01][720P][MKV]",
+      "magnet": "magnet:?xt=urn:btih:BKUUVQQZJNIZTC6TUYRGIZYLQKISQUER&dn=%5BTxxZ%5D%5BKimi_To_Boku%5D%5B01%5D%5BGB%5D%5B720P%5D%5BMKV%5D.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Ftracker.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannouncea&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.xdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 13 Oct 2011 00:08:45 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/227144_10_12_Kimi_to_Boku_01_720P_MKV.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "10.12"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【2次元字幕组】[Kimi to Boku 2][少年同盟2][01][GB][720P].mp4",
+      "magnet": "magnet:?xt=urn:btih:L5HJTDRGLXNSVBSR6CLJ4YRDZMSS3XUS&dn=_2______%5BKimi+to+Boku+2%5D%5B____2%5D%5B01%5D%5BGB%5D%5B720P%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.torrentbay.to%3A6969%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Fcntracker.9299.org%3A3333%2Fannounce&tr=http%3A%2F%2Ftr.pt1118.com%3A8088%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 03 Apr 2012 22:00:12 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/249404_2_Kimi_to_Boku_2_2_01_GB_720P_mp4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "2次元字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆少年同盟(君と僕。)_Kimi to Boku◇第01話  BIG5 720P MP4[十月新番]",
+      "magnet": "magnet:?xt=urn:btih:LEUO7VPJ45LED3KIWRSKTDDBFCWLQKIM&dn=%5BLiuyun%5D%5BKimi+to+Boku%5D%5B01%5D%5BBIG5%5D%5BX264_AAC%5D%5B720P%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.newdmhy.new%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A6060%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 04 Oct 2011 06:30:43 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/225972_Kimi_to_Boku_01_BIG5_720P_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "流雲字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆少年同盟(君と僕。II)kimi to Boku 2◇第01話 BIG5 720P MP4【四月新番】",
+      "magnet": "magnet:?xt=urn:btih:XVVDRAUQELIAYY5CWLDZRUXYGZKPRORC&dn=%5BLiuyun%5D%5BKimi+to+Boku+2%5D%5B01%5D%5BBIG5%5D%5BX264_AAC%5D%5B720P%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A81%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 04 Apr 2012 14:50:52 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/249459_II_kimi_to_Boku_2_01_BIG5_720P_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "流雲字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆少年同盟(君と僕。II)kimi to Boku 2◇第01話v2 BIG5 720P MP4【四月新番】",
+      "magnet": "magnet:?xt=urn:btih:4PBTHHIF4IL2A4IW23BDCRCWHQJB22UX&dn=%5BLiuyun%5D%5BKimi+to+Boku+2%5D%5B01v2%5D%5BBIG5%5D%5BX264_AAC%5D%5B720P%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A81%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 11 Apr 2012 14:01:50 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/250371_II_kimi_to_Boku_2_01_v2_BIG5_720P_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "流雲字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【异域字幕组】★ [少年同盟2][kimi to boku 2][01][1280x720][繁简内挂][mkv]",
+      "magnet": "magnet:?xt=urn:btih:GLSBFNH64Z6RHYJFQG6AMWYBW3PNWVDW&dn=%5B_____%5D%5B____2%5D%5Bkimi+to+boku+2%5D%5B01%5D%5B1280x720%5D%5B____%5D%5Bmkv%5D&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 03 Apr 2012 13:24:29 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/249363_2_kimi_to_boku_2_01_1280x720_mkv.html",
+      "score": 90,
+      "quality": {
+        "subtitles": "中文",
+        "group": "异域字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【星尘字幕组】【少年同盟 Kimi to Boku 2】【01】【简繁字幕ass】【之前种子有误请下这个】",
+      "magnet": "magnet:?xt=urn:btih:5NZLAAD42R2KXX3W5TNW67C27RJLVUDT&dn=%5B_____StarDust%5D%5B____Kimi+to+Boku%5D%5B___%5D%5B01%5D%5B____%5D&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 03 Apr 2012 23:24:56 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/249412_Kimi_to_Boku_2_01_ass.html",
+      "score": 90,
+      "quality": {
+        "subtitles": "中文",
+        "group": "星尘字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[漫猫字幕组][uniani组][少年同盟][01][GB][1280×720][480P].MP4(内附网盘下载)[MP4 高清推广內详]",
+      "magnet": "magnet:?xt=urn:btih:UEEQYXMCTZ3PK2PCFOAWDOIIDJECWJH3&dn=%5Bmanmao%5D%5Buniani%5D%5BKimi+to+Boku%5D%5B01%5D%5BGB%5D%5B1280X720%5D%5B480P%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Fbttrack.9you.com%3A8080%2Fannounce&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.csze.com%2Fannounce&tr=http%3A%2F%2Ftracker.csze.com%2Fannounce.php&tr=http%3A%2F%2Ftracker.csze.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.thepiratebay.org%2Fannounce&tr=http%3A%2F%2Fa.tracker.thepiratebay.org%2Fannounce&tr=http%3A%2F%2Fvip.tracker.thepiratebay.org%2Fannounce&tr=http%3A%2F%2Fopen.tracker.thepiratebay.org%2Fannounce&tr=http%3A%2F%2Fopentracker1.rarbg.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.hongfire.com%3A2710%2Fannounce&tr=http%3A%2F%2Fehtracker.org%2F99435%2Fannounce&tr=http%3A%2F%2Ftracker.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftrackeri4.rarbg.com%2Fannounce&tr=http%3A%2F%2Ftrack-01.rarbg.com%3A8080%2Fannounc&tr=http%3A%2F%2Ftracker-1.podmailing.com%2Fannounce&tr=http%3A%2F%2Finferno.demonoid.com%3A3411%2Fannounce&tr=http%3A%2F%2Ftracker.deadfrog.us%3A42426%2Fannounce&tr=http%3A%2F%2Ftracker.torrentbox.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.datorrents.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.datorrents.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Ftracker.paradise-tracker.com%3A12000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 12 Oct 2011 02:36:44 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/227005_uniani_01_GB_1280_720_480P_MP4_MP4.html",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "漫猫字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【miga!字幕组】[君と仆-少年同盟][01][mkv][720][简体内挂ass]",
+      "magnet": "magnet:?xt=urn:btih:POKF62ODM5HCC33IOGLUI5KEK6UEOTVQ&dn=Kimi+to+Boku+720P&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 07 Oct 2011 09:47:34 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226308_miga%21_-_01_mkv_720_ass.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "miga!字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【miga!字幕组】[君と仆-少年同盟][01][rvmb][480][简体内挂ass]",
+      "magnet": "magnet:?xt=urn:btih:S45N4HG2AJEAYE3P3IAVVRWMKMBUF4BN&dn=Kimi+to+Boku+480P&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 07 Oct 2011 09:45:44 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226307_miga%21_-_01_rvmb_480_ass.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "miga!字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【夏砂字幕組】★十月新番 少年同盟 buku_to_kimi 第01話 BIG5/繁体 848×480 RMVB",
+      "magnet": "magnet:?xt=urn:btih:CKH475IPMN2ASYWPNZRWJT5VFDEGLEPU&dn=%5BXS-SUB%5D%5Bbuku_to_kimi%5D%5B01%5D%5BBIG5%5D%5B848_480%5D%5BRMVB%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 04 Oct 2011 19:55:46 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226028_buku_to_kimi_01_BIG5_848_480_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "夏砂字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【异域字幕组】★ [少年同盟2][kimi to boku 2][01][1024x576][简体][MP4]",
+      "magnet": "magnet:?xt=urn:btih:XI7ORFFDQFV2OTA2HBUUVEZSIG5G4LMF&dn=%5B_____%5D%5B____2%5D%5Bkimi+to+boku+2%5D%5B01%5D%5B1024x576%5D%5B__%5D%5BMP4%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 03 Apr 2012 13:57:10 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/249365_2_kimi_to_boku_2_01_1024x576_MP4.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "异域字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【極速字幕工作室】★4月新番★【少年同盟2  Kimi_to_Boku_2】【01】[繁體][MP4][1280x720]",
+      "magnet": "magnet:?xt=urn:btih:5HEV4IWZIXROGI7IAD6FTWO2SFNTBPLM&dn=%5BSpeed%5D%5BKimi_to_Boku_2%5D%5B01%5D%5BBIG5%5D%5B1280x720%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker2.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.duowan.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft1.huoxingba.com%3A2710%2Fannounce&tr=http%3A%2F%2Fwww.huoxingba.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.5qzone.net%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.jumpcn.com%3A8181%2Fannounce&tr=http%3A%2F%2Ftracker.jumpcn.com%3A8181%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fwww.dm123.cn%3A2710%2Fannounce&tr=http%3A%2F%2Fwww.dm123.cn%3A2770%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2F%5B2a01%3A298%3A3%3A1%3A%3A2%5D%2Fannounce&tr=http%3A%2F%2Fstats.anisource.net%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 03 Apr 2012 18:11:48 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/249381_4_2_Kimi_to_Boku_2_01_MP4_1280x720.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "極速字幕工作室"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆少年同盟(君と僕。)_Kimi to Boku◇第01話 繁體RMVB[十月新番]",
+      "magnet": "magnet:?xt=urn:btih:BPQ2YHE2VXP7E3AI4IQNWZDZCPVXFI7N&dn=%5BLiuyun%5D%5BKimi+to+Boku%5D%5B01%5D%5BBIG5%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.newdmhy.new%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A6060%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 04 Oct 2011 05:38:30 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/225969_Kimi_to_Boku_01_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "流雲字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【異域字幕組】★[少年同盟2][kimi to boku 2][01][1024x576][繁體][rmvb]",
+      "magnet": "magnet:?xt=urn:btih:UOVRAESDD6IZJMCU6STINSL46GW5FLNJ&dn=%5B_____%5D%5B____2%5D%5Bkimi+to+boku+2%5D%5B01%5D%5B1024x576%5D%5B__%5D.rmvb&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 03 Apr 2012 13:30:41 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/249364_2_kimi_to_boku_2_01_1024x576_rmvb.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "異域字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻樱字幕组】【少年同盟】【01】【GB_RV10】【848x480】【Rmvb】",
+      "magnet": "magnet:?xt=urn:btih:NW3D3Z4D74ACW7U62FCKBB6HMJ4KSDKR&dn=______________01__GB_RV10__848x480__Rmvb_&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 04 Oct 2011 14:55:34 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226000_01_GB_RV10_848x480_Rmvb.html",
+      "score": 50,
+      "quality": {
+        "group": "幻樱字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻樱字幕组】【少年同盟】【01】【GB_RV10】【848x480】【Rmvb】【V2】",
+      "magnet": "magnet:?xt=urn:btih:HCNLLQMMO24W3HSMY573APDEKX4N54YO&dn=______________01__GB_RV10__848x480__Rmvb__V2_&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 05 Oct 2011 03:10:02 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226071_01_GB_RV10_848x480_Rmvb_V2.html",
+      "score": 50,
+      "quality": {
+        "group": "幻樱字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[曙光社][Kimi_to_Boku 少年同盟][01][SC][480p][MP4]",
+      "magnet": "magnet:?xt=urn:btih:WGKI4ZLLZNN5IQSRKNCLIJAJOR75B4KU&dn=%5BSGS%5D%5BKimi_to_Boku%5D%5B01%5D%5Bsc%5D%5B848x480%5D%5BH.264_AAC%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 06 Oct 2011 23:13:04 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226274_Kimi_to_Boku_01_SC_480p_MP4.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "曙光社"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[漫貓字幕組][ cool-man ][ 少年同盟2][01][GB][PSP_480P].MP4(內附網盤)(誠邀組長)(字幕，漫畫，日影組，周刊人员招募)",
+      "magnet": "magnet:?xt=urn:btih:WB3MZENGMKXWROVTTEKFME36WCI5H3VX&dn=%5BComicat%5D%5BKimi_to_Boku_2%5D%5B01%5D%5BX264_AAC%5D%5B1024x576%5D%5BCHS%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 11 Apr 2012 08:52:48 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/250349_cool-man_2_01_GB_PSP_480P_MP4.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "漫貓字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【动漫FANS字幕组】[kimi to boku 少年同盟][01][480P][GB][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:ARQJKUNSCFAWY5U4GD2ZRSWSPMVY3FC3&dn=%5Bdmfans%5D%5Bkimitoboku%5D%5B01%5D%5B480P%5D%5BGB%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A6060%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftk2.greedland.net%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Fbttrack.9you.com%3A8080%2Fannounce&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktkj.com%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 04 Oct 2011 22:35:26 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226050_FANS_kimi_to_boku_01_480P_GB_RMVB.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "动漫FANS字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[10.12][天香字幕社][Kimi_to_Boku 少年同盟][01][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:RJSKMA7A5CGPQ4FYEYESF5OTCZJMHJGS&dn=%5BTxxZ%5D%5BKimi_To_Boku%5D%5B01%5D%5BGB%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Ftracker.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannouncea&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.xdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 12 Oct 2011 13:08:54 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/227065_10_12_Kimi_to_Boku_01_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "10.12"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[烏賊發佈][ika-Raws][Kimi to Boku 2/君と僕 2/少年同盟 2][01][AVC_AAC][1280x720][MP4]",
+      "magnet": "magnet:?xt=urn:btih:RPITLKXPHAYDVGS2M5RGJAYMYXTEIQYD&dn=%5Bika_Raws%5D%5BKimi+to+Boku+2%5D%5B01%5D%5BAVC_AAC%5D%5B1280x720%5D%28FBC50EC4%29.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbyteshower.appspot.com%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A8080%2Fannounce.php&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.eutorrents.com%2Fannounce.php&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounceexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Fcalu-atrack.appspot.com%2Fannounce&tr=http%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 10 Apr 2012 02:12:23 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/250225_ika-Raws_Kimi_to_Boku_2_2_2_01_AVC_AAC_1280x720.html",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "烏賊發佈"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【Dymy字幕組】【Kimi to Boku 2_少年同盟2】【01】【BIG5】【1024X576】【RMVB】",
+      "magnet": "magnet:?xt=urn:btih:NGXS5OPQQB7RNHACX6MM4YEH5UAXIR7L&dn=%5BDymy%5D%5BKimi+to+Boku+2%5D%5B01%5D%5BBIG5%5D%5B1024X576%5D.rmvb&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%3A80%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Farea51.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Feztv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Feztv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce&tr=http%3A%2F%2Fbttrack.9you.com%3A8080%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Fpow7.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 07 Apr 2012 03:37:00 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/249744_Dymy_Kimi_to_Boku_2_2_01_BIG5_1024X576_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "Dymy字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【Dymy字幕組】【Kimi to Boku 2_少年同盟2】【01】【BIG5】【1280X720】【MP4】",
+      "magnet": "magnet:?xt=urn:btih:JCNPPQCHH3AU5M5CRIUO3VWPDE5JI5JR&dn=%5BDymy%5D%5BKimi+to+Boku+2%5D%5B01%5D%5BBIG5%5D%5B1280X720%5D%2835E01057%29.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%3A80%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Farea51.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Feztv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Feztv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce&tr=http%3A%2F%2Fbttrack.9you.com%3A8080%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Fpow7.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 07 Apr 2012 04:07:14 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/249747_Dymy_Kimi_to_Boku_2_2_01_BIG5_1280X720_MP4.html",
+      "score": 0,
+      "quality": {
+        "group": "Dymy字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【Dymy字幕组】【Kimi to Boku_少年同盟】【第01話】【BIG5】【1024X576】【RMVB】",
+      "magnet": "magnet:?xt=urn:btih:VQDJHBXJ3NLJML5LJYNXUMDF7AIELJGW&dn=%5BDymy%5D%5BKimi+to+Boku%5D%5B01%5D%5BBIG5%5D%5B1024X576%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce.php&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbttrack.9you.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 07 Oct 2011 00:28:04 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226285_Dymy_Kimi_to_Boku_01_1024X576_BIG5_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "Dymy字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【Dymy字幕组】【Kimi to Boku_少年同盟】【第01話】【BIG5】【1280X720】【MP4】",
+      "magnet": "magnet:?xt=urn:btih:BZCLN4W6KNK6EY76P24VRE4SQ3MF3PAU&dn=%5BDymy%5D%5BKimi+to+Boku%5D%5B01%5D%5BBIG5%5D%5B1280X720%5D%28C7C9E2C8%29.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce.php&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbttrack.9you.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 08 Oct 2011 04:29:07 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/226375_Dymy_Kimi_to_Boku_01_1280X720_BIG5_MP4.html",
+      "score": 0,
+      "quality": {
+        "group": "Dymy字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【WOLF字幕組】★10月新番【少年同盟_kimi to boku】【第01話_我們的第17個春天】[BIG5][1024X576][R10]",
+      "magnet": "magnet:?xt=urn:btih:7BZWPC6L7XAHC2ST36F2JNIBQB56RKQ4&dn=%5BWOLF%5D%5Bkimi+to+boku%5D%5B01%5D%5BBIG5%5D%5BR10%5D%5B1024X576%5D%5BRMVB%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftk2.greedland.net%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 04 Oct 2011 09:26:05 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/225979_WOLF_10_kimi_to_boku_01_17_BIG5_1024X576_R10.html",
+      "score": 0,
+      "quality": {
+        "group": "WOLF字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【WOLF字幕組】★4月新番【少年同盟 II_kimi to boku II】【第01話 月兔在夜晚蹦跳】[BIG5][1024X576][MP4]",
+      "magnet": "magnet:?xt=urn:btih:UAKLRGYUWDPIM23XHOWSWSBJFDMTE5E3&dn=%5BWOLF%5D%5BKimi+to+Boku+2%5D%5B01%5D%5BBIG5%5D%5B1024X576%5D%5BMP4%5D&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftk2.greedland.net%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 03 Apr 2012 07:54:21 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/249344_WOLF_4_II_kimi_to_boku_II_01_BIG5_1024X576_MP4.html",
+      "score": 0,
+      "quality": {
+        "group": "WOLF字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻櫻字幕組】【四月新番】【少年同盟2 kimi to boku2】【01】【GB_MP4】【848X480】",
+      "magnet": "magnet:?xt=urn:btih:VXBLC6QF2MIACPPE4V27S6TO7IQSQ7WI&dn=%5BHYSUB%5Dkimi+to+boku2%5B01%5D%5BGB_MP4%5D%5B848X480%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 03 Apr 2012 15:06:59 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/249370_2_kimi_to_boku2_01_GB_MP4_848X480.html",
+      "score": 0,
+      "quality": {
+        "group": "幻櫻字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻櫻字幕組】【四月新番】【少年同盟2 kimi to boku2】【01】【GB_MP4】【848X480】【人家才不会自带吐槽呢】",
+      "magnet": "magnet:?xt=urn:btih:FCEZN2P7HAGJ7C5VCLF2QL5BSLHOTV4C&dn=%5BHYSUB%5Dkimi+to+boku2%5Btucao_ver%5D%5B01%5D%5BGB_MP4%5D%5B848X480%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 04 Apr 2012 02:12:39 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/249423_2_kimi_to_boku2_01_GB_MP4_848X480.html",
+      "score": 0,
+      "quality": {
+        "group": "幻櫻字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【生徒会字幕组】★4月新番【少年同盟2_kimi_to _boku2】[01] [1280x720] [MP4]",
+      "magnet": "magnet:?xt=urn:btih:FJYOGWUWB2CV6HQZS6BFLMG53NZ7WLBC&dn=%5BSTK%5D%5BKimi_to_Boku_2%5D%5B01%5D%5B1280x720%5D%5BX264%5D%5BAAC%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker2.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.duowan.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft1.huoxingba.com%3A2710%2Fannounce&tr=http%3A%2F%2Fwww.huoxingba.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.5qzone.net%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.jumpcn.com%3A8181%2Fannounce&tr=http%3A%2F%2Ftracker.jumpcn.com%3A8181%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fwww.dm123.cn%3A2710%2Fannounce&tr=http%3A%2F%2Fwww.dm123.cn%3A2770%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2F%5B2a01%3A298%3A3%3A1%3A%3A2%5D%2Fannounce&tr=http%3A%2F%2Fstats.anisource.net%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 04 Apr 2012 17:42:37 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/249466_4_2_kimi_to_boku2_01_1280x720_MP4.html",
+      "score": 0,
+      "quality": {
+        "group": "生徒会字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【諸神字幕組】★【4月新番】[少年同盟2][Kimi_to_boku_2][01][1280x720][中日雙語字幕][MKV]",
+      "magnet": "magnet:?xt=urn:btih:G7IHG7HB6IX6YJ7PXEETJ5LYNV37J5UH&dn=%5B_____%5D%5B____2%5D%5BKimi_to_boku_2%5D%5B01%5D%5B___%5D%5B720P%5D.mkv&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fbt.edwardk.info%3A63124%2Fannounce&tr=http%3A%2F%2Fbt.edwardk.info%3A6767%2Fannounce&tr=http%3A%2F%2Fbt.edwardk.info%3A4040%2Fannounce&tr=http%3A%2F%2Fbt.edwardk.info%3A676%2Fannounce&tr=http%3A%2F%2Fbt.edwardk.info%3A12891%2Fannounce&tr=http%3A%2F%2Fbt.edwardk.info%3A942%2Fannounce&tr=http%3A%2F%2Fbt.edwardk.info%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.edwardk.info%3A541%2Fannounce&tr=http%3A%2F%2Fbt.edwardk.info%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 10 Apr 2012 19:06:34 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/250280_4_2_Kimi_to_boku_2_01_1280x720_MKV.html",
+      "score": 0,
+      "quality": {
+        "group": "諸神字幕組"
+      },
+      "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ika-Raws][Kimi to Boku 2/君と僕 2][01][AVC_AAC][1280x720][MP4]",
+      "magnet": "magnet:?xt=urn:btih:8bd135aaef38303a9a5a676264830cc5e6444303&dn=%5Bika-Raws%5D%5BKimi%20to%20Boku%202/%E5%90%9B%E3%81%A8%E5%83%95%202%5D%5B01%5D%5BAVC_AAC%5D%5B1280x720%5D%5BMP4%5D",
+      "infohash": "8bd135aaef38303a9a5a676264830cc5e6444303",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 09 Apr 2012 13:18:00 -0000",
+      "page_url": "https://nyaa.si/download/303470.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "ika-Raws"
+      },
+      "episode": 1
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

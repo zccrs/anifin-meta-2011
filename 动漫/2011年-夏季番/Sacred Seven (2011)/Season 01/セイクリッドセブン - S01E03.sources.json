@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "work_id": "1d929c7c5818",
+  "title": "神圣之门 Sacred Seven",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-夏季番/Sacred Seven (2011)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[CCS-Raws] セイクリッドセブン 第03話 「クレイジーナイト」 (1280x720 x264 AAC)",
+      "magnet": "magnet:?xt=urn:btih:5de2f66114879ab6b735a2a6da992cf4a98c5c86&dn=%5BCCS-Raws%5D%20%E3%82%BB%E3%82%A4%E3%82%AF%E3%83%AA%E3%83%83%E3%83%89%E3%82%BB%E3%83%96%E3%83%B3%20%E7%AC%AC03%E8%A9%B1%20%E3%80%8C%E3%82%AF%E3%83%AC%E3%82%A4%E3%82%B8%E3%83%BC%E3%83%8A%E3%82%A4%E3%83%88%E3%80%8D%20%281280x720%20x264%20AAC%29",
+      "infohash": "5de2f66114879ab6b735a2a6da992cf4a98c5c86",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 17 Jul 2011 00:17:00 -0000",
+      "page_url": "https://nyaa.si/download/228866.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "CCS-Raws"
+      },
+      "episode": 3
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

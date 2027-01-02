@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "work_id": "12ceccbdadc7",
+  "title": "歌牌情缘",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/歌牌情缘 (2011)",
+  "season": 1,
+  "episode": 20,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【諸神字幕組】[花牌情緣2/歌牌情緣2][20][1080P][簡繁日文字幕][MKV]",
+      "magnet": "magnet:?xt=urn:btih:QHTDUTHRGF7FFNTV6753DT77MZHSKCJR&dn=%5BKamigami%5D+Chihayafuru+S2+-+20+%5B1920x1080+x264+AAC+Sub%28GB%2CBIG5%2CJP%29%5D.mkv&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 30 May 2013 00:07:18 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/304196_2_2_20_1080P_MKV.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "諸神字幕組"
+      },
+      "episode": 20
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【諸神字幕組】[花牌情緣2/歌牌情緣2][20][720P][簡繁日文字幕][MKV]",
+      "magnet": "magnet:?xt=urn:btih:QNPPKWDLBSHURE27MQ5BBGNCB6BZW5CD&dn=%5BKamigami%5D+Chihayafuru+S2+-+20+%5B1280x720+x264+AAC+Sub%28GB%2CBIG5%2CJP%29%5D.mkv&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 30 May 2013 00:06:57 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/304195_2_2_20_720P_MKV.html",
+      "score": 240,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "諸神字幕組"
+      },
+      "episode": 20
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【諸神字幕組】[花牌情緣2/歌牌情緣2][20][720P][繁日文字幕][MP4]",
+      "magnet": "magnet:?xt=urn:btih:EUZVJTRMO4NCTMJ7DFVEPMT3W7ISXBGZ&dn=%5BKamigami%5D+Chihayafuru+S2+-+20+%5B1280x720+x264+AAC+Sub%28CH%2CJP%29%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 30 May 2013 00:06:09 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/304193_2_2_20_720P_MP4.html",
+      "score": 240,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "諸神字幕組"
+      },
+      "episode": 20
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆歌牌情緣/花牌情緣(ちはやふる)_Chihayafuru◇第20話 BIG5 720P MP4",
+      "magnet": "magnet:?xt=urn:btih:PZ6YEKXAI7A66HO7TLKVSUGBQXPXBK6S&dn=%5BLiuyun%5D%5BChihayafuru%5D%5B20%5D%5BBIG5%5D%5BX264_AAC%5D%5B720P%5D&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A81%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.frozen-layer.net%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 22 Feb 2012 12:29:22 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/243830_Chihayafuru_20_BIG5_720P_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "流雲字幕組"
+      },
+      "episode": 20
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆歌牌情緣2 (ちはやふる2)_Chihayafuru2◇第20話 BIG5 720P MP4",
+      "magnet": "magnet:?xt=urn:btih:YNR7ZQKS5AH6GPEUFV42TJ757X7UHQUM&dn=%5BLiuyun%5D%5BChihayafuru2%5D%5B20%5D%5BBIG5%5D%5BX264_AAC%5D%5B720P%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 25 May 2013 08:27:20 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/303559_2_2_Chihayafuru2_20_BIG5_720P_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "流雲字幕組"
+      },
+      "episode": 20
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆歌牌情緣2 (ちはやふる2)_Chihayafuru2◇第20話 BIG5 480P MP4",
+      "magnet": "magnet:?xt=urn:btih:YZ3UUL5RQ2SCFFVSUZFNZGKBTODM5UYQ&dn=%5BLiuyun%5D%5BChihayafuru2%5D%5B20%5D%5BBIG5%5D%5BX264_AAC%5D%5B480P%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 25 May 2013 08:29:01 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/303560_2_2_Chihayafuru2_20_BIG5_480P_MP4.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "流雲字幕組"
+      },
+      "episode": 20
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆歌牌情緣/花牌情緣(ちはやふる)_Chihayafuru◇第20話 BIG5 630P RMVB",
+      "magnet": "magnet:?xt=urn:btih:547Z2ASFPZI4INRBJI64XCNADJS4ILR5&dn=%5BLiuyun%5D%5BChihayafuru%5D%5B20%5D%5BBIG5%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A81%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.frozen-layer.net%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 22 Feb 2012 13:41:00 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/243840_Chihayafuru_20_BIG5_630P_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "流雲字幕組"
+      },
+      "episode": 20
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] ちはやふる 第20話 「第二十首 くもゐにまがふおきつしらなみ」 (NTV 1280x720 x264).mp4",
+      "magnet": "magnet:?xt=urn:btih:41e5445922e3e25da5d13a751adb96a3c50bfeea&dn=%5BRaws-4U%5D%20%E3%81%A1%E3%81%AF%E3%82%84%E3%81%B5%E3%82%8B%20%E7%AC%AC20%E8%A9%B1%20%E3%80%8C%E7%AC%AC%E4%BA%8C%E5%8D%81%E9%A6%96%20%E3%81%8F%E3%82%82%E3%82%90%E3%81%AB%E3%81%BE%E3%81%8C%E3%81%B5%E3%81%8A%E3%81%8D%E3%81%A4%E3%81%97%E3%82%89%E3%81%AA%E3%81%BF%E3%80%8D%20%28NTV%201280x720%20x264%29.mp4",
+      "infohash": "41e5445922e3e25da5d13a751adb96a3c50bfeea",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 22 Feb 2012 13:45:00 -0000",
+      "page_url": "https://nyaa.si/download/289720.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 20
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

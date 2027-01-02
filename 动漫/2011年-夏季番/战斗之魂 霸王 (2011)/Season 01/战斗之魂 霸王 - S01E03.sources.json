@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "work_id": "f11c8d2b505d",
+  "title": "战斗之魂 霸王",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-夏季番/战斗之魂 霸王 (2011)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "战斗之魂 霸王03 Battle Spirits Heroes - 03 [1280x720 x264]",
+      "magnet": "magnet:?xt=urn:btih:N4FFGUM6MOVF7I4JPY7DO4I3N2RTUVOH&dn=Battle+Spirits+Heroes+-+03+%5B1280x720+x264%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fratio.nyaatorrents.info%3A7266%2F00000000000000000000000000000000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 10 Nov 2011 01:34:17 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/231154_03_Battle_Spirits_Heroes_-_03_1280x720_x264.html",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC"
+      },
+      "episode": 3
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

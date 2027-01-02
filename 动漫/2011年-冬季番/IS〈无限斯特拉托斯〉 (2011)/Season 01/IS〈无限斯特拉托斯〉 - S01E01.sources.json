@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "work_id": "f4077251880f",
+  "title": "IS〈无限斯特拉托斯〉",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-冬季番/IS〈无限斯特拉托斯〉 (2011)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[アニメ] IS インフィニット・ストラトス 第01話 (TBS MPEG2-TS 1440x1080).ts",
+      "magnet": "magnet:?xt=urn:btih:e07e67e18a97e4c9340170535a0de04f7aacb31a&dn=%5B%E3%82%A2%E3%83%8B%E3%83%A1%5D%20IS%20%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A3%E3%83%8B%E3%83%83%E3%83%88%E3%83%BB%E3%82%B9%E3%83%88%E3%83%A9%E3%83%88%E3%82%B9%20%E7%AC%AC01%E8%A9%B1%20%28TBS%20MPEG2-TS%201440x1080%29.ts",
+      "infohash": "e07e67e18a97e4c9340170535a0de04f7aacb31a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 12 Jan 2011 19:32:00 -0000",
+      "page_url": "https://nyaa.si/download/185848.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "アニメ"
+      },
+      "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "IS＜インフィニット・ストラトス＞ 第1話 [FLV Stream Copy]",
+      "magnet": "magnet:?xt=urn:btih:d0f20ca0aa5d017281aacb8dd38fd7f16864eb2f&dn=IS%EF%BC%9C%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A3%E3%83%8B%E3%83%83%E3%83%88%E3%83%BB%E3%82%B9%E3%83%88%E3%83%A9%E3%83%88%E3%82%B9%EF%BC%9E%20%E7%AC%AC1%E8%A9%B1%20%5BFLV%20Stream%20Copy%5D",
+      "infohash": "d0f20ca0aa5d017281aacb8dd38fd7f16864eb2f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 06 Jan 2011 12:25:00 -0000",
+      "page_url": "https://nyaa.si/download/184354.torrent",
+      "score": 0,
+      "quality": {},
+      "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Nimei-Raws] IS＜インフィニット・ストラトス＞2 第01話 「一夏（ひとなつ）の想いで」 (TBS 1280x720 x264 AAC Chap).mp4",
+      "magnet": "magnet:?xt=urn:btih:9a366b91a30fe7edec98831a0bb715b9c5c5c1dd&dn=%5BNimei-Raws%5D%20IS%EF%BC%9C%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A3%E3%83%8B%E3%83%83%E3%83%88%E3%83%BB%E3%82%B9%E3%83%88%E3%83%A9%E3%83%88%E3%82%B9%EF%BC%9E2%20%E7%AC%AC01%E8%A9%B1%20%E3%80%8C%E4%B8%80%E5%A4%8F%EF%BC%88%E3%81%B2%E3%81%A8%E3%81%AA%E3%81%A4%EF%BC%89%E3%81%AE%E6%83%B3%E3%81%84%E3%81%A7%E3%80%8D%20%28TBS%201280x720%20x264%20AAC%20Chap%29",
+      "infohash": "9a366b91a30fe7edec98831a0bb715b9c5c5c1dd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 03 Oct 2013 14:04:00 -0000",
+      "page_url": "https://nyaa.si/download/479250.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Nimei-Raws"
+      },
+      "episode": 1
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

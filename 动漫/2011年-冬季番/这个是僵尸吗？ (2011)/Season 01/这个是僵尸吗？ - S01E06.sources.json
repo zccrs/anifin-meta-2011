@@ -1,0 +1,380 @@
+{
+  "schema": 1,
+  "work_id": "59fa1e3c65dc",
+  "title": "这个是僵尸吗？",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-冬季番/这个是僵尸吗？ (2011)",
+  "season": 1,
+  "episode": 6,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【动漫国字幕组】★04月新番[这个是僵尸吗?OF THE DEAD][06][AVC_AAC][PSV_720p][简体]",
+      "magnet": "magnet:?xt=urn:btih:IYCKLC74P2USYFKZSBXZGTIH7L2SAOE7&dn=%5BDMG%5D%5BKore+wa+Zombie+desu+ka+of+the+Dead%5D%5B06%5D%5BAVC_AAC%5D%5BPSV_720p%5D%5BGB%5D%28DDCAB3B7%29.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 12 May 2012 00:07:39 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/254767_04_OF_THE_DEAD_06_AVC_AAC_PSV_720p.html",
+      "score": 270,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "动漫国字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "★千夏字幕組★【這樣算是殭屍嗎？这个是僵尸吗？OTD】[Korewa_Zombie_Desuka？OTD][第06話][1280x720][x264-Hi10P_MP4][繁體外掛]",
+      "magnet": "magnet:?xt=urn:btih:ZI6H3GUQMPNZFT5I3FABO242YVXOV6VB&dn=%5BAirota%5D%5BKorewa_Zombie_Desuka_OF+THE+DEAD%5D%5B720P%5D%5Bx264-10bit_AAC%5D&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 10 May 2012 17:23:04 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/254577_OTD_Korewa_Zombie_Desuka_OTD_06_1280x720_x264-Hi10P_MP4.html",
+      "score": 230,
+      "quality": {
+        "bit_depth": 10,
+        "video_codec": "AVC",
+        "subtitles": "中文"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻想字幕组】[四月新番][这个是僵尸吗?OF THE DEAD][06][720P][简体][MP4]",
+      "magnet": "magnet:?xt=urn:btih:RY5K4SZBRUGJN3KCAL4DTHAGDLDYRTBI&dn=%5BFantasysub%5D%5BKore+wa+Zombie+Desuka+Of+the+Dead%5D%5B06%5D%5BGB%5D%5B720p%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 10 May 2012 14:07:29 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/254559_OF_THE_DEAD_06_720P_MP4.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "幻想字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[AngelSub][這就是殭屍嗎？これはゾンビですか？][06][BIG5][AVC_AAC][720P][MKV]",
+      "magnet": "magnet:?xt=urn:btih:IHMFPWCBBV2K7LEEVZQZFOQTWJF274W7&dn=%5BAngelSub%5D%5BKoreha_Zombie_Desuka%5D%5B06%5D%5BBIG5%5D%5BAVC_AAC%5D%5B720P%5D%28138977F4%29.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt1.btally.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2F%5B2a01%3A298%3A3%3A1%3A%3A2%5D%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 23 Feb 2011 13:54:41 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/199357_AngelSub_06_BIG5_AVC_AAC_720P_MKV.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "group": "AngelSub"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【生徒会字幕组】★4月新番★【这个是僵尸吗？OF_THE_DEAD_Korewa_Zombie_Desuka？OF_THE_DEAD】[06][720P]",
+      "magnet": "magnet:?xt=urn:btih:ZVQV5U7MTH57AIRY4TRPFQYHY7X2MXTM&dn=%5BSTK%5D%5BKore+wa+Zombie+Desuka+Of+the+Dead%5D%5B06%5D%5B720P%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker2.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.net%3A8000%2Fannounce&tr=udp%3A%2F.dmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.duowan.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft1.huoxingba.com%3A2710%2Fannounce&tr=http%3A%2F%2Fwww.huoxingba.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.5qzone.net%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.jumpcn.com%3A8181%2Fannounce&tr=http%3A%2F%2Ftracker.jumpcn.com%3A8181%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fwww.dm123.cn%3A2710%2Fannounce&tr=http%3A%2F%2Fwww.dm123.cn%3A2770%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2F%5B2a01%3A298%3A3%3A1%3A%3A2%5D%2Fannounce&tr=http%3A%2F%2Fstats.anisource.net%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 20 May 2012 12:00:14 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/255883_4_OF_THE_DEAD_Korewa_Zombie_Desuka_OF_THE_DEAD_05_720P.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "生徒会字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【动漫国字幕组】★04月新番[这个是僵尸吗?OF THE DEAD][06][848X480][简体][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:2STA5PHEVYXO5JIKHRAUHI774OBPN6ZU&dn=%5BDMG%5D%5BKore+wa+Zombie+desu+ka+of+the+Dead%5D%5B06%5D%5B848x480%5D%5BGB%5D.rmvb&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.sukimad.com%3A3901%2Fannounce&tr=http%3A%2F%2Fwww.sukimad.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 10 May 2012 07:03:16 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/254526_04_OF_THE_DEAD_06_848X480_RMVB.html",
+      "score": 120,
+      "quality": {
+        "subtitles": "中文",
+        "group": "动漫国字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[个人发布]【这个是僵尸吗？OTD】[Korewa_Zombie_Desuka? OTD][第06话][480P][MP4_PC_PSP兼容][繁体]",
+      "magnet": "magnet:?xt=urn:btih:H65DXFP4EX6DAL777TH72ZXCYM7AI3NO&dn=%5BAirota%5D%5BKorewa_Zombie_Desuka_OF+THE+DEAD%5D%5B06%5D%5B480P%5D%5Bx264_AAC%5D%5BBIG5%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 10 May 2012 18:38:40 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/254583_OTD_Korewa_Zombie_Desuka_OTD_06_480P_MP4_PC_PSP.html",
+      "score": 100,
+      "quality": {
+        "resolution": "480p",
+        "subtitles": "中文",
+        "group": "个人发布"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[御宅☆千夏酱][这个是僵尸吗？][korewa_zombie_desuka][06][PSP＆PC_480P][x264_aac][gb]",
+      "magnet": "magnet:?xt=urn:btih:PA6YA6SZXUM7DL5GVP4LCVONZFH2JWPU&dn=%5Bchikachan%5D%5Bkorewa_zombie_desuka%5D%5B06%5D%5B480P%5D%5Bx264_AAC%5D%5BGB%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fvip.tracker.thepiratebay.org%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.thepiratebay.org%2Fannounce.php&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopen.tracker.thepiratebay.org%2Fannounce&tr=http%3A%2F%2Fbt1.btally.net%3A6969%2Fannounce&tr=http%3A%2F%2F%5B2a01%3A298%3A3%3A1%3A%3A2%5D%2Fannounce&tr=http%3A%2F%2Ftracker.ydy.com%3A97%2Fannounce&tr=http%3A%2F%2Fopen.tracker.thepiratebay.org%2Fannounce.php&tr=http%3A%2F%2Ftracker.ydy.com%3A99%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ydy.com%3A95%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.thepiratebay.org%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ydy.com%3A96%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fa.tracker.thepiratebay.org%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fa.tracker.thepiratebay.org%2Fannounce.php&tr=http%3A%2F%2Ftracker.ydy.com%3A98%2Fannounce&tr=http%3A%2F%2Ftracker.thepiratebay.org%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.thepiratebay.org%2Fannounce.php&tr=http%3A%2F%2Fopen.tracker.thepiratebay.org%2Fannounce.php%0D%0D+http%3A%2F%2Ftracker.ydy.com%3A99%2Fannounce%0D%0D+http%3A%2F%2Ftv.tracker.prq.to%2Fannounce%0D%0D+http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce%0D%0Dudp%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce%0D%0D+http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce%0D%0D+http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce%0D%0D+http%3A%2F%2Ftracker.ydy.com%3A95%2Fannounce%0D%0D+http%3A%2F%2Ftpb.tracker.thepiratebay.org%2Fannounce%0D%0D+http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce%0D%0D+http%3A%2F%2Ftracker.ydy.com%3A96%2Fannounce%0D%0D+http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce%0D%0Dudp%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce%0D%0D+http%3A%2F%2Fa.tracker.thepiratebay.org%2Fannounce%0D%0Dudp%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce%0D%0D+http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce%0D%0D+http%3A%2F%2Ftracker.prq.to%2Fannounce%0D%0D+http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce%0D%0D+http%3A%2F%2Fa.tracker.thepiratebay.org%2Fannounce.php%0D%0D+http%3A%2F%2Ftracker.ydy.com%3A98%2Fannounce%0D%0D+http%3A%2F%2Ftracker.thepiratebay.org%2Fannounce%0D%0D+http%3A%2F%2Ftpb.tracker.thepiratebay.org%2Fannounce.php&tr=udp%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 15 Feb 2011 06:58:07 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/198494_korewa_zombie_desuka_06_PSP_PC_480P_x264_aac_gb.html",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "group": "御宅☆千夏酱"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "★千夏字幕組★【這樣算是殭屍嗎？这个是僵尸吗？OTD】[Korewa_Zombie_Desuka？OTD][第06話][1280x720][MP4_PC&PSV兼容][繁體]",
+      "magnet": "magnet:?xt=urn:btih:GZJYYV2VKCCDTJB6YXIATJH34DW3VNDG&dn=%5BAirota%5D%5BKorewa_Zombie_Desuka_OF+THE+DEAD%5D%5B06%5D%5B1280x720%5D%5Bx264_AAC%5D%5BBIG5%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 10 May 2012 06:34:29 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/254524_OTD_Korewa_Zombie_Desuka_OTD_06_1280x720_MP4_PC_PSV.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "★千夏字幕組★【這樣算是殭屍嗎？这个是僵尸吗？OTD】[Korewa_Zombie_Desuka？OTD][第06話][848x480][MP4][繁體]",
+      "magnet": "magnet:?xt=urn:btih:GTSZEUZWS4VW3RDALZFUSCI53SAL5E2T&dn=%5BAirota%5D%5BKorewa_Zombie_Desuka_OF+THE+DEAD%5D%5B06%5D%5B848x480%5D%5Bx264_AAC%5D%5BBIG5%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 10 May 2012 05:08:43 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/254522_OTD_Korewa_Zombie_Desuka_OTD_06_848x480_MP4.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【動漫國字幕組】★04月新番[這個是殭屍嗎?(这个是僵尸吗?)OF THE DEAD][06][848X480][繁體][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:FJPBRGY2FZIMHBTBBV7OLDOW53FMJTEW&dn=%5BDMG%5D%5BKore+wa+Zombie+desu+ka+of+the+Dead%5D%5B06%5D%5B848x480%5D%5BBIG5%5D.rmvb&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.sukimad.com%3A3901%2Fannounce&tr=http%3A%2F%2Fwww.sukimad.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 10 May 2012 07:02:51 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/254525_04_OF_THE_DEAD_06_848X480_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "動漫國字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻櫻字幕組】【四月新番】【这个是僵尸吗？OF THE DEAD Korewa Zombie Desuka？OF THE DEAD】【06】【GB简体_MKV】【1280X720】",
+      "magnet": "magnet:?xt=urn:btih:PDW7C6BR423T25RJN2YOJ22SZYLCDTCR&dn=%5BHYSUB%5DKorewa+Zombie+Desuka_OF+THE+DEAD%5B06%5D%5BGB_MKV%5D%5B1280X720%5D.mkv&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 10 May 2012 10:31:59 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/254537_OF_THE_DEAD_Korewa_Zombie_Desuka_OF_THE_DEAD_06_GB_MKV_1280X720.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "幻櫻字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻櫻字幕組】【四月新番】【这个是僵尸吗？OF THE DEAD Korewa Zombie Desuka？OF THE DEAD】【06】【GB简体_MP4】【848X480】",
+      "magnet": "magnet:?xt=urn:btih:R7ISMMLSEQCCUKHA4SS6JD7D5QKROVRB&dn=%5BHYSUB%5DKorewa+Zombie+Desuka_OF+THE+DEAD%5B06%5D%5BGB_MP4%5D%5B848X480%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 10 May 2012 09:35:54 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/254534_OF_THE_DEAD_Korewa_Zombie_Desuka_OF_THE_DEAD_06_GB_MP4_848X480.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "幻櫻字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻櫻字幕組】【四月新番】【這個是僵尸嗎？OF THE DEAD（这个是僵尸吗） 】【06】【BIG5繁体_MP4】【1024X576】",
+      "magnet": "magnet:?xt=urn:btih:VZC77IBN4REU76CXHEVLFOPZDWY6YAY5&dn=%5BHYSUB%5DKorewa+Zombie+Desuka_OF+THE+DEAD%5B06%5D%5BBIG5_MP4%5D%5B1024X576%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 10 May 2012 11:17:05 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/254544_OF_THE_DEAD_06_BIG5_MP4_1024X576.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "幻櫻字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【雪酷字幕组】★一月新番【这是僵尸吗？ 这个是僵尸吗？】第06话 GB简体 848X480 RMVB",
+      "magnet": "magnet:?xt=urn:btih:EYO7Q2RX6MECQ7GDBSDCJM2FQ26I3SVQ&dn=%5BSC-OL%5D%5Bkore+wa+zombie+desuka%5D%5B06%5D%5BGB%5D%5BRV10%5D%5B848X480%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 15 Feb 2011 08:09:21 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/198499_06_GB_848X480_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "雪酷字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻樱字幕组】【这个是僵尸吗_korewa zombie desuka】【06】【GB_RV10】【848x480】【Rmvb】",
+      "magnet": "magnet:?xt=urn:btih:AVOYSL7UYXO6LGUNQS2DDIG33KF3JOIP&dn=_______________korewa+zombie+desuka__06__GB_RV10__848x480__Rmvb_&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 15 Feb 2011 09:26:53 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/198506_korewa_zombie_desuka_06_GB_RV10_848x480_Rmvb.html",
+      "score": 50,
+      "quality": {
+        "group": "幻樱字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[AngelSub][這就是殭屍嗎？これはゾンビですか？][06][BIG5][480P][PC&PSP兼容MP4]",
+      "magnet": "magnet:?xt=urn:btih:4O3OTGQMY7KXKADW7TYVUO3CDIVS3THM&dn=%5BAngelSub%5D%5BKoreha_Zombie_Desuka%5D%5B06%5D%5BBIG5%5D%5B480P%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt1.btally.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2F%5B2a01%3A298%3A3%3A1%3A%3A2%5D%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 18 Feb 2011 02:12:55 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/198768_AngelSub_06_BIG5_480P_PC_PSP_MP4.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "AngelSub"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[AngelSub][這就是殭屍嗎？これはゾンビですか？][06][BIG5][480P][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:X5FTYJ2VSCSBDQTOYYJ42ALLWASAVGQS&dn=%5BAngelSub%5D%5BKoreha_Zombie_Desuka%5D%5B06%5D%5BBIG5%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt1.btally.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2F%5B2a01%3A298%3A3%3A1%3A%3A2%5D%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 18 Feb 2011 02:12:35 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/198767_AngelSub_06_BIG5_480P_RMVB.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "AngelSub"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[枫雪动漫][Kore wa Zombie desu ka 这个是僵尸吗][06][RMVB+MKV]",
+      "magnet": "magnet:?xt=urn:btih:YB5B723FCX4GKU3IP3V2KWTXFKWUWFJV&dn=%5Bmaplesnow%5D%5BKore+wa+Zombie+desu+ka%5D%5B06%5D%5BRMVB%2BMKV%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.duowan.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft1.huoxingba.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.5qzone.net%3A8080%2Fannounce&tr=http%3A%2F%2Fwww.huoxingba.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker2.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fbt.jumpcn.com%3A8181%2Fannounce&tr=http%3A%2F%2Ftracker.jumpcn.com%3A8181%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fwww.dm123.cn%3A2710%2Fannounce&tr=http%3A%2F%2Fwww.dm123.cn%3A2770%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Fa.tk.btcomic.net%3A9000%2Fannounce&tr=http%3A%2F%2Fb.tk.btcomic.net%3A9000%2Fannounce&tr=http%3A%2F%2Ftk.btcomic.net%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 21 Feb 2011 17:39:23 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/199182_Kore_wa_Zombie_desu_ka_06_RMVB_MKV.html",
+      "score": 0,
+      "quality": {
+        "group": "枫雪动漫"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【悠哈璃羽字幕社】[Kore_wa_Zombie_desu_ka\\这个是僵尸吗？][06][GB][x264][848x480][MP4]",
+      "magnet": "magnet:?xt=urn:btih:67OYCCDKFH35WNXS2UHFHERNJ5H2MIDR&dn=%5BUHA-WING%5D%5BKore_wa_Zombie_desu_ka%5D%5B06%5D%5B848x480%5D%5BAVC_AAC%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.moeing.org%3A7070%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Fshare.xdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.kaicn.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.csze.com%2Fannounce&tr=http%3A%2F%2Ftracker.csze.com%2Fannounce.php&tr=http%3A%2F%2Ftracker.csze.com%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 15 Feb 2011 18:21:54 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/198538_Kore_wa_Zombie_desu_ka_06_GB_x264_848x480_MP4.html",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "悠哈璃羽字幕社"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "20180218030000_これはゾンビですか？　第６話「そう、私は死を呼ぶもの」_ＢＳ１１イレブン.ts",
+      "magnet": "magnet:?xt=urn:btih:b5df3180ef36beedd9fe7f1e721602b474555b1e&dn=20180218030000_%E3%81%93%E3%82%8C%E3%81%AF%E3%82%BE%E3%83%B3%E3%83%93%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F%E3%80%80%E7%AC%AC%EF%BC%96%E8%A9%B1%E3%80%8C%E3%81%9D%E3%81%86%E3%80%81%E7%A7%81%E3%81%AF%E6%AD%BB%E3%82%92%E5%91%BC%E3%81%B6%E3%82%82%E3%81%AE%E3%80%8D_%EF%BC%A2%EF%BC%B3%EF%BC%91%EF%BC%91%E3%82%A4%E3%83%AC%E3%83%96%E3%83%B3.ts",
+      "infohash": "b5df3180ef36beedd9fe7f1e721602b474555b1e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 22 Sep 2018 03:12:58 -0000",
+      "page_url": "https://nyaa.si/download/1077493.torrent",
+      "score": 0,
+      "quality": {},
+      "episode": 6
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

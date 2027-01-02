@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "work_id": "12ceccbdadc7",
+  "title": "歌牌情缘",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/歌牌情缘 (2011)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【諸神字幕組】[花牌情緣2/歌牌情緣2][04][1080P][簡繁日文字幕][MKV]",
+      "magnet": "magnet:?xt=urn:btih:S4KUPERVPPINCXYJ7LZZE4G6MNRSBOGV&dn=%5BKamigami%5D+Chihayafuru+S2+-+04+%5B1920x1080+x264+AAC+Sub%28GB%2CBIG5%2CJP%29%5D.mkv&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 07 Feb 2013 19:19:23 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/289636_2_2_04_1080P_MKV.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "諸神字幕組"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【諸神字幕組】[花牌情緣2/歌牌情緣2][04][720P][簡繁日文字幕][MKV]",
+      "magnet": "magnet:?xt=urn:btih:G5KSZCPZB4V4J4TWU2SJLQFI57E5MIUT&dn=%5BKamigami%5D+Chihayafuru+S2+-+04+%5B1280x720+x264+AAC+Sub%28GB%2CBIG5%2CJP%29%5D.mkv&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 07 Feb 2013 19:18:53 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/289635_2_2_04_720P_MKV.html",
+      "score": 240,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "諸神字幕組"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【諸神字幕組】[花牌情緣2/歌牌情緣2][04][720P][繁日文字幕][MP4]",
+      "magnet": "magnet:?xt=urn:btih:267CWYYMBWUPGVT2PIJSBPMDZBHQZUE4&dn=%5BKamigami%5D+Chihayafuru+S2+-+04+%5B1280x720+x264+AAC+Sub%28CH%2CJP%29%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 07 Feb 2013 11:51:26 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/289589_2_2_04_720P_MP4.html",
+      "score": 240,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "諸神字幕組"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[曙光社][Chihayafuru_ちはやふる_花牌情缘][04][720P][简体外挂附和歌讨论][MKV][含115网盘地址]",
+      "magnet": "magnet:?xt=urn:btih:LYIBO65PFKGPOFQVJZTXXETUCWGGWRZO&dn=%5BSGS%5D%5BChihayafuru%5D%5B720P%5D%5BMKV%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 01 Nov 2011 01:08:20 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/229908_Chihayafuru_04_720P_MKV_115.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "曙光社"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[曙光社][Chihayafuru2_ちはやふる2_花牌情缘2][04][SC][720P][MP4]",
+      "magnet": "magnet:?xt=urn:btih:I3ENG3ZJ6SS4324TEGFGZ64CVZP3PPPY&dn=%5BSGS%5D%5BChihayafuru2%5D%5B04%5D%5BSC%5D%5B1280X720%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 03 Feb 2013 23:20:50 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/289220_Chihayafuru2_2_2_04_SC_720P_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "曙光社"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆歌牌情緣/花牌情緣(ちはやふる)_Chihayafuru◇第04話 BIG5 720P MP4[招新]",
+      "magnet": "magnet:?xt=urn:btih:PBKFJVHQUV76NGJZWW3JFXYVZ72UDTTB&dn=%5BLiuyun%5D%5BChihayafuru%5D%5B04%5D%5BBIG5%5D%5BX264_AAC%5D%5B720P%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.newdmhy.new%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A6060%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 26 Oct 2011 12:18:09 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/229053_Chihayafuru_04_BIG5_720P_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "流雲字幕組"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆歌牌情緣2 (ちはやふる2)_Chihayafuru2◇第04話 BIG5 720P MP4",
+      "magnet": "magnet:?xt=urn:btih:M5JQSVJBYCCGV6WFJYXWKOX22NA47YS4&dn=%5BLiuyun%5D%5BChihayafuru2%5D%5B04%5D%5BBIG5%5D%5BX264_AAC%5D%5B720P%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 02 Feb 2013 07:33:24 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/288842_2_2_Chihayafuru2_04_BIG5_720P_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "流雲字幕組"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆歌牌情緣/花牌情緣(ちはやふる)_Chihayafuru◇第04話 繁體RMVB[招新]",
+      "magnet": "magnet:?xt=urn:btih:EMVYYW3D7SHWOXTLK6MZVRNB4RPS5VAE&dn=%5BLiuyun%5D%5BChihayafuru%5D%5B04%5D%5BBIG5%5D%5BRV10%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.newdmhy.new%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.levelup.cn%3A6060%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 26 Oct 2011 09:11:41 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/229036_Chihayafuru_04_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "流雲字幕組"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[曙光社][Chihayafuru_ちはやふる_花牌情缘][04][SC][480p][MP4]",
+      "magnet": "magnet:?xt=urn:btih:XOLKTT5Q5DMQ5XNXZX7PGXGU7HGNWBVN&dn=%5BSGS%5D%5BChihayafuru%5D%5B04%5D%5Bsc%5D%5B848x480%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 29 Oct 2011 00:26:00 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/229391_Chihayafuru_04_SC_480p_MP4.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "曙光社"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆歌牌情緣2 (ちはやふる2)_Chihayafuru2◇第04話 BIG5 480P MP4",
+      "magnet": "magnet:?xt=urn:btih:PGO7JCV6TXP3IKALPARZRNLU2UDQZJ32&dn=%5BLiuyun%5D%5BChihayafuru2%5D%5B04%5D%5BBIG5%5D%5BX264_AAC%5D%5B480P%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 02 Feb 2013 07:36:40 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/288843_2_2_Chihayafuru2_04_BIG5_480P_MP4.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "流雲字幕組"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] ちはやふる 第04話 「第四首 しつこころなくはなのちるらむ」 (NTV 1280x720 x264).mp4",
+      "magnet": "magnet:?xt=urn:btih:e9fe08bb3879fee468d45d6b5f7af9e353c75278&dn=%5BRaws-4U%5D%20%E3%81%A1%E3%81%AF%E3%82%84%E3%81%B5%E3%82%8B%20%E7%AC%AC04%E8%A9%B1%20%E3%80%8C%E7%AC%AC%E5%9B%9B%E9%A6%96%20%E3%81%97%E3%81%A4%E3%81%93%E3%81%93%E3%82%8D%E3%81%AA%E3%81%8F%E3%81%AF%E3%81%AA%E3%81%AE%E3%81%A1%E3%82%8B%E3%82%89%E3%82%80%E3%80%8D%20%28NTV%201280x720%20x264%29.mp4",
+      "infohash": "e9fe08bb3879fee468d45d6b5f7af9e353c75278",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 25 Oct 2011 22:31:00 -0000",
+      "page_url": "https://nyaa.si/download/255446.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 4
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

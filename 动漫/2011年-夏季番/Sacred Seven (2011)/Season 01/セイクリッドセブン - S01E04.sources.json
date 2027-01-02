@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "work_id": "1d929c7c5818",
+  "title": "神圣之门 Sacred Seven",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-夏季番/Sacred Seven (2011)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[CCS-Raws] セイクリッドセブン - 第04話 【 #04 学園祭のオニ 】 MX 1280x720 x264.mp4",
+      "magnet": "magnet:?xt=urn:btih:b14dd00bcee22fa805769e07b3e4c6f299dfab39&dn=%5BCCS-Raws%5D%20%E3%82%BB%E3%82%A4%E3%82%AF%E3%83%AA%E3%83%83%E3%83%89%E3%82%BB%E3%83%96%E3%83%B3%20-%20%E7%AC%AC04%E8%A9%B1%20%E3%80%90%20%2304%20%E5%AD%A6%E5%9C%92%E7%A5%AD%E3%81%AE%E3%82%AA%E3%83%8B%20%E3%80%91%20MX%201280x720%20x264.mp4",
+      "infohash": "b14dd00bcee22fa805769e07b3e4c6f299dfab39",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 Jul 2011 17:47:00 -0000",
+      "page_url": "https://nyaa.si/download/232362.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "CCS-Raws"
+      },
+      "episode": 4
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

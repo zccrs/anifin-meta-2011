@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "work_id": "18cd690b2a09",
+  "title": "便当",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/便・当 (2011)",
+  "season": 1,
+  "episode": 8,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] ベン･トー 第08話 「#08 たっぷりニラハンバーグ弁当 765kcal」 (MX 1280x720 x264).mp4",
+      "magnet": "magnet:?xt=urn:btih:48d5c332da22128c6bd2688dc1f42bc371094fe1&dn=%5BRaws-4U%5D%20%E3%83%99%E3%83%B3%EF%BD%A5%E3%83%88%E3%83%BC%20%E7%AC%AC08%E8%A9%B1%20%E3%80%8C%2308%20%E3%81%9F%E3%81%A3%E3%81%B7%E3%82%8A%E3%83%8B%E3%83%A9%E3%83%8F%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B0%E5%BC%81%E5%BD%93%20765kcal%E3%80%8D%20%28MX%201280x720%20x264%29.mp4",
+      "infohash": "48d5c332da22128c6bd2688dc1f42bc371094fe1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 30 Nov 2011 08:31:00 -0000",
+      "page_url": "https://nyaa.si/download/263936.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 8
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

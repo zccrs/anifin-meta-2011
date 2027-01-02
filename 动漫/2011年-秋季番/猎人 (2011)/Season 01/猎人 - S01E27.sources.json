@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "work_id": "226f0a2cd2a8",
+  "title": "猎人",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/猎人 (2011)",
+  "season": 1,
+  "episode": 27,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆全職獵人_Hunter×Hunter◇第27話 BIG5 720P MP4 [2011.10番](内附RMVB网盘下载)",
+      "magnet": "magnet:?xt=urn:btih:CHPVHQ7GS5G5UFDIL3ZK3GOUN63XW3LE&dn=%5BLiuyun%5D%5BHunter_Hunter%5D%5B27%5D%5BBIG5%5D%5BX264_AAC%5D%5B720p%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 17 Apr 2012 18:43:10 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/251245_Hunter_Hunter_27_BIG5_720P_MP4_2011_10_RMVB.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "流雲字幕組"
+      },
+      "episode": 27
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻櫻字幕組】【十月新番】【全职猎人 HUNTER×HUNTER 2011】【27】【GB_MKV】【1280x720】",
+      "magnet": "magnet:?xt=urn:btih:KTISQS64U2YMH2MAORTH23EN7IWYI4GF&dn=%5BHYSUB%5DHUNTER_HUNTER+2011%5B27%5D%5BGB_MKV%5D%5B1280X720%5D.mkv&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 16 Apr 2012 04:09:55 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/251082_HUNTER_HUNTER_2011_27_GB_MKV_1280x720.html",
+      "score": 0,
+      "quality": {
+        "group": "幻櫻字幕組"
+      },
+      "episode": 27
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻櫻字幕組】【十月新番】【全职猎人 HUNTER×HUNTER 2011】【27】【GB_RV10】【848x480】",
+      "magnet": "magnet:?xt=urn:btih:W2MG4ZLYJPCKPYMXAXQBMNEG67AWEH3Y&dn=%5BHYSUB%5DHUNTER_HUNTER+2011%5B27%5D%5BGB_RV10%5D%5B848X480%5D.rmvb&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 16 Apr 2012 04:34:55 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/251085_HUNTER_HUNTER_2011_27_GB_RV10_848x480.html",
+      "score": 0,
+      "quality": {
+        "group": "幻櫻字幕組"
+      },
+      "episode": 27
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "work_id": "809d8caa9b4e",
+  "title": "最终流放-银翼的飞梦-",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/最终流放-银翼的飞梦- (2011)",
+  "season": 1,
+  "episode": 20,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] ラストエグザイル-銀翼のファム- 第20話 「Triple rook」 (TBS 1280x720 x264).mp4",
+      "magnet": "magnet:?xt=urn:btih:ab81a3a1a1950fd7d017ba22d00583b82bdd7457&dn=%5BRaws-4U%5D%20%E3%83%A9%E3%82%B9%E3%83%88%E3%82%A8%E3%82%B0%E3%82%B6%E3%82%A4%E3%83%AB-%E9%8A%80%E7%BF%BC%E3%81%AE%E3%83%95%E3%82%A1%E3%83%A0-%20%E7%AC%AC20%E8%A9%B1%20%E3%80%8CTriple%20rook%E3%80%8D%20%28TBS%201280x720%20x264%29.mp4",
+      "infohash": "ab81a3a1a1950fd7d017ba22d00583b82bdd7457",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 27 Mar 2012 09:08:00 -0000",
+      "page_url": "https://nyaa.si/download/299645.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 20
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

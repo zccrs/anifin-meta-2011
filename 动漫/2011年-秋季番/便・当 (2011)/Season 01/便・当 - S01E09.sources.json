@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "work_id": "18cd690b2a09",
+  "title": "便当",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/便・当 (2011)",
+  "season": 1,
+  "episode": 9,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] ベン･トー 第09話 「#09 西洋和風幕の内詰め合わせ重 2910kcalとほっこりおかゆ弁当 340kcal」 (MX 1280x720 x264).mp4",
+      "magnet": "magnet:?xt=urn:btih:7d0c4843846acf539e97bed2b982c8c61661889f&dn=%5BRaws-4U%5D%20%E3%83%99%E3%83%B3%EF%BD%A5%E3%83%88%E3%83%BC%20%E7%AC%AC09%E8%A9%B1%20%E3%80%8C%2309%20%E8%A5%BF%E6%B4%8B%E5%92%8C%E9%A2%A8%E5%B9%95%E3%81%AE%E5%86%85%E8%A9%B0%E3%82%81%E5%90%88%E3%82%8F%E3%81%9B%E9%87%8D%202910kcal%E3%81%A8%E3%81%BB%E3%81%A3%E3%81%93%E3%82%8A%E3%81%8A%E3%81%8B%E3%82%86%E5%BC%81%E5%BD%93%20340kcal%E3%80%8D%20%28MX%201280x720",
+      "infohash": "7d0c4843846acf539e97bed2b982c8c61661889f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 07 Dec 2011 08:01:00 -0000",
+      "page_url": "https://nyaa.si/download/265968.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 9
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

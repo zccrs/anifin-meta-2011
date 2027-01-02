@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "work_id": "18cd690b2a09",
+  "title": "便当",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/便・当 (2011)",
+  "season": 1,
+  "episode": 6,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] ベン･トー 第06話 「#06 特製ザンギ弁当 795kcal」 (MX 1280x720 x264).mp4",
+      "magnet": "magnet:?xt=urn:btih:62ba60f57dd31471af26400dde8260526e29c6a8&dn=%5BRaws-4U%5D%20%E3%83%99%E3%83%B3%EF%BD%A5%E3%83%88%E3%83%BC%20%E7%AC%AC06%E8%A9%B1%20%E3%80%8C%2306%20%E7%89%B9%E8%A3%BD%E3%82%B6%E3%83%B3%E3%82%AE%E5%BC%81%E5%BD%93%20795kcal%E3%80%8D%20%28MX%201280x720%20x264%29.mp4",
+      "infohash": "62ba60f57dd31471af26400dde8260526e29c6a8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 16 Nov 2011 05:47:00 -0000",
+      "page_url": "https://nyaa.si/download/260595.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 6
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

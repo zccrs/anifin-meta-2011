@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "work_id": "44fcd37278cc",
+  "title": "魔乳秘剑帖",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-夏季番/魔乳秘剑帖 (2011)",
+  "season": 1,
+  "episode": 7,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【DHR動研字幕組】七月推薦動畫【魔乳秘劍帖_Manyuu Hiken chou】[07][BIG5_MKV]【WEB_DC無修正】[640x360]",
+      "magnet": "magnet:?xt=urn:btih:JFWECCICUNHGT74GZLG4XDXUCBSF3XKQ&dn=%5BDHR%5D%5BManyuu+Hiken+chou%5D%5B07%5D%5BBIG5%5D%5B640x360%5D%5BWEB_DC%5D%5Bmkv%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 09 Sep 2011 16:49:21 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/222943_DHR_Manyuu_Hiken_chou_07_BIG5_MKV_WEB_DC_640x360.html",
+      "score": 0,
+      "quality": {
+        "group": "DHR動研字幕組"
+      },
+      "episode": 7
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

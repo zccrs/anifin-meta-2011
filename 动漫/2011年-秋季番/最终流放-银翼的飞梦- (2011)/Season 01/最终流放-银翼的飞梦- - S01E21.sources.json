@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "work_id": "809d8caa9b4e",
+  "title": "最终流放-银翼的飞梦-",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/最终流放-银翼的飞梦- (2011)",
+  "season": 1,
+  "episode": 21,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] ラストエグザイル-銀翼のファム- 第21話(終) 「Grand master」 (TBS 1280x720 x264).mp4",
+      "magnet": "magnet:?xt=urn:btih:fd7c3371bd9990d5d2ba7527fde80bd4c7710123&dn=%5BRaws-4U%5D%20%E3%83%A9%E3%82%B9%E3%83%88%E3%82%A8%E3%82%B0%E3%82%B6%E3%82%A4%E3%83%AB-%E9%8A%80%E7%BF%BC%E3%81%AE%E3%83%95%E3%82%A1%E3%83%A0-%20%E7%AC%AC21%E8%A9%B1%28%E7%B5%82%29%20%E3%80%8CGrand%20master%E3%80%8D%20%28TBS%201280x720%20x264%29.mp4",
+      "infohash": "fd7c3371bd9990d5d2ba7527fde80bd4c7710123",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 27 Mar 2012 09:08:00 -0000",
+      "page_url": "https://nyaa.si/download/299646.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 21
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

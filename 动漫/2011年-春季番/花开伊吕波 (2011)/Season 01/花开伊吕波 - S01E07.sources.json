@@ -40,13 +40,373 @@
         "long_title": "喜翠战线无异常",
         "duration_ms": 1422420
       }
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[傲嬌字幕組][TNDR][花咲くいろは/花開物語][07][BIG5][1080p]",
+      "magnet": "magnet:?xt=urn:btih:TZREEKY7CEWYIXRPRUXAIXKEYWRNZ7BJ&dn=%5BTNDR%5D%5BHanasaku+Iroha%5D%5B07%5D%5BBIG5%5D%5B1080P%5D%5B9018f921%5D.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 23 May 2011 16:50:54 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/209095_TNDR_07_BIG5_1080p.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "傲嬌字幕組"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[婦聯姐妹花組合][四月新番][花開伊呂波 / 花咲くいろは][第07話][720p][簡繁日外掛]",
+      "magnet": "magnet:?xt=urn:btih:53PSK6JXVXMPKAR2PR7KFLFCF5BTWM6W&dn=%5BFLsnow%5D%5BHanasaku_Iroha%5D%5BTVRIP%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fv6.nyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.lbs123456.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 23 May 2011 00:50:28 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/209034_07_720p.html",
+      "score": 240,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "婦聯姐妹花組合"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[婦聯姐妹花組合][四月新番][花開伊呂波 / 花咲くいろは][第07話][720p][簡繁日外掛]",
+      "magnet": "magnet:?xt=urn:btih:59ddef3e969dd775e3cf92307d08623a5dc806cf&dn=%5B%E5%A9%A6%E8%81%AF%E5%A7%90%E5%A6%B9%E8%8A%B1%E7%B5%84%E5%90%88%5D%5B%E5%9B%9B%E6%9C%88%E6%96%B0%E7%95%AA%5D%5B%E8%8A%B1%E9%96%8B%E4%BC%8A%E5%91%82%E6%B3%A2%20/%20%E8%8A%B1%E5%92%B2%E3%81%8F%E3%81%84%E3%82%8D%E3%81%AF%5D%5B%E7%AC%AC07%E8%A9%B1%5D%5B720p%5D%5B%E7%B0%A1%E7%B9%81%E6%97%A5%E5%A4%96%E6%8E%9B%5D",
+      "infohash": "59ddef3e969dd775e3cf92307d08623a5dc806cf",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 22 May 2011 10:29:00 -0000",
+      "page_url": "https://nyaa.si/download/215762.torrent",
+      "score": 240,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "婦聯姐妹花組合"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[#CHAT RUMBLE#][花咲くいろは 花開物語][07][繁體][x264_aac][HDTV_720P][Ok, Let's move!]",
+      "magnet": "magnet:?xt=urn:btih:3LEKIGWHA3GXXT4YW3R5KVOBVEKZLBZH&dn=%5B%23CHAT+RUMBLE%23%5D%5BHanasakuiroha%5D%5B07%5D%5BBIG5%5D%5Bx264_aac%5D%5BHDTV_720P%5D%5B686F1C3B%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 21 May 2011 00:08:06 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/208737_CHAT_RUMBLE_07_x264_aac_HDTV_720P_Ok_Let_s_move%21.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "#CHAT RUMBLE#"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆花開物語/花開伊呂波(花咲くいろは)_Hanasaku Iroha◇第07話 繁簡內掛MKV[720P]",
+      "magnet": "magnet:?xt=urn:btih:XFAXOPKNUOU6HYQUORXDNYCHKN2RTT6X&dn=%5Bliuyun%5D%5BHanasaku+Iroha%5D%5B07%5D%5BCHT_CHS%5D%5BX264_AAC%5D%5B85517067%5D.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 10 Jun 2011 07:37:59 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/211153_Hanasaku_Iroha_07_MKV_720P.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "流雲字幕組"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【极影字幕社】★4月新番 Hana-Saku Iroha_花开伊吕波 / 花开物语 第07话 GB_BIG5 MKV_720p 附EDPV+广播剧",
+      "magnet": "magnet:?xt=urn:btih:RUD23HBHTQVS7O37ACR7B3FH5YX5KQDU&dn=%5BKTXP%5D%5BHana-Saku_Iroha%5D%5B07%5D%5BGB_BIG5%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce%3B&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce%3B&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.prq.to%3A80%2Fannounce&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php%3B&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce%3B&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Fbttrack.9you.com%3A8080%2Fannounce&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fbt.edwardk.info%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 16 May 2011 16:18:51 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/208253_4_Hana-Saku_Iroha_07_GB_BIG5_MKV_720p_EDPV.html",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "极影字幕社"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【恶魔岛字幕组】★4月新番【Hanasaku Iroha_花开伊吕波】【第07话】[GB_BIG5][720P][MKV]",
+      "magnet": "magnet:?xt=urn:btih:GBOGGQD3RLWYTASSQJH7XOEOYCESYUBY&dn=%5BEMD%5D%5BHanasaku+Iroha%5D%5B07%5D%5BGB_BIG5%5D%5BX264_AAC%5D%5B720P%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt.emland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 17 May 2011 21:44:52 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/208451_4_Hanasaku_Iroha_07_GB_BIG5_720P_MKV.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "恶魔岛字幕组"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[#CHAT RUMBLE#][花咲くいろは 花開物語][07][繁體][x264_aac][PSP_480P]",
+      "magnet": "magnet:?xt=urn:btih:72GPXM5GKQ4BNNJ6WFYEL2UPN4BJILXI&dn=%5B%23CHAT+RUMBLE%23%5D%5BHanasakuiroha%5D%5B07%5D%5BBIG5%5D%5Bx264_aac%5D%5BPSP_480P%5D%5BAD0C48D6%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 20 May 2011 07:23:17 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/208666_CHAT_RUMBLE_07_x264_aac_PSP_480P.html",
+      "score": 100,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "#CHAT RUMBLE#"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【极速字幕工作室】★4月新番★【花开伊吕波Hanasaku_Iroha】【07】[简_繁MKV][1280x720]",
+      "magnet": "magnet:?xt=urn:btih:MTT3YZFBZKQJZAKHPFP5XTSOAVPXIOOJ&dn=%5BSpeed%5D%5BHanasaku_Iroha%5D%5B07%5D%5BGB_BIG5%5D%5B1280x720%5D.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannouncence&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fpost.greedland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2F%5B2a01%3A298%3A3%3A1%3A%3A2%5D%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 16 May 2011 05:05:29 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/208202_4_Hanasaku_Iroha_07_MKV_1280x720.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "极速字幕工作室"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【流雲字幕組】 ◆花開物語/花開伊呂波(花咲くいろは)_Hanasaku Iroha◇第07話 繁體RMVB[招翻譯]",
+      "magnet": "magnet:?xt=urn:btih:MWW5NWUUVZCHPU72P2UPH2YGIVOISXXV&dn=%5Bliuyun%5D%5BHanasaku+Iroha%5D%5B07%5D%5BBIG5%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 16 May 2011 02:58:20 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/208189_Hanasaku_Iroha_07_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "流雲字幕組"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[轻之国度][花开物语/花咲くいろは][第07话][GB][848x480][RV10_AAC]",
+      "magnet": "magnet:?xt=urn:btih:6EA6AHHPFFCLJRBKGI7QIHNX63W6S7YG&dn=%5BLKSUB%5D%5Bhanasaku_iroha%5D%5B07%5D%5BGB%5D%5BRV10_AAC%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 16 May 2011 09:54:09 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/208216_07_GB_848x480_RV10_AAC.html",
+      "score": 50,
+      "quality": {
+        "group": "轻之国度"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【极影字幕社】★4月新番 Hana-Saku Iroha_花开伊吕波 / 花开物语 第07话 GB RMVB 848x480",
+      "magnet": "magnet:?xt=urn:btih:4IZXTYGCBEGDUZFBYJDZB5NJT6HX4XKI&dn=%5BKTXP%5D%5BHana-Saku_Iroha%5D%5B07%5D%5BGB_CN%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce%3B&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce%3B&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.prq.to%3A80%2Fannounce&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php%3B&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce%3B&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Fbttrack.9you.com%3A8080%2Fannounce&tr=http%3A%2F%2F9.rarbg.com%3A2710%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftpb.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fbt.edwardk.info%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 16 May 2011 01:58:04 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/208187_4_Hana-Saku_Iroha_07_GB_RMVB_848x480.html",
+      "score": 50,
+      "quality": {
+        "group": "极影字幕社"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[4月新番][花开伊吕波][Hanasaku Iroha][07][x264][MKV][无字幕]",
+      "magnet": "magnet:?xt=urn:btih:QF6ERXEYCLMQK7NRHRSWKIOA5I72NZLH&dn=%5BRAW%5D%5BHanasaku+Iroha%5D%5B07%5D%5BD-TVS%5D%5B1440x1080%5D%5Bx264_AAC%5D.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 20 May 2011 23:40:56 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/208734_4_Hanasaku_Iroha_07_x264_MKV.html",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "4月新番"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[51HiME] 花开色叶/花开伊吕波 花咲くいろは Hanasaku Iroha [07][GB][RV10]",
+      "magnet": "magnet:?xt=urn:btih:NCS7ARXCV2SVYPA46PGQGOH6RBRIBII7&dn=%5B51HiME%5D%5BHanasaku_Iroha%5D%5B07%5D%5BGB%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fbt.sumisora.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%2Fannounce.php&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A81%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.frozen-layer.net%3A6969%2Fannounce&tr=http%3A%2F%2Fmkfs.ru%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 16 May 2011 03:30:28 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/208193_51HiME_Hanasaku_Iroha_07_GB_RV10.html",
+      "score": 0,
+      "quality": {
+        "group": "51HiME"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[51HiME] 花开色叶/花开伊吕波 花咲くいろは Hanasaku Iroha [07][GB][x264_AAC][848X480]",
+      "magnet": "magnet:?xt=urn:btih:6LDJTVFB3T7N5NDQCUSABRUX2PP4FW3I&dn=%5B51HiME%5D%5BHanasaku_Iroha%5D%5B07%5D%5BGB%5D%5Bx264_AAC%5D%5B480p%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fbt.sumisora.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%2Fannounce.php&tr=http%3A%2F%2Fanisource.spb.ru%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A81%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.frozen-layer.net%3A6969%2Fannounce&tr=http%3A%2F%2Fmkfs.ru%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 16 May 2011 21:38:15 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/208302_51HiME_Hanasaku_Iroha_07_GB_x264_AAC_848X480.html",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "51HiME"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[風音AKP][花咲くいろは 花開物語][07][1280x720][BIG5][ASS]",
+      "magnet": "magnet:?xt=urn:btih:3GH7PFV2LBZBTMEQK3V5TS3E7ZF4BT65&dn=%282011Q2%29+______+-+_07_+_+___+________+_+MX+1280x720+x264.ass&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftk2.greedland.net%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftracker.92wy.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fshare.dmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.yourour.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.btzero.net%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.btzero.net%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.btzero.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.tjgame.enorth.com.cn%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.tjgame.enorth.com.cn%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.tjgame.enorth.com.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.manmi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.ahomic.com%3A8080%2Fannounce&tr=http%3A%2F%2Fedu.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.ahcomic.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.xdmhy.net%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 19 May 2011 23:22:00 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/208649_AKP_07_1280x720_BIG5_ASS.html",
+      "score": 0,
+      "quality": {
+        "group": "風音AKP"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【恶魔岛字幕组】★4月新番【Hanasaku Iroha_花开伊吕波】【第07话】[HDTV][GB][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:QBHCTFWRUQ5LEQBYAVFZ62XVTCEFRWIM&dn=%5BEMD%5D%5BHanasaku+Iroha%5D%5B07%5D%5BGB%5D%5BRV10_AAC%5D%5BHDTV%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt.emland.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 16 May 2011 12:35:01 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/208236_4_Hanasaku_Iroha_07_HDTV_GB_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "恶魔岛字幕组"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【悠哈璃羽字幕社】[Hanasaku_Iroha\\花开伊吕波][07][GB][x264][1280x720][mkv]",
+      "magnet": "magnet:?xt=urn:btih:ELMCD742MU7FJAPHE35QHPV6VLU64THS&dn=%5BUHA-WING%5D%5BHanasaku_Iroha%5D%5B07%5D%5B1280x720%5D%5BAVC_AAC%5D%5Bmkv%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.moeing.org%3A7070%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Fshare.xdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.kaicn.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 18 May 2011 20:27:03 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/208515_Hanasaku_Iroha_07_GB_x264_1280x720_mkv.html",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "悠哈璃羽字幕社"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【悠哈璃羽字幕社】[Hanasaku_Iroha\\花开伊吕波][07][GB][x264][848x480][MP4]",
+      "magnet": "magnet:?xt=urn:btih:AZJTIE4RNKXTWUJRQYM7XQTNIFXLHNGP&dn=%5BUHA-WING%5D%5BHanasaku_Iroha%5D%5B07%5D%5B848x480%5D%5BAVC_AAC%5D+.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.moeing.org%3A7070%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Fshare.xdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.kaicn.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 18 May 2011 20:13:01 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/208512_Hanasaku_Iroha_07_GB_x264_848x480_MP4.html",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "悠哈璃羽字幕社"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【星尘字幕组】【花开伊吕波|花开物语_Hanasaku Iroha】【07】【喜翠庄战线无异常】【GB】【RMVB_AAC】",
+      "magnet": "magnet:?xt=urn:btih:SMJRDACZZCUEOSF4EBLP2IBFXYZYBEV5&dn=%5BSD%5D%5BHanasaku+Iroha%5D%5B07%5D%5BGB%5D%5B848X480%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker.bittorrent.am%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.kg%3A2710%2Fannounce&tr=http%3A%2F%2Fbittrk.appspot.com%2Fannounce&tr=http%3A%2F%2Fred.tracker.prq.to%3A80%2Fannounce&tr=http%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=http%3A%2F%2Fsombarato.org%3A6969%2Fannounce&tr=http%3A%2F%2Fopentracker.fr333dom.com%3A6666%2Fannounce&tr=http%3A%2F%2Ftracker.ex.ua%3A80%2Fannounce&tr=http%3A%2F%2Fpirates-united-tracker.doesntexist.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=https%3A%2F%2Fbittrk.appspot.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 17 May 2011 02:07:52 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/208339_Hanasaku_Iroha_07_GB_RMVB_AAC.html",
+      "score": 0,
+      "quality": {
+        "group": "星尘字幕组"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] 花咲くいろは 第07話 「第七話 喜翆戦線異状なし」 (MX 1280x720 x264).mp4",
+      "magnet": "magnet:?xt=urn:btih:703b0e051fdcca439decf7c480b7669b60fe6e65&dn=%5BRaws-4U%5D%20%E8%8A%B1%E5%92%B2%E3%81%8F%E3%81%84%E3%82%8D%E3%81%AF%20%E7%AC%AC07%E8%A9%B1%20%E3%80%8C%E7%AC%AC%E4%B8%83%E8%A9%B1%20%E5%96%9C%E7%BF%86%E6%88%A6%E7%B7%9A%E7%95%B0%E7%8A%B6%E3%81%AA%E3%81%97%E3%80%8D%20%28MX%201280x720%20x264%29.mp4",
+      "infohash": "703b0e051fdcca439decf7c480b7669b60fe6e65",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 17 May 2011 03:07:00 -0000",
+      "page_url": "https://nyaa.si/download/214507.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 7
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili"
+      "bilibili",
+      "dmhy",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

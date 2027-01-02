@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "work_id": "3a77b78bacc1",
+  "title": "回转企鹅罐",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-夏季番/回转企鹅罐 (2011)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[CCS-Raws] 輪るピングドラム 第03話 (TBS MPEG2-TS 1440x1080)",
+      "magnet": "magnet:?xt=urn:btih:d50df2b6b85e1b6784369b7b16c9b0dc07d3c198&dn=%5BCCS-Raws%5D%20%E8%BC%AA%E3%82%8B%E3%83%94%E3%83%B3%E3%82%B0%E3%83%89%E3%83%A9%E3%83%A0%20%E7%AC%AC03%E8%A9%B1%20%28TBS%20MPEG2-TS%201440x1080%29",
+      "infohash": "d50df2b6b85e1b6784369b7b16c9b0dc07d3c198",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 25 Jul 2011 22:25:00 -0000",
+      "page_url": "https://nyaa.si/download/231263.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "CCS-Raws"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[曙光社][Mawaru_PenguinDrum 转吧企鹅桶/回转企鹅罐][03][720P][简体外挂][MKV]",
+      "magnet": "magnet:?xt=urn:btih:MPVAGTEHSAOIWMBYRH6546RM5WW2RFG4&dn=%5BSGS%5D%5BMawaru_Penguindrum%5D%5B720p%5D%5BMKV%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 25 Jul 2011 17:53:14 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216673_Mawaru_PenguinDrum_03_720P_MKV.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "曙光社"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【极影字幕社】7月新番 回转企鹅罐 第03话 mawaru penguindrum GB MP4_720P",
+      "magnet": "magnet:?xt=urn:btih:T5G62AEBHAJY24ASTRA4KIPLNLRNI622&dn=%5BKTXP%5D%5BMawaru_Penguindrum%5D%5B03%5D%5BGB%5D%5BAVC_AAC%5D%5B720P%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 24 Jul 2011 16:15:24 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216531_7_03_mawaru_penguindrum_GB_MP4_720P.html",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "极影字幕社"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【极影字幕社】7月新番 回转企鹅罐 第03话 mawaru penguindrum GB RMVB",
+      "magnet": "magnet:?xt=urn:btih:SKFIR36SA2XSBN5MOGKRUZ3U6G3EUQT4&dn=%5BKTXP%5D%5BMawaru_Penguindrum%5D%5B03%5D%5B848x480%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 22 Jul 2011 13:00:03 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216191_7_03_mawaru_penguindrum_GB_RMVB.html",
+      "score": 50,
+      "quality": {
+        "group": "极影字幕社"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[回转企鹅罐][Mawaru_Penguindrum][03][TSDM字幕组][480P][BIG5][PC&PSP兼容MP4](招募后期)",
+      "magnet": "magnet:?xt=urn:btih:TKJYH5BRJK6KDF2L3XO7V6TH47X7KX4C&dn=%5BTSDM___%5D%5B_____Mawaru-Penguindrum%5D%5B03%5D%5B480P%5D%5BBIG5%5D%5BPC%26PSP__MP4%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 24 Jul 2011 09:22:20 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216478_Mawaru_Penguindrum_03_TSDM_480P_BIG5_PC_PSP_MP4.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "回转企鹅罐"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[曙光社][Mawaru_PenguinDrum 转吧企鹅桶/回转企鹅罐][03][SC][480p][MP4]",
+      "magnet": "magnet:?xt=urn:btih:TXZM3FXQWRJAZV3S6LKOJHVATZMTCMMT&dn=%5BSGS%5D%5BMawaru_Penguindrum%5D%5B03%5D%5Bsc%5D%5B480p%5D%5BMP4%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 22 Jul 2011 22:46:55 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216261_Mawaru_PenguinDrum_03_SC_480p_MP4.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "曙光社"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[回转企鹅罐][Mawaru_Penguindrum][03][TSDM字幕组][1024x576][BIG5][RV10](招募后期)",
+      "magnet": "magnet:?xt=urn:btih:H2TB6LTQLAXR3C5S6EYXWAGZK6DSLLIT&dn=%5BTSDM___%5D%5B_____Mawaru_Penguindrum%5D%5B03%5D%5B1024x720%5D%5Bbig5%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 24 Jul 2011 09:20:20 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216476_Mawaru_Penguindrum_03_TSDM_1024x576_BIG5_RV10.html",
+      "score": 0,
+      "quality": {
+        "group": "回转企鹅罐"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【天使字幕組】[AngelSub][輪るピングドラム　迴轉企鵝罐][03][1280x720][BIG5][x264][MKV]",
+      "magnet": "magnet:?xt=urn:btih:F3H3XBF2DR7DFOLF762EVG53QUA67E7S&dn=%5BAngelSub%5D%5BMawaru+Penguindrum%5D%5B03%5D%5B1280x720%5D%5BBIG5%5D%5BX264%5D.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 09 Aug 2011 19:31:38 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/218888_AngelSub_03_1280x720_BIG5_x264_MKV.html",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "天使字幕組"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【天使字幕組】[AngelSub][輪るピングドラム　迴轉企鵝罐][03][848x480][BIG5][RV10][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:AKIQO6Z66RLBT2GVJPSU63YNQYDFTVL4&dn=%5BAngelSub%5D%5BMawaru+Penguindrum%5D%5B03%5D%5B848x480%5D%5BBIG5%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fshare.newdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.moeing.org%3A7070%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fwww.dm123.cn%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.94kan.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftracker.kmplay.net%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.ahcomic.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.animeun.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.forumcn.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fitv.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbt4.5qzone.net%3A9090%2F&tr=http%3A%2F%2Fbt3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dm258.cn%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.dm258.cn%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 22 Jul 2011 08:26:15 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/216154_AngelSub_03_848x480_BIG5_RV10_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "天使字幕組"
+      },
+      "episode": 3
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

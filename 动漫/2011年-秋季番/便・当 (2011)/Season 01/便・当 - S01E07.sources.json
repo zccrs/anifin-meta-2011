@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "work_id": "18cd690b2a09",
+  "title": "便当",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/便・当 (2011)",
+  "season": 1,
+  "episode": 7,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] ベン･トー 第07話 「#07 オムっぱい弁当 752kcalとロコもっこり弁当 1100kcal」 (MX 1280x720 x264).mp4",
+      "magnet": "magnet:?xt=urn:btih:bcc1562a78f23cbba12ad651358f7a59e6e53180&dn=%5BRaws-4U%5D%20%E3%83%99%E3%83%B3%EF%BD%A5%E3%83%88%E3%83%BC%20%E7%AC%AC07%E8%A9%B1%20%E3%80%8C%2307%20%E3%82%AA%E3%83%A0%E3%81%A3%E3%81%B1%E3%81%84%E5%BC%81%E5%BD%93%20752kcal%E3%81%A8%E3%83%AD%E3%82%B3%E3%82%82%E3%81%A3%E3%81%93%E3%82%8A%E5%BC%81%E5%BD%93%201100kcal%E3%80%8D%20%28MX%201280x720%20x264%29.",
+      "infohash": "bcc1562a78f23cbba12ad651358f7a59e6e53180",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 22 Nov 2011 23:31:00 -0000",
+      "page_url": "https://nyaa.si/download/262175.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 7
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

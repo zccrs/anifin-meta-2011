@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "work_id": "236175bcbe3c",
+  "title": "罗小黑战记",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-冬季番/罗小黑战记 (2011)",
+  "season": 1,
+  "episode": 18,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[vs] The Legend of Luo Xiaohei (罗小黑战记) - 18",
+      "magnet": "magnet:?xt=urn:btih:7c483de9c6c63481cc24f3da9fdc5bcaf9e3426f&dn=%5Bvs%5D%20The%20Legend%20of%20Luo%20Xiaohei%20%28%E7%BD%97%E5%B0%8F%E9%BB%91%E6%88%98%E8%AE%B0%29%20-%2018",
+      "infohash": "7c483de9c6c63481cc24f3da9fdc5bcaf9e3426f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 09 Oct 2019 19:22:50 -0000",
+      "page_url": "https://nyaa.si/download/1182930.torrent",
+      "score": 0,
+      "quality": {
+        "group": "vs"
+      },
+      "episode": 18
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

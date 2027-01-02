@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "work_id": "502022bec155",
+  "title": "Suite 光之美少女♪",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-冬季番/Suite 光之美少女♪ (2011)",
+  "season": 1,
+  "episode": 46,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【白恋字幕組】[Suite光之美少女♪][46][GB][480P][MP4][附网盘]",
+      "magnet": "magnet:?xt=urn:btih:6VBPRRF6YI2UQH3GJXIY3SNUXNMUSNUA&dn=%5BWTLSUB%5D%5B_____+Suite+Precure%5D%5B46%5D%5BGB%5D%5B480P%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 17 Jan 2012 03:46:45 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/239138_Suite_46_GB_480P_MP4.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "白恋字幕組"
+      },
+      "episode": 46
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "work_id": "c88deb4c2bc0",
+  "title": "魔法小恶魔！",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/魔法小恶魔！ (2011)",
+  "season": 1,
+  "episode": 50,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "【ちび☆デビ \\ Chibi Devi \\ 魔法小恶魔】第50话 简英 480P MP4",
+      "magnet": "magnet:?xt=urn:btih:f4700df6fdbd9bc189dc19b72c9e6d7abd94bf29&dn=%E3%80%90%E3%81%A1%E3%81%B3%E2%98%86%E3%83%87%E3%83%93%20%5C%20Chibi%20Devi%20%5C%20%E9%AD%94%E6%B3%95%E5%B0%8F%E6%81%B6%E9%AD%94%E3%80%91%E7%AC%AC50%E8%AF%9D%20%E7%AE%80%E8%8B%B1%20480P%20MP4",
+      "infohash": "f4700df6fdbd9bc189dc19b72c9e6d7abd94bf29",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 22 Oct 2013 05:17:00 -0000",
+      "page_url": "https://nyaa.si/download/485484.torrent",
+      "score": 100,
+      "quality": {
+        "resolution": "480p",
+        "subtitles": "中文",
+        "group": "ちび☆デビ \\ Chibi Devi \\ 魔法小恶魔"
+      },
+      "episode": 50
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

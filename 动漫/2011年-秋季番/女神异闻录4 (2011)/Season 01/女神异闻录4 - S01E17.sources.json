@@ -40,13 +40,84 @@
         "long_title": "我想知道真相",
         "duration_ms": 1451000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - Persona 4 the Animation No One is Alone - S01E17 [720p OV WEB-DL] [Persona4 the ANIMATION]",
+      "magnet": "magnet:?xt=urn:btih:c6c0d982dfb3927e406c232eca08dbba72970e5f&dn=%5BDoomdos%5D%20-%20Persona%204%20the%20Animation%20No%20One%20is%20Alone%20-%20S01E17%20%5B720p%20OV%20WEB-DL%5D%20%5BP",
+      "infohash": "c6c0d982dfb3927e406c232eca08dbba72970e5f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 22 Nov 2026 15:57:38 -0000",
+      "page_url": "https://nyaa.si/download/2189380.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 17
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[澄空学园&华盟字幕社] 女神异闻录4 Persona4 the ANIMATION 第17话 MP4 720p",
+      "magnet": "magnet:?xt=urn:btih:6THHAMUO7M26TJ3ZJTCM3LQBIMUSS2Z3&dn=%5BCASO%26SumiSora%5D%5BPersona4_the_ANIMATION%5D%5B17%5D%5BGB%5D%5B720p%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 04 Feb 2012 08:13:52 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/241367_4_Persona4_the_ANIMATION_17_MP4_720p.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "澄空学园&华盟字幕社"
+      },
+      "episode": 17
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[澄空学园&华盟字幕社] 女神异闻录4 Persona4 the ANIMATION 第17话 MP4 480p",
+      "magnet": "magnet:?xt=urn:btih:KDC6TG3WIZF3E4NSUJJTFJC2IMQY3FPF&dn=%5BCASO%26SumiSora%5D%5BPersona4_the_ANIMATION%5D%5B17%5D%5BGB%5D%5B480p%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 04 Feb 2012 08:13:57 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/241368_4_Persona4_the_ANIMATION_17_MP4_480p.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "澄空学园&华盟字幕社"
+      },
+      "episode": 17
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] P4 Persona4 the ANIMATION 第17話 「#17 I Want to Know the Truth」 (TBS 1280x720 x264).mp4",
+      "magnet": "magnet:?xt=urn:btih:e3c2a775fea94bd7056ad51a5fe6cd64cce17250&dn=%5BRaws-4U%5D%20P4%20Persona4%20the%20ANIMATION%20%E7%AC%AC17%E8%A9%B1%20%E3%80%8C%2317%20I%20Want%20to%20Know%20the%20Truth%E3%80%8D%20%28TBS%20128",
+      "infohash": "e3c2a775fea94bd7056ad51a5fe6cd64cce17250",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 04 Feb 2012 02:51:00 -0000",
+      "page_url": "https://nyaa.si/download/283761.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 17
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili"
+      "bilibili",
+      "dmhy",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

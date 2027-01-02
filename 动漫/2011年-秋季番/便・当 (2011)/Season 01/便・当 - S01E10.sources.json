@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "work_id": "18cd690b2a09",
+  "title": "便当",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-秋季番/便・当 (2011)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] ベン･トー 第10話 「#10 それは昔祖母の家で食べた温かで優しい味わい。心にも体にも優しい和の料理。梅とちりめんじゃこご飯と季節の野菜たっぷりの煮物弁当 480kcal」 (MX 1280x720 x264).mp4",
+      "magnet": "magnet:?xt=urn:btih:8769e17eeac9378db83f9f2d55c38b5264e36418&dn=%5BRaws-4U%5D%20%E3%83%99%E3%83%B3%EF%BD%A5%E3%83%88%E3%83%BC%20%E7%AC%AC10%E8%A9%B1%20%E3%80%8C%2310%20%E3%81%9D%E3%82%8C%E3%81%AF%E6%98%94%E7%A5%96%E6%AF%8D%E3%81%AE%E5%AE%B6%E3%81%A7%E9%A3%9F%E3%81%B9%E3%81%9F%E6%B8%A9%E3%81%8B%E3%81%A7%E5%84%AA%E3%81%97%E3%81%84%E5%91%B3%E3%82%8F%E3%81%84%E3%80%82%E5%BF%83%E3%81%AB%E3%82%82%E4%BD%93%E3%81%AB%E3%82%82%E5%84%AA%E3%81%97%E3%81%84%E5%92%8C%E3%81%AE%E6%96%99%E7%90%86%E3%80%82%E6%A2%85%E3%81%A8%E3%81%A1%E3%82%8A%E3%82%81%E3%82%93%E3%81%98%E3%82%83%E3%81%93%E3%81%94%E9%A3%AF%E3%81%A8%E5%AD%A3%E7%AF%80%E3%81%AE%E9%87%8E%E8%8F%9C%E3%81%9F",
+      "infohash": "8769e17eeac9378db83f9f2d55c38b5264e36418",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 14 Dec 2011 07:49:00 -0000",
+      "page_url": "https://nyaa.si/download/268338.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 10
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

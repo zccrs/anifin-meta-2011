@@ -40,13 +40,49 @@
         "long_title": "",
         "duration_ms": 1431000
       }
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[曙光社][7月新番][快盗天使ツインエンジェル〜キュンキュン☆ときめきパラダイス!!〜 快盗天使Twin Angel][02][720P][简中外挂][MKV]",
+      "magnet": "magnet:?xt=urn:btih:TUAK2GIRJESPH73Z6NMFSG53V55PQRSK&dn=%5BSGS%5D%5BKaitou_Tenshi_Twin_Angel%5D%5B02%5D%5B1280x720%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 17 Jul 2011 23:44:14 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/215598_7_%21%21_Twin_Angel_02_720P_MKV.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "曙光社"
+      },
+      "episode": 2
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[曙光社][快盗天使ツインエンジェル〜キュンキュン☆ときめきパラダイス!!〜 快盗天使Twin Angel][02][GB][480P][MP4]",
+      "magnet": "magnet:?xt=urn:btih:OR2PXEONJETKGO4QYH67JLZOB2SOX72H&dn=%5BSGS%5D%5BKaitou_Tenshi_Twin_Angel%5D%5B02%5D%5BGB%5D%5B848x480%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 13 Jul 2011 01:58:20 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/214928_%21%21_Twin_Angel_02_GB_480P_MP4.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "曙光社"
+      },
+      "episode": 2
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili"
+      "bilibili",
+      "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

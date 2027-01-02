@@ -40,13 +40,47 @@
         "long_title": "直到世界的尽头Believe Heart",
         "duration_ms": 1450000
       }
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[流雲字幕組×下午茶字幕組] ◆歌之☆王子殿下♪ 真愛1000% 第04話 BIG5 RMVB 480P",
+      "magnet": "magnet:?xt=urn:btih:575SJRHZP5GQD5A24M2XDBN7D7MOGSO5&dn=%5BTTsub%26liuyun%5D%5BUtaPri%5D%5B04%5D%5BBIG5%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 29 Jul 2011 00:09:40 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/217063_1000_04_BIG5_RMVB_480P.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "流雲字幕組×下午茶字幕組"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[流雲字幕組×下午茶字幕組] ◆歌之☆王子殿下♪ 真愛1000% 第04話 BIG5 RMVB 630P",
+      "magnet": "magnet:?xt=urn:btih:AJXJGRWY4IS64YM3G42L6BHXHW3JFI5O&dn=%5BTTsub%26liuyun%5D%5BUtaPri%5D%5B04%5D%5BBIG5%5D%5BRV10%5D%5B630P%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 29 Jul 2011 01:20:13 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/217068_1000_04_BIG5_RMVB_680P.html",
+      "score": 0,
+      "quality": {
+        "group": "流雲字幕組×下午茶字幕組"
+      },
+      "episode": 4
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili"
+      "bilibili",
+      "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

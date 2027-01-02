@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "work_id": "de9e507f057f",
+  "title": "30岁的保健体育",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-春季番/30岁的保健体育 (2011)",
+  "season": 1,
+  "episode": 5,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【极影字幕社】30岁的保健体育/30歳の保健体育 30-sai no Hoken Taiiku 第05集 GB_480P RV10_AAC",
+      "magnet": "magnet:?xt=urn:btih:HZ6OISAUP5KNGYCWCR66GGBHS6PI5SA3&dn=%5BKTXP%5D%5B30-sai+no+Hoken+Taiiku%5D%5BGB%5D%5BRV10_AAC%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 06 May 2011 07:55:28 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/206926_30_30_30-sai_no_Hoken_Taiiku_05_GB_480P_RV10_AAC_01-04ED_DVD_Blu-ray.html",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "极影字幕社"
+      },
+      "episode": 5
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【自壓】[30歲的保健體育&sai no Hoken Taiiku ][05][繁][PSP][MP4][極影][附網盤]",
+      "magnet": "magnet:?xt=urn:btih:E4TFM62B4UVWA4WCCF5S22V5HRDVWGYM&dn=30______&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 11 May 2011 07:36:15 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/207599_30_sai_no_Hoken_Taiiku_05_PSP_MP4.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "自壓"
+      },
+      "episode": 5
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【極影字幕社】30歲的保健體育/30歳の保健体育 30-sai no Hoken Taiiku 第05集 BIG5_480P RV10_AAC",
+      "magnet": "magnet:?xt=urn:btih:4HE52B3KTQX464QQ35JEUCYUV2CWSEKN&dn=%5BKTXP%5D%5B30-sai+no+Hoken+Taiiku%5D%5BBIG5%5D%5BRV10_AAC%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 07 May 2011 04:23:13 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/207053_30_30_30-sai_no_Hoken_Taiiku_05_BIG5_480P_RV10_AAC.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "極影字幕社"
+      },
+      "episode": 5
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

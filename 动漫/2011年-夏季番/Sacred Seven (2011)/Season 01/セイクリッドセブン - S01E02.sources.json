@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "work_id": "1d929c7c5818",
+  "title": "神圣之门 Sacred Seven",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-夏季番/Sacred Seven (2011)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[CCS-Raws] セイクリッドセブン 第02話 (TVS MPEG2-TS 1440x1080)",
+      "magnet": "magnet:?xt=urn:btih:8a48972dc1a62e6659037b6a6f3b592ddb1aef0a&dn=%5BCCS-Raws%5D%20%E3%82%BB%E3%82%A4%E3%82%AF%E3%83%AA%E3%83%83%E3%83%89%E3%82%BB%E3%83%96%E3%83%B3%20%E7%AC%AC02%E8%A9%B1%20%28TVS%20MPEG2-TS%201440x1080%29",
+      "infohash": "8a48972dc1a62e6659037b6a6f3b592ddb1aef0a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 17 Jul 2011 18:07:00 -0000",
+      "page_url": "https://nyaa.si/download/229068.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "CCS-Raws"
+      },
+      "episode": 2
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

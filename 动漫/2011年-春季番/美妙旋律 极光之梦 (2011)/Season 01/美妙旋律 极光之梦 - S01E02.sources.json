@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "work_id": "ec1fc43f5395",
+  "title": "美妙旋律 极光之梦",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-春季番/美妙旋律 极光之梦 (2011)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] プリティーリズム・オーロラドリーム 第02話「りずむ、心のジャンプ！」 (1280x720 H.264 AAC).mp4",
+      "magnet": "magnet:?xt=urn:btih:7e7435aeb6b4d49ba9b66f09c10cbd2a63eefd0a&dn=%5BRaws-4U%5D%20%E3%83%97%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%83%AA%E3%82%BA%E3%83%A0%E3%83%BB%E3%82%AA%E3%83%BC%E3%83%AD%E3%83%A9%E3%83%89%E3%83%AA%E3%83%BC%E3%83%A0%20%E7%AC%AC02%E8%A9%B1%E3%80%8C%E3%82%8A%E3%81%9A%E3%82%80%E3%80%81%E5%BF%83%E3%81%AE%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97%EF%BC%81%E3%80%8D%20%281280x720%20H.264%20AAC%29.mp4",
+      "infohash": "7e7435aeb6b4d49ba9b66f09c10cbd2a63eefd0a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 20 Apr 2011 07:39:00 -0000",
+      "page_url": "https://nyaa.si/download/207720.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 2
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

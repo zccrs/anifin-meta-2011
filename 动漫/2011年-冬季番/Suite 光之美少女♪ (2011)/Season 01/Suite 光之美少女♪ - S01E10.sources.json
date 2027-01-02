@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "work_id": "502022bec155",
+  "title": "Suite 光之美少女♪",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-冬季番/Suite 光之美少女♪ (2011)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Pr-C字幕组&京黑字幕组][Suite Precure♪/Suite 光之美少女][10][BIG5][720pMKV+480pMP4]（首次登场，说明内详）",
+      "magnet": "magnet:?xt=urn:btih:2AG5UIMKQ6PFQSQMU7OHEFR7T4G3RKXH&dn=spc&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 19 Apr 2011 19:17:56 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/204742_Pr-C_Suite_Precure_Suite_10_BIG5_720pMKV_480pMP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "Pr-C字幕组&京黑字幕组"
+      },
+      "episode": 10
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "work_id": "da4e66dcee27",
+  "title": "游戏王ZEXAL",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-春季番/游戏王ZEXAL (2011)",
+  "season": 1,
+  "episode": 18,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【Astral Union】【游戏王ZEXAL】【Yu-Gi-Oh! ZEXAL】【018】【720p x264_aac chs_sub】",
+      "magnet": "magnet:?xt=urn:btih:LQISD4UFQ5HDCNMBQITCOC3PVNG7UQJJ&dn=%5BAstral+Union%5D+Yu-Gi-Oh%21ZEXAL+018+%5B720p+x264_aac+chs_sub%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 09 Aug 2011 23:20:55 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/218917_Astral_Union_ZEXAL_Yu-Gi-Oh%21_ZEXAL_018_720p_x264_aac_chs_sub.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "group": "Astral Union"
+      },
+      "episode": 18
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【Astral Union】【游戏王ZEXAL】【Yu-Gi-Oh! ZEXAL】【018】【480p x264_aac chs_sub】",
+      "magnet": "magnet:?xt=urn:btih:POBXZBBT6DM7T42Z4JQGJCXAEP3KP6EC&dn=%5BAstral+Union%5D+Yu-Gi-Oh%21ZEXAL+018+%5B480p+x264_aac+chs_sub%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 09 Aug 2011 21:56:04 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/218904_Astral_Union_ZEXAL_Yu-Gi-Oh%21_ZEXAL_018_480p_x264_aac_chs_sub.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "group": "Astral Union"
+      },
+      "episode": 18
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【Dymy字幕組】【遊戲王!ZEXAL Yu-Gi-Oh! ZEXAL】【第18話 先行版】【BIG5】【848X480】【RMVB】",
+      "magnet": "magnet:?xt=urn:btih:LMMNVAQIFVGYRU5ZW657RJA2GJR57CYF&dn=%5BDymy%5D%5BYu-Gi-Oh+Zexal%5D%5B18%5D%5BBIG5%5D%5B848X480%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.burnbit.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 10 Aug 2011 10:01:33 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/218965_Dymy_%21ZEXAL_Yu-Gi-Oh%21_ZEXAL_18_BIG5_848X480_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "Dymy字幕組"
+      },
+      "episode": 18
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【Dymy字幕組】【遊戲王!ZEXAL Yu-Gi-Oh! ZEXAL】【第18話V2】【BIG5】【1024X576】【RMVB】",
+      "magnet": "magnet:?xt=urn:btih:SA65O2ESMZPQ5AWJBMG6SNJUEQEDLMLU&dn=%5BDymy%5D%5BYu-Gi-Oh+Zexal%5D%5B18v2%5D%5BBIG5%5D%5B1024X576%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.burnbit.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 08 Sep 2011 05:13:41 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/222780_Dymy_%21ZEXAL_Yu-Gi-Oh%21_ZEXAL_18_V2_BIG5_1024X576_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "Dymy字幕組"
+      },
+      "episode": 18
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【Dymy字幕組】【遊戲王!ZEXAL Yu-Gi-Oh! ZEXAL】【第18話】【BIG5】【1024X576】【RMVB】",
+      "magnet": "magnet:?xt=urn:btih:CX4PA4ZD5RMG2JJUWU7YAE4HICZD4JOX&dn=%5BDymy%5D%5BYu-Gi-Oh+Zexal%5D%5B18%5D%5BBIG5%5D%5B1024X576%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.burnbit.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 07 Sep 2011 16:16:35 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/222736_Dymy_%21ZEXAL_Yu-Gi-Oh%21_ZEXAL_18_BIG5_1024X576_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "Dymy字幕組"
+      },
+      "episode": 18
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

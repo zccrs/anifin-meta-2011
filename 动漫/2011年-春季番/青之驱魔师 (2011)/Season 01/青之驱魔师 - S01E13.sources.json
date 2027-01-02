@@ -40,13 +40,32 @@
         "long_title": "证明",
         "duration_ms": 1462418
       }
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【青の祓魔师青之驱魔师】【13】【TSDM字幕组&ZERO字幕组】【480P】【BIG5繁体】【PC&PSP兼容MP4】",
+      "magnet": "magnet:?xt=urn:btih:7LSJCDNGOMQHFVIVYZKEFTRWHTA2XCS5&dn=_____________13__TSDM___%26ZERO_____480P__BIG5____PC%26PSP__MP4_.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftv.tracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 11 Jul 2011 18:00:49 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/214721_13_TSDM_ZERO_480P_BIG5_PC_PSP_MP4.html",
+      "score": 100,
+      "quality": {
+        "resolution": "480p",
+        "subtitles": "中文",
+        "group": "青の祓魔师青之驱魔师"
+      },
+      "episode": 13
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili"
+      "bilibili",
+      "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

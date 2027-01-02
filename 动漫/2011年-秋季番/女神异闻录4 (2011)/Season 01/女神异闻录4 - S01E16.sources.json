@@ -40,13 +40,84 @@
         "long_title": "事件应该已经解决了",
         "duration_ms": 1466000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - Persona 4 the Animation No One is Alone - S01E16 [720p OV WEB-DL] [Persona4 the ANIMATION]",
+      "magnet": "magnet:?xt=urn:btih:1c524b9d439b0c35c8a3b68b5c2fe05dd19d9ecd&dn=%5BDoomdos%5D%20-%20Persona%204%20the%20Animation%20No%20One%20is%20Alone%20-%20S01E16%20%5B720p%20OV%20WEB-DL%5D%20%5BP",
+      "infohash": "1c524b9d439b0c35c8a3b68b5c2fe05dd19d9ecd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 15 Nov 2026 02:01:53 -0000",
+      "page_url": "https://nyaa.si/download/2186326.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[澄空学园&华盟字幕社] 女神异闻录4 Persona4 the ANIMATION 第16话 MP4 720p",
+      "magnet": "magnet:?xt=urn:btih:IRBWS5KK3BOLKLHIPAX3ZMGJKNPQAHPJ&dn=%5BCASO%26SumiSora%5D%5BPersona4_the_ANIMATION%5D%5B16%5D%5BGB%5D%5B720p%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 28 Jan 2012 07:15:12 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/240461_4_Persona4_the_ANIMATION_16_MP4_720p.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "澄空学园&华盟字幕社"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[澄空学园&华盟字幕社] 女神异闻录4 Persona4 the ANIMATION 第16话 MP4 480p",
+      "magnet": "magnet:?xt=urn:btih:WDJ4P4YW4FL5JU5XDK24H53AVKZKXVCC&dn=%5BCASO%26SumiSora%5D%5BPersona4_the_ANIMATION%5D%5B16%5D%5BGB%5D%5B480p%5D.mp4&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=udp%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 28 Jan 2012 07:15:17 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/240462_4_Persona4_the_ANIMATION_16_MP4_480p.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "澄空学园&华盟字幕社"
+      },
+      "episode": 16
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] P4 Persona4 the ANIMATION 第16話 「#16 Although the Case Was Closed」 (TBS 1280x720 x264).mp4",
+      "magnet": "magnet:?xt=urn:btih:50e799f8b1f42c00a209397680e047ab09c159ad&dn=%5BRaws-4U%5D%20P4%20Persona4%20the%20ANIMATION%20%E7%AC%AC16%E8%A9%B1%20%E3%80%8C%2316%20Although%20the%20Case%20Was%20Closed%E3%80%8D%20%28TBS",
+      "infohash": "50e799f8b1f42c00a209397680e047ab09c159ad",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 28 Jan 2012 00:41:00 -0000",
+      "page_url": "https://nyaa.si/download/280954.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 16
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili"
+      "bilibili",
+      "dmhy",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "work_id": "da4e66dcee27",
+  "title": "游戏王ZEXAL",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-春季番/游戏王ZEXAL (2011)",
+  "season": 1,
+  "episode": 21,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【Astral Union】【游戏王ZEXAL】【Yu-Gi-Oh! ZEXAL】【021】【720p x264_aac chs_sub】",
+      "magnet": "magnet:?xt=urn:btih:3YGTA2J2WEWZKVNDTCMSBKTWWCVQOXIF&dn=%5BAstral+Union%5D+Yu-Gi-Oh%21ZEXAL+021+%5B720p+x264_aac+chs_sub%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 01 Sep 2011 18:44:36 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/221938_Astral_Union_ZEXAL_Yu-Gi-Oh%21_ZEXAL_021_720p_x264_aac_chs_sub.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "group": "Astral Union"
+      },
+      "episode": 21
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【Astral Union】【游戏王ZEXAL】【Yu-Gi-Oh! ZEXAL】【021】【480p x264 AAC chs_sub】",
+      "magnet": "magnet:?xt=urn:btih:6WYMZO6EUSBRV4LDG3CUIJFCLRQV5JMR&dn=%5BAstral+Union%5D+Yu-Gi-Oh%21ZEXAL+021+%5B480p+x264_aac+chs_sub%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 01 Sep 2011 17:50:45 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/221934_Astral_Union_ZEXAL_Yu-Gi-Oh%21_ZEXAL_021_480p_x264_AAC_chs_sub.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "group": "Astral Union"
+      },
+      "episode": 21
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【Dymy字幕組】【遊戲王!ZEXAL Yu-Gi-Oh! ZEXAL】【第21話】【BIG5】【1024X576】【RMVB】",
+      "magnet": "magnet:?xt=urn:btih:W2ZZ2EQROL5NOQLLOABLQLMLEBZTUB2Z&dn=%5BDymy%5D%5BYu-Gi-Oh+Zexal%5D%5B21%5D%5BBIG5%5D%5B1024X576%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.burnbit.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 08 Sep 2011 05:08:29 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/222779_Dymy_%21ZEXAL_Yu-Gi-Oh%21_ZEXAL_21_BIG5_1024X576_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "Dymy字幕組"
+      },
+      "episode": 21
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

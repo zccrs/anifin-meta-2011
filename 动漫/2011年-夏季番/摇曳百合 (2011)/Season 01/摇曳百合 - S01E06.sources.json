@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "work_id": "321f60985f35",
+  "title": "摇曳百合",
+  "year": "2011",
+  "tmdb": "",
+  "path": "动漫/2011年-夏季番/摇曳百合 (2011)",
+  "season": 1,
+  "episode": 6,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[#CHAT RUMBLE#][ゆるゆり 輕鬆百合][06][BIG5][x264_aac][HDTV_720P]",
+      "magnet": "magnet:?xt=urn:btih:64OTLM3VLJT76XVETU2JICEDHML4KMB5&dn=%5B%23CHAT+RUMBLE%23%5D%5BYuruyuri%5D%5B06%5D%5BBIG5%5D%5Bx264_aac%5D%5BHDTV_720P%5D%5B74F5ECD6%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 13 Aug 2011 13:16:38 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/219350_CHAT_RUMBLE_06_BIG5_x264_aac_HDTV_720P.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "group": "#CHAT RUMBLE#"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【华盟字幕社】[7月新番][Yuruyuri][摇曳百合][GB][06][720p_MP4]",
+      "magnet": "magnet:?xt=urn:btih:T6A6FPI2BRJB53L3GB6XHBRGBTBKHRCJ&dn=%5BCASO%5D%5BYuruyuri%5D%5B06%5D%5BGB%5D%5B1280x720%5D%5Bx264_AAC%5D%5B64364D37%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.ahcomic.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 31 Aug 2011 13:16:30 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/221816_7_Yuruyuri_GB_06_720p_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "华盟字幕社"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【千夏字幕组】[7月新番]【轻松百合/摇曳百合】[第6话][1280x720][MP4][简体]",
+      "magnet": "magnet:?xt=urn:btih:CKAE5TYJXM5RI6NFIZ7PMR7XYFMWJQYN&dn=%5BAirota%5D%5BYuruyuri%5D%5B06%5D%5B1280x720%5D%5Bx264_AAC%5D%5BGB%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 06 Sep 2011 13:31:33 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/222621_7_6_1280x720_MP4.html",
+      "score": 120,
+      "quality": {
+        "subtitles": "中文",
+        "group": "千夏字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【千夏字幕组】[7月新番]【轻松百合/摇曳百合】[第6话][848x480][MP4][简体]",
+      "magnet": "magnet:?xt=urn:btih:7ZGECEQIPGLZYU2PGE7AX44OLHNT6P77&dn=%5BAirota%5D%5BYuruyuri%5D%5B06%5D%5B848x480%5D%5Bx264_AAC%5D%5BGB%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.levelup.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.titapark.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 09 Aug 2011 10:40:50 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/218835_7_6_848x480_MP4.html",
+      "score": 120,
+      "quality": {
+        "subtitles": "中文",
+        "group": "千夏字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【雪酷字幕组】★七月新番【摇曳百合 轻松百合】第06话 GB简体 848X480 RMVB",
+      "magnet": "magnet:?xt=urn:btih:M7XC3T26CUKYRS2CJV6YQGBYKZFB2QHK&dn=%5BSC-OL%5D%5BYuruyuri%5D%5B06%5D%5BGB%5D%5BRV10%5D%5B848X480%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 09 Aug 2011 08:49:11 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/218827_06_GB_848X480_RMVB.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "雪酷字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[#CHAT RUMBLE#][ゆるゆり 輕鬆百合][06][BIG5][x264_aac][PSP_480P]",
+      "magnet": "magnet:?xt=urn:btih:UCE6FB6ZMICH5KYN4LV3WM5RUSDO7ORJ&dn=%5B%23CHAT+RUMBLE%23%5D%5BYuruyuri%5D%5B06%5D%5BBIG5%5D%5Bx264_aac%5D%5BPSP_480P%5D%5B24EB67EA%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 13 Aug 2011 13:11:43 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/219348_CHAT_RUMBLE_06_BIG5_x264_aac_PSP_480P.html",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "group": "#CHAT RUMBLE#"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【华盟字幕社】[7月新番][Yuruyuri][摇曳百合][GB][06][480_MP4]",
+      "magnet": "magnet:?xt=urn:btih:SKVDIVYKTJ5VD5UDWQMYX4LYRT5PL6NV&dn=%5BCASO%5D%5BYuruyuri%5D%5B06%5D%5BGB%5D%5B720x480%5D%5BPSP%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.ahcomic.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 25 Aug 2011 15:29:07 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/221075_7_Yuruyuri_GB_06_480_MP4.html",
+      "score": 0,
+      "quality": {
+        "group": "华盟字幕社"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【华盟字幕社】[7月新番][Yuruyuri][摇曳百合][GB][06][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:5EUFF5PQMGAWWVWTOQHZ34TONVGNLX5R&dn=%5BCASO%5D%5BYuruyuri%5D%5B06%5D%5BGB%5D%5B848x480%5D%5BRV10%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.ahcomic.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.dmzg.net%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 25 Aug 2011 15:21:37 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/221074_7_Yuruyuri_GB_06_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "华盟字幕社"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Raws-4U] ゆるゆり♪♪ 第06話 「第6話 【速報】ゆるゆり完売」 (TX 1280x720 x264).mp4",
+      "magnet": "magnet:?xt=urn:btih:2ba3dd104ab1c868bd1adc16cccabf65bd3d5343&dn=%5BRaws-4U%5D%20%E3%82%86%E3%82%8B%E3%82%86%E3%82%8A%E2%99%AA%E2%99%AA%20%E7%AC%AC06%E8%A9%B1%20%E3%80%8C%E7%AC%AC6%E8%A9%B1%20%E3%80%90%E9%80%9F%E5%A0%B1%E3%80%91%E3%82%86%E3%82%8B%E3%82%86%E3%82%8A%E5%AE%8C%E5%A3%B2%E3%80%8D%20%28TX%201280x720%20x264%29.mp4",
+      "infohash": "2ba3dd104ab1c868bd1adc16cccabf65bd3d5343",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 08 Aug 2012 00:49:00 -0000",
+      "page_url": "https://nyaa.si/download/339599.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Raws-4U"
+      },
+      "episode": 6
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
